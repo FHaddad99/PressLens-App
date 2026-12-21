@@ -1,0 +1,7396 @@
+{
+  "1899585": {
+    "home": "Auckland FC",
+    "away": "Wellington Phoenix FC",
+    "home_id": 4177,
+    "away_id": 867,
+    "players": {
+      "957734": {
+        "name": "C. Piper",
+        "role": "LWB",
+        "number": 3,
+        "team": 867,
+        "group": "Full-backs / Wing-backs"
+      },
+      "27003": {
+        "name": "K. Nagasawa",
+        "role": "CF",
+        "number": 25,
+        "team": 867,
+        "group": "Forwards"
+      },
+      "14736": {
+        "name": "L. Verstraete",
+        "role": "RM",
+        "number": 6,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "6799": {
+        "name": "M. Rojas",
+        "role": "CF",
+        "number": 21,
+        "team": 867,
+        "group": "Forwards"
+      },
+      "965684": {
+        "name": "L. Toomey",
+        "role": "LW",
+        "number": 8,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "26969": {
+        "name": "H. Ishige",
+        "role": "LF",
+        "number": 9,
+        "team": 867,
+        "group": "Forwards"
+      },
+      "43829": {
+        "name": "N. Moreno",
+        "role": "RW",
+        "number": 25,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "799092": {
+        "name": "M. Sheridan",
+        "role": "RCB",
+        "number": 27,
+        "team": 867,
+        "group": "Centre-backs"
+      },
+      "133501": {
+        "name": "L. Rogerson",
+        "role": "RW",
+        "number": 27,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "799091": {
+        "name": "O. Van Hattum",
+        "role": "RM",
+        "number": 24,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "159938": {
+        "name": "S. Colakovski",
+        "role": "LF",
+        "number": 11,
+        "team": 867,
+        "group": "Forwards"
+      },
+      "50951": {
+        "name": "J. Brimmer",
+        "role": "CF",
+        "number": 22,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "31147": {
+        "name": "T. Smith",
+        "role": "CB",
+        "number": 5,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "965685": {
+        "name": "L. Gillion",
+        "role": "LW",
+        "number": 14,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "133495": {
+        "name": "C. Howieson",
+        "role": "RM",
+        "number": 7,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "799453": {
+        "name": "N. Walker",
+        "role": "SUB",
+        "number": 41,
+        "team": 867,
+        "group": "Unresolved"
+      },
+      "735576": {
+        "name": "M. Al-Taay",
+        "role": "SUB",
+        "number": 12,
+        "team": 867,
+        "group": "Unresolved"
+      },
+      "698134": {
+        "name": "A. Kelly-Heald",
+        "role": "SUB",
+        "number": 30,
+        "team": 867,
+        "group": "Unresolved"
+      },
+      "51028": {
+        "name": "S. Sutton",
+        "role": "LWB",
+        "number": 19,
+        "team": 867,
+        "group": "Full-backs / Wing-backs"
+      },
+      "42510": {
+        "name": "S. Wootton",
+        "role": "LCB",
+        "number": 4,
+        "team": 867,
+        "group": "Centre-backs"
+      },
+      "23909": {
+        "name": "K. Barbarouses",
+        "role": "RF",
+        "number": 7,
+        "team": 867,
+        "group": "Forwards"
+      },
+      "34718": {
+        "name": "J. Oluwayemi",
+        "role": "GK",
+        "number": 1,
+        "team": 867,
+        "group": "Goalkeepers"
+      },
+      "698137": {
+        "name": "I. Hughes",
+        "role": "CB",
+        "number": 15,
+        "team": 867,
+        "group": "Centre-backs"
+      },
+      "51015": {
+        "name": "A. Rufer",
+        "role": "LM",
+        "number": 14,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "51017": {
+        "name": "T. Payne",
+        "role": "RWB",
+        "number": 6,
+        "team": 867,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51046": {
+        "name": "P. Retre",
+        "role": "RM",
+        "number": 8,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "14355": {
+        "name": "M. Woud",
+        "role": "SUB",
+        "number": 1,
+        "team": 4177,
+        "group": "Unresolved"
+      },
+      "163972": {
+        "name": "M. Mata",
+        "role": "SUB",
+        "number": 9,
+        "team": 4177,
+        "group": "Unresolved"
+      },
+      "51713": {
+        "name": "C. Elliott",
+        "role": "SUB",
+        "number": 17,
+        "team": 4177,
+        "group": "Unresolved"
+      },
+      "33697": {
+        "name": "N. Pijnaker",
+        "role": "LCB",
+        "number": 4,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "4322": {
+        "name": "H. Sakai",
+        "role": "RB",
+        "number": 2,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "38673": {
+        "name": "G. May",
+        "role": "CF",
+        "number": 10,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "23418": {
+        "name": "F. Gallegos",
+        "role": "LM",
+        "number": 28,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "133498": {
+        "name": "F. De Vries",
+        "role": "LB",
+        "number": 15,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51667": {
+        "name": "D. Hall",
+        "role": "RCB",
+        "number": 23,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "285188": {
+        "name": "A. Paulsen",
+        "role": "GK",
+        "number": 12,
+        "team": 4177,
+        "group": "Goalkeepers"
+      }
+    },
+    "ids": [
+      "133495",
+      "133498",
+      "133501",
+      "14736",
+      "159938",
+      "23418",
+      "23909",
+      "26969",
+      "27003",
+      "285188",
+      "31147",
+      "33697",
+      "34718",
+      "38673",
+      "42510",
+      "4322",
+      "43829",
+      "50951",
+      "51015",
+      "51017",
+      "51028",
+      "51046",
+      "51667",
+      "6799",
+      "698137",
+      "799091",
+      "799092",
+      "957734",
+      "965684",
+      "965685"
+    ],
+    "teams": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      0,
+      0
+    ],
+    "length": 104,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 29760,
+        "duration_frames": 29750,
+        "duration_minutes": 49.58
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 29770,
+        "end_frame": 60530,
+        "duration_frames": 30760,
+        "duration_minutes": 51.27
+      }
+    ],
+    "tracking": "1899585_canonical_tracking.bin.gz",
+    "sha256": "5763f64fc5366d3187e6a17989dc65b345880b3316364103585dd516f55c03a9",
+    "frames": 60511,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "1899585_actions.json.gz",
+      "sha256": "566681e5250948e2f7f68bece5017b65386c04991836f5b22fed0492b4de6d91"
+    },
+    "outcomes": {
+      "file": "1899585_outcomes.json.gz",
+      "sha256": "57841582501250de23879d2d58a9701cfea9884cada777fdbcd2bfb05ed10735"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "available",
+        "danger": "available"
+      }
+    }
+  },
+  "1953632": {
+    "home": "Central Coast Mariners Football Club",
+    "away": "Melbourne City FC",
+    "home_id": 870,
+    "away_id": 2380,
+    "players": {
+      "795511": {
+        "name": "N. Paull",
+        "role": "LCB",
+        "number": 33,
+        "team": 870,
+        "group": "Centre-backs"
+      },
+      "963054": {
+        "name": "K. Rahmani",
+        "role": "LF",
+        "number": 47,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "771861": {
+        "name": "Z. Schreiber",
+        "role": "DM",
+        "number": 19,
+        "team": 2380,
+        "group": "Midfielders"
+      },
+      "972981": {
+        "name": "M. Ghossaini",
+        "role": "CF",
+        "number": 50,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "330380": {
+        "name": "D. Herrington",
+        "role": "RCB",
+        "number": 24,
+        "team": 870,
+        "group": "Centre-backs"
+      },
+      "795508": {
+        "name": "H. Steele",
+        "role": "LM",
+        "number": 16,
+        "team": 870,
+        "group": "Midfielders"
+      },
+      "51039": {
+        "name": "N. Smith",
+        "role": "LWB",
+        "number": 5,
+        "team": 870,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51668": {
+        "name": "A. Kuol",
+        "role": "CF",
+        "number": 9,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "51051": {
+        "name": "C. Talbot",
+        "role": "RB",
+        "number": 2,
+        "team": 2380,
+        "group": "Full-backs / Wing-backs"
+      },
+      "771857": {
+        "name": "H. Politidis",
+        "role": "LF",
+        "number": 38,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "51681": {
+        "name": "S. Ugarkovi\u0107",
+        "role": "LM",
+        "number": 6,
+        "team": 2380,
+        "group": "Midfielders"
+      },
+      "114464": {
+        "name": "G. Ferreyra",
+        "role": "RCB",
+        "number": 22,
+        "team": 2380,
+        "group": "Centre-backs"
+      },
+      "10549": {
+        "name": "T. Sainsbury",
+        "role": "RCB",
+        "number": 4,
+        "team": 870,
+        "group": "Centre-backs"
+      },
+      "34423": {
+        "name": "Mikael Doka",
+        "role": "LW",
+        "number": 10,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "923864": {
+        "name": "H. Eames",
+        "role": "LM",
+        "number": 36,
+        "team": 870,
+        "group": "Midfielders"
+      },
+      "808609": {
+        "name": "B. Brandtman",
+        "role": "RW",
+        "number": 37,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "50992": {
+        "name": "K. Trewin",
+        "role": "RCB",
+        "number": 27,
+        "team": 2380,
+        "group": "Centre-backs"
+      },
+      "771856": {
+        "name": "B. Mazzeo",
+        "role": "RF",
+        "number": 46,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "29856": {
+        "name": "A. McCalmont",
+        "role": "RM",
+        "number": 8,
+        "team": 870,
+        "group": "Midfielders"
+      },
+      "23930": {
+        "name": "S. Roux",
+        "role": "RWB",
+        "number": 15,
+        "team": 870,
+        "group": "Full-backs / Wing-backs"
+      },
+      "795151": {
+        "name": "M. Memeti",
+        "role": "CF",
+        "number": 35,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "795510": {
+        "name": "B. Kaltak",
+        "role": "CB",
+        "number": 3,
+        "team": 870,
+        "group": "Centre-backs"
+      },
+      "22937": {
+        "name": "Y. Cohen",
+        "role": "RF",
+        "number": 10,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "795515": {
+        "name": "W. Wilson",
+        "role": "RW",
+        "number": 28,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "795509": {
+        "name": "C. Theoharous",
+        "role": "LW",
+        "number": 7,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "972648": {
+        "name": "L. Wong",
+        "role": "SUB",
+        "number": 41,
+        "team": 2380,
+        "group": "Unresolved"
+      },
+      "50996": {
+        "name": "J. Young",
+        "role": "SUB",
+        "number": 1,
+        "team": 2380,
+        "group": "Unresolved"
+      },
+      "963053": {
+        "name": "B. Dunbar",
+        "role": "SUB",
+        "number": 42,
+        "team": 2380,
+        "group": "Unresolved"
+      },
+      "9520": {
+        "name": "S. Souprayen",
+        "role": "LCB",
+        "number": 26,
+        "team": 2380,
+        "group": "Centre-backs"
+      },
+      "771859": {
+        "name": "P. Beach",
+        "role": "GK",
+        "number": 33,
+        "team": 2380,
+        "group": "Goalkeepers"
+      },
+      "104563": {
+        "name": "N. Atkinson",
+        "role": "RM",
+        "number": 13,
+        "team": 2380,
+        "group": "Midfielders"
+      },
+      "11891": {
+        "name": "A. Behich",
+        "role": "LB",
+        "number": 16,
+        "team": 2380,
+        "group": "Full-backs / Wing-backs"
+      },
+      "170488": {
+        "name": "Vitor Feij\u00e3o",
+        "role": "SUB",
+        "number": 11,
+        "team": 870,
+        "group": "Unresolved"
+      },
+      "923861": {
+        "name": "S. James Ngor",
+        "role": "SUB",
+        "number": 17,
+        "team": 870,
+        "group": "Unresolved"
+      },
+      "152947": {
+        "name": "A. Pavlesic",
+        "role": "SUB",
+        "number": 1,
+        "team": 870,
+        "group": "Unresolved"
+      },
+      "923862": {
+        "name": "D. Peraic-Cullen",
+        "role": "GK",
+        "number": 40,
+        "team": 870,
+        "group": "Goalkeepers"
+      }
+    },
+    "ids": [
+      "104563",
+      "10549",
+      "114464",
+      "11891",
+      "22937",
+      "23930",
+      "29856",
+      "330380",
+      "34423",
+      "50992",
+      "51039",
+      "51051",
+      "51668",
+      "51681",
+      "771856",
+      "771857",
+      "771859",
+      "771861",
+      "795151",
+      "795508",
+      "795509",
+      "795510",
+      "795511",
+      "795515",
+      "808609",
+      "923862",
+      "923864",
+      "9520",
+      "963054",
+      "972981",
+      "973077"
+    ],
+    "teams": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      -1,
+      1
+    ],
+    "length": 105,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 28970,
+        "duration_frames": 28960,
+        "duration_minutes": 48.27
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 28980,
+        "end_frame": 59250,
+        "duration_frames": 30270,
+        "duration_minutes": 50.45
+      }
+    ],
+    "tracking": "1953632_tracking.bin.gz",
+    "sha256": "8d6ad0ef197029f35c71e9f68ee79a1a57120e50eda5b5d4f79460ec29d52f49",
+    "frames": 59231,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "1953632_actions.json.gz",
+      "sha256": "cd01b891c872715285ff47fdc1807e4a282acfc01d32f1153ee7fe98a4bb1975"
+    },
+    "outcomes": {
+      "file": "1953632_outcomes.json.gz",
+      "sha256": "862841a3596f863d44594c1891992c7744d850ba0c0b5ac3cfd7ace6e16b4017"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "1959846": {
+    "home": "Melbourne Victory Football Club",
+    "away": "Western United",
+    "home_id": 868,
+    "away_id": 1803,
+    "players": {
+      "26844": {
+        "name": "R. Danzaki",
+        "role": "RW",
+        "number": 77,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "795527": {
+        "name": "M. Grimaldi",
+        "role": "LW",
+        "number": 10,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "809670": {
+        "name": "J. Lauton",
+        "role": "RM",
+        "number": 44,
+        "team": 1803,
+        "group": "Midfielders"
+      },
+      "795520": {
+        "name": "T. Russell",
+        "role": "RB",
+        "number": 13,
+        "team": 1803,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51008": {
+        "name": "T. Imai",
+        "role": "RCB",
+        "number": 6,
+        "team": 1803,
+        "group": "Centre-backs"
+      },
+      "560916": {
+        "name": "N. Boti\u0107",
+        "role": "CF",
+        "number": 19,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "26994": {
+        "name": "H. Ibusuki",
+        "role": "CF",
+        "number": 9,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "957737": {
+        "name": "D. Leonard",
+        "role": "LCB",
+        "number": 30,
+        "team": 1803,
+        "group": "Centre-backs"
+      },
+      "23922": {
+        "name": "B. Garuccio",
+        "role": "LB",
+        "number": 17,
+        "team": 1803,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51675": {
+        "name": "A. Thurgate",
+        "role": "LM",
+        "number": 32,
+        "team": 1803,
+        "group": "Midfielders"
+      },
+      "811052": {
+        "name": "L. Vickery",
+        "role": "RW",
+        "number": 37,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "818554": {
+        "name": "A. Walatee",
+        "role": "LW",
+        "number": 20,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "560917": {
+        "name": "R. Bozinovski",
+        "role": "RM",
+        "number": 23,
+        "team": 1803,
+        "group": "Midfielders"
+      },
+      "29075": {
+        "name": "N. Vergos",
+        "role": "CF",
+        "number": 9,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "50955": {
+        "name": "N. Velupillay",
+        "role": "LW",
+        "number": 17,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "811820": {
+        "name": "K. Bos",
+        "role": "LB",
+        "number": 28,
+        "team": 868,
+        "group": "Full-backs / Wing-backs"
+      },
+      "50977": {
+        "name": "J. Rawlins",
+        "role": "CB",
+        "number": 22,
+        "team": 868,
+        "group": "Centre-backs"
+      },
+      "745320": {
+        "name": "Clarismario Rodrigues",
+        "role": "RW",
+        "number": 11,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "9175": {
+        "name": "Roderick Miranda",
+        "role": "LCB",
+        "number": 21,
+        "team": 868,
+        "group": "Centre-backs"
+      },
+      "157294": {
+        "name": "R. Teague",
+        "role": "RM",
+        "number": 6,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "159688": {
+        "name": "J. Valadon",
+        "role": "LM",
+        "number": 14,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "23884": {
+        "name": "J. Geria",
+        "role": "RB",
+        "number": 2,
+        "team": 868,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51013": {
+        "name": "B. Hamill",
+        "role": "RCB",
+        "number": 5,
+        "team": 868,
+        "group": "Centre-backs"
+      },
+      "11117": {
+        "name": "Z. Machach",
+        "role": "CF",
+        "number": 8,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "11885": {
+        "name": "D. Arzani",
+        "role": "RW",
+        "number": 7,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "50979": {
+        "name": "B. Fornaroli",
+        "role": "CF",
+        "number": 10,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "218": {
+        "name": "A. Traor\u00e9",
+        "role": "LB",
+        "number": 3,
+        "team": 868,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51714": {
+        "name": "R. Piscopo",
+        "role": "LW",
+        "number": 27,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "51052": {
+        "name": "T. Heward-Belle",
+        "role": "SUB",
+        "number": 1,
+        "team": 1803,
+        "group": "Unresolved"
+      },
+      "51690": {
+        "name": "R. Najjarine",
+        "role": "SUB",
+        "number": 7,
+        "team": 1803,
+        "group": "Unresolved"
+      },
+      "795529": {
+        "name": "M. Ruhs",
+        "role": "SUB",
+        "number": 24,
+        "team": 1803,
+        "group": "Unresolved"
+      },
+      "795528": {
+        "name": "K. Vidmar",
+        "role": "SUB",
+        "number": 22,
+        "team": 1803,
+        "group": "Unresolved"
+      },
+      "159946": {
+        "name": "M. Sutton",
+        "role": "GK",
+        "number": 33,
+        "team": 1803,
+        "group": "Goalkeepers"
+      },
+      "796012": {
+        "name": "F. Monge",
+        "role": "SUB",
+        "number": 18,
+        "team": 868,
+        "group": "Unresolved"
+      },
+      "956499": {
+        "name": "D. Graskoski",
+        "role": "SUB",
+        "number": 30,
+        "team": 868,
+        "group": "Unresolved"
+      },
+      "51678": {
+        "name": "J. Duncan",
+        "role": "GK",
+        "number": 25,
+        "team": 868,
+        "group": "Goalkeepers"
+      }
+    },
+    "ids": [
+      "11117",
+      "11885",
+      "157294",
+      "159688",
+      "159946",
+      "218",
+      "23884",
+      "23922",
+      "26844",
+      "26994",
+      "29075",
+      "50955",
+      "50977",
+      "50979",
+      "51008",
+      "51013",
+      "51675",
+      "51678",
+      "51714",
+      "560916",
+      "560917",
+      "745320",
+      "795520",
+      "795527",
+      "809670",
+      "811052",
+      "811820",
+      "818554",
+      "9175",
+      "957737"
+    ],
+    "teams": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "length": 106,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 0,
+        "end_frame": 27960,
+        "duration_frames": 27960,
+        "duration_minutes": 46.6
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 27970,
+        "end_frame": 58540,
+        "duration_frames": 30570,
+        "duration_minutes": 50.95
+      }
+    ],
+    "tracking": "1959846_tracking.bin.gz",
+    "sha256": "c06476a48857e4d78829b07538ccdd59a417826200410c37fa0ffa34779ba5fd",
+    "frames": 58532,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "1959846_actions.json.gz",
+      "sha256": "08ddd43d87f3da8ea5809cc1317176ec9c889ee80ac87c1fe67d58bc13660199"
+    },
+    "outcomes": {
+      "file": "1959846_outcomes.json.gz",
+      "sha256": "e708ca8557a6da4748930f80fee8ac12e033d5e698b8ab80a382f40694bf3301"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "1986691": {
+    "home": "Western Sydney Wanderers FC",
+    "away": "Auckland FC",
+    "home_id": 2902,
+    "away_id": 4177,
+    "players": {
+      "23418": {
+        "name": "F. Gallegos",
+        "role": "LM",
+        "number": 28,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "795526": {
+        "name": "Z. Sapsford",
+        "role": "CF",
+        "number": 7,
+        "team": 2902,
+        "group": "Forwards"
+      },
+      "13567": {
+        "name": "M. Antonsson",
+        "role": "CF",
+        "number": 9,
+        "team": 2902,
+        "group": "Forwards"
+      },
+      "133498": {
+        "name": "F. De Vries",
+        "role": "LB",
+        "number": 15,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "5521": {
+        "name": "Juan Mata",
+        "role": "LM",
+        "number": 64,
+        "team": 2902,
+        "group": "Midfielders"
+      },
+      "51036": {
+        "name": "Nicolas Milanovic",
+        "role": "RW",
+        "number": 14,
+        "team": 2902,
+        "group": "Forwards"
+      },
+      "133495": {
+        "name": "C. Howieson",
+        "role": "CF",
+        "number": 7,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "560990": {
+        "name": "A. Bonetig",
+        "role": "LCB",
+        "number": 4,
+        "team": 2902,
+        "group": "Centre-backs"
+      },
+      "582974": {
+        "name": "M. Francois",
+        "role": "RW",
+        "number": 11,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "163972": {
+        "name": "M. Mata",
+        "role": "CF",
+        "number": 9,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "624628": {
+        "name": "J. Randall",
+        "role": "LW",
+        "number": 21,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "795525": {
+        "name": "O. Priestman",
+        "role": "RM",
+        "number": 18,
+        "team": 2902,
+        "group": "Midfielders"
+      },
+      "13542": {
+        "name": "B. Kraev",
+        "role": "LW",
+        "number": 23,
+        "team": 2902,
+        "group": "Forwards"
+      },
+      "31147": {
+        "name": "T. Smith",
+        "role": "RCB",
+        "number": 5,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "969676": {
+        "name": "J. Temelkovski",
+        "role": "CF",
+        "number": 27,
+        "team": 2902,
+        "group": "Forwards"
+      },
+      "965691": {
+        "name": "J. Bidois",
+        "role": "CF",
+        "number": 35,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "957034": {
+        "name": "D. Pelekanos",
+        "role": "LM",
+        "number": 13,
+        "team": 2902,
+        "group": "Midfielders"
+      },
+      "43829": {
+        "name": "N. Moreno",
+        "role": "LW",
+        "number": 25,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "14736": {
+        "name": "L. Verstraete",
+        "role": "RM",
+        "number": 6,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "560991": {
+        "name": "A. Simmons",
+        "role": "LW",
+        "number": 31,
+        "team": 2902,
+        "group": "Forwards"
+      },
+      "795523": {
+        "name": "A. Pantazopoulos",
+        "role": "RB",
+        "number": 22,
+        "team": 2902,
+        "group": "Full-backs / Wing-backs"
+      },
+      "809826": {
+        "name": "A. Hammond",
+        "role": "RW",
+        "number": 21,
+        "team": 2902,
+        "group": "Forwards"
+      },
+      "735576": {
+        "name": "M. Al-Taay",
+        "role": "RM",
+        "number": 6,
+        "team": 2902,
+        "group": "Midfielders"
+      },
+      "51664": {
+        "name": "J. Clisby",
+        "role": "LB",
+        "number": 19,
+        "team": 2902,
+        "group": "Full-backs / Wing-backs"
+      },
+      "5468": {
+        "name": "J. Brillante",
+        "role": "RCB",
+        "number": 25,
+        "team": 2902,
+        "group": "Centre-backs"
+      },
+      "4322": {
+        "name": "H. Sakai",
+        "role": "RB",
+        "number": 2,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "33697": {
+        "name": "N. Pijnaker",
+        "role": "LCB",
+        "number": 4,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "50951": {
+        "name": "J. Brimmer",
+        "role": "LM",
+        "number": 22,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "38673": {
+        "name": "G. May",
+        "role": "CF",
+        "number": 10,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "133501": {
+        "name": "L. Rogerson",
+        "role": "RW",
+        "number": 27,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "14355": {
+        "name": "M. Woud",
+        "role": "SUB",
+        "number": 1,
+        "team": 4177,
+        "group": "Unresolved"
+      },
+      "51713": {
+        "name": "C. Elliott",
+        "role": "SUB",
+        "number": 17,
+        "team": 4177,
+        "group": "Unresolved"
+      },
+      "285188": {
+        "name": "A. Paulsen",
+        "role": "GK",
+        "number": 12,
+        "team": 4177,
+        "group": "Goalkeepers"
+      },
+      "14043": {
+        "name": "J. Holmes",
+        "role": "SUB",
+        "number": 30,
+        "team": 2902,
+        "group": "Unresolved"
+      },
+      "795533": {
+        "name": "J. Carluccio",
+        "role": "SUB",
+        "number": 17,
+        "team": 2902,
+        "group": "Unresolved"
+      },
+      "23885": {
+        "name": "L. Thomas",
+        "role": "GK",
+        "number": 20,
+        "team": 2902,
+        "group": "Goalkeepers"
+      }
+    },
+    "ids": [
+      "133495",
+      "133498",
+      "133501",
+      "13542",
+      "13567",
+      "14736",
+      "163972",
+      "23418",
+      "23885",
+      "285188",
+      "31147",
+      "33697",
+      "38673",
+      "4322",
+      "43829",
+      "50951",
+      "51036",
+      "51664",
+      "5468",
+      "5521",
+      "560990",
+      "560991",
+      "582974",
+      "624628",
+      "735576",
+      "795523",
+      "795525",
+      "795526",
+      "809826",
+      "957034",
+      "965691",
+      "969676"
+    ],
+    "teams": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "length": 105,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 27780,
+        "duration_frames": 27770,
+        "duration_minutes": 46.28
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 27790,
+        "end_frame": 59090,
+        "duration_frames": 31300,
+        "duration_minutes": 52.17
+      }
+    ],
+    "tracking": "1986691_tracking.bin.gz",
+    "sha256": "81b094cdd4b985dc7f77424ca5afd198589bc33d939c29515e90f6348f00ba68",
+    "frames": 59071,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "1986691_actions.json.gz",
+      "sha256": "51121b90996c7bd492d1bca56860f1529513376eaafdccdcbc1402a5045dfda1"
+    },
+    "outcomes": {
+      "file": "1986691_outcomes.json.gz",
+      "sha256": "4693a413e7ba6134344b160189477604853c35aef594374732b3e7cb65afaeab"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "1996436": {
+    "home": "Auckland FC",
+    "away": "Macarthur FC",
+    "home_id": 4177,
+    "away_id": 1804,
+    "players": {
+      "51717": {
+        "name": "W. Scott",
+        "role": "LB",
+        "number": 18,
+        "team": 1804,
+        "group": "Full-backs / Wing-backs"
+      },
+      "966608": {
+        "name": "O. Randazzo",
+        "role": "RM",
+        "number": 17,
+        "team": 1804,
+        "group": "Midfielders"
+      },
+      "966118": {
+        "name": "H. Sawyer",
+        "role": "CF",
+        "number": 28,
+        "team": 1804,
+        "group": "Forwards"
+      },
+      "966117": {
+        "name": "D. Bosnjak",
+        "role": "RW",
+        "number": 24,
+        "team": 1804,
+        "group": "Forwards"
+      },
+      "10623": {
+        "name": "V. Germain",
+        "role": "CF",
+        "number": 98,
+        "team": 1804,
+        "group": "Forwards"
+      },
+      "51006": {
+        "name": "T. Uskok",
+        "role": "RCB",
+        "number": 6,
+        "team": 1804,
+        "group": "Centre-backs"
+      },
+      "6871": {
+        "name": "M. Jakoli\u0161",
+        "role": "LW",
+        "number": 44,
+        "team": 1804,
+        "group": "Forwards"
+      },
+      "51044": {
+        "name": "L. Brattan",
+        "role": "LM",
+        "number": 26,
+        "team": 1804,
+        "group": "Midfielders"
+      },
+      "808580": {
+        "name": "K. Adamson",
+        "role": "RB",
+        "number": 20,
+        "team": 1804,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51014": {
+        "name": "I. Vujica",
+        "role": "LB",
+        "number": 13,
+        "team": 1804,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51648": {
+        "name": "J. Hollman",
+        "role": "AM",
+        "number": 8,
+        "team": 1804,
+        "group": "Midfielders"
+      },
+      "966116": {
+        "name": "J. Damevski",
+        "role": "LCB",
+        "number": 27,
+        "team": 1804,
+        "group": "Centre-backs"
+      },
+      "970049": {
+        "name": "F. Deli",
+        "role": "RM",
+        "number": 23,
+        "team": 1804,
+        "group": "Midfielders"
+      },
+      "50980": {
+        "name": "C. Ikonomidis",
+        "role": "RW",
+        "number": 9,
+        "team": 1804,
+        "group": "Forwards"
+      },
+      "582974": {
+        "name": "M. Francois",
+        "role": "LW",
+        "number": 11,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "624628": {
+        "name": "J. Randall",
+        "role": "CF",
+        "number": 21,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "23418": {
+        "name": "F. Gallegos",
+        "role": "LM",
+        "number": 28,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "133495": {
+        "name": "C. Howieson",
+        "role": "DM",
+        "number": 7,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "51713": {
+        "name": "C. Elliott",
+        "role": "RB",
+        "number": 17,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "31147": {
+        "name": "T. Smith",
+        "role": "RCB",
+        "number": 5,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "14736": {
+        "name": "L. Verstraete",
+        "role": "RM",
+        "number": 6,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "4322": {
+        "name": "H. Sakai",
+        "role": "RB",
+        "number": 2,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "38673": {
+        "name": "G. May",
+        "role": "CF",
+        "number": 10,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "133498": {
+        "name": "F. De Vries",
+        "role": "LB",
+        "number": 15,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "133501": {
+        "name": "L. Rogerson",
+        "role": "RW",
+        "number": 27,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "43829": {
+        "name": "N. Moreno",
+        "role": "LW",
+        "number": 25,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "163972": {
+        "name": "M. Mata",
+        "role": "CF",
+        "number": 9,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "50951": {
+        "name": "J. Brimmer",
+        "role": "LM",
+        "number": 22,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "33697": {
+        "name": "N. Pijnaker",
+        "role": "LCB",
+        "number": 4,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "970048": {
+        "name": "A. Vojvodic",
+        "role": "SUB",
+        "number": 29,
+        "team": 1804,
+        "group": "Unresolved"
+      },
+      "818285": {
+        "name": "A. Robinson",
+        "role": "SUB",
+        "number": 30,
+        "team": 1804,
+        "group": "Unresolved"
+      },
+      "3443": {
+        "name": "F. Kurto",
+        "role": "GK",
+        "number": 12,
+        "team": 1804,
+        "group": "Goalkeepers"
+      },
+      "14355": {
+        "name": "M. Woud",
+        "role": "SUB",
+        "number": 1,
+        "team": 4177,
+        "group": "Unresolved"
+      },
+      "965685": {
+        "name": "L. Gillion",
+        "role": "SUB",
+        "number": 14,
+        "team": 4177,
+        "group": "Unresolved"
+      },
+      "285188": {
+        "name": "A. Paulsen",
+        "role": "GK",
+        "number": 12,
+        "team": 4177,
+        "group": "Goalkeepers"
+      }
+    },
+    "ids": [
+      "10623",
+      "133495",
+      "133498",
+      "133501",
+      "14736",
+      "163972",
+      "23418",
+      "285188",
+      "31147",
+      "33697",
+      "3443",
+      "38673",
+      "4322",
+      "43829",
+      "50951",
+      "50980",
+      "51006",
+      "51014",
+      "51044",
+      "51648",
+      "51713",
+      "51717",
+      "582974",
+      "624628",
+      "6871",
+      "808580",
+      "966116",
+      "966117",
+      "966118",
+      "966608",
+      "970049"
+    ],
+    "teams": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "length": 104,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 30140,
+        "duration_frames": 30130,
+        "duration_minutes": 50.22
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 30150,
+        "end_frame": 60280,
+        "duration_frames": 30130,
+        "duration_minutes": 50.22
+      }
+    ],
+    "tracking": "1996436_tracking.bin.gz",
+    "sha256": "ec87d9b34525cb722bf9c372c1900e7b211f646b0bd1bc50a886948650ed8c58",
+    "frames": 60261,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "1996436_actions.json.gz",
+      "sha256": "1b88a59e0a46e4d7e3313da0773105995e13b8f1dac26efca85cd32d593c2907"
+    },
+    "outcomes": {
+      "file": "1996436_outcomes.json.gz",
+      "sha256": "f9fc90df7f61cd6c31bbce025dd8ca88a285c61d385d7badf098640e278840fa"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "2006229": {
+    "home": "Melbourne City FC",
+    "away": "Macarthur FC",
+    "home_id": 2380,
+    "away_id": 1804,
+    "players": {
+      "159945": {
+        "name": "M. Caputo",
+        "role": "CF",
+        "number": 17,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "51655": {
+        "name": "L. Rose",
+        "role": "RM",
+        "number": 22,
+        "team": 1804,
+        "group": "Midfielders"
+      },
+      "808580": {
+        "name": "K. Adamson",
+        "role": "RWB",
+        "number": 20,
+        "team": 1804,
+        "group": "Full-backs / Wing-backs"
+      },
+      "795516": {
+        "name": "Y. Nicolaou",
+        "role": "RB",
+        "number": 33,
+        "team": 1804,
+        "group": "Full-backs / Wing-backs"
+      },
+      "11895": {
+        "name": "M. Jurman",
+        "role": "LCB",
+        "number": 5,
+        "team": 1804,
+        "group": "Centre-backs"
+      },
+      "179963": {
+        "name": "P. Makrillos",
+        "role": "CF",
+        "number": 11,
+        "team": 1804,
+        "group": "Forwards"
+      },
+      "51648": {
+        "name": "J. Hollman",
+        "role": "LM",
+        "number": 8,
+        "team": 1804,
+        "group": "Midfielders"
+      },
+      "966118": {
+        "name": "H. Sawyer",
+        "role": "CF",
+        "number": 28,
+        "team": 1804,
+        "group": "Forwards"
+      },
+      "50980": {
+        "name": "C. Ikonomidis",
+        "role": "CF",
+        "number": 9,
+        "team": 1804,
+        "group": "Forwards"
+      },
+      "966117": {
+        "name": "D. Bosnjak",
+        "role": "RW",
+        "number": 24,
+        "team": 1804,
+        "group": "Forwards"
+      },
+      "973077": {
+        "name": "M. Ghossaini",
+        "role": "CF",
+        "number": 50,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "972648": {
+        "name": "L. Wong",
+        "role": "CF",
+        "number": 41,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "22937": {
+        "name": "Y. Cohen",
+        "role": "RW",
+        "number": 10,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "51681": {
+        "name": "S. Ugarkovi\u0107",
+        "role": "CF",
+        "number": 6,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "771857": {
+        "name": "H. Politidis",
+        "role": "LW",
+        "number": 38,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "970049": {
+        "name": "F. Deli",
+        "role": "SUB",
+        "number": 23,
+        "team": 1804,
+        "group": "Unresolved"
+      },
+      "818285": {
+        "name": "A. Robinson",
+        "role": "SUB",
+        "number": 30,
+        "team": 1804,
+        "group": "Unresolved"
+      },
+      "51006": {
+        "name": "T. Uskok",
+        "role": "RCB",
+        "number": 6,
+        "team": 1804,
+        "group": "Centre-backs"
+      },
+      "6871": {
+        "name": "M. Jakoli\u0161",
+        "role": "CF",
+        "number": 44,
+        "team": 1804,
+        "group": "Forwards"
+      },
+      "51044": {
+        "name": "L. Brattan",
+        "role": "DM",
+        "number": 26,
+        "team": 1804,
+        "group": "Midfielders"
+      },
+      "5805": {
+        "name": "K. Boli",
+        "role": "CB",
+        "number": 39,
+        "team": 1804,
+        "group": "Centre-backs"
+      },
+      "51014": {
+        "name": "I. Vujica",
+        "role": "LWB",
+        "number": 13,
+        "team": 1804,
+        "group": "Full-backs / Wing-backs"
+      },
+      "3443": {
+        "name": "F. Kurto",
+        "role": "GK",
+        "number": 12,
+        "team": 1804,
+        "group": "Goalkeepers"
+      },
+      "12120": {
+        "name": "S. Khaoui",
+        "role": "RM",
+        "number": 95,
+        "team": 1804,
+        "group": "Midfielders"
+      },
+      "771858": {
+        "name": "J. Nieuwenhuizen",
+        "role": "SUB",
+        "number": 40,
+        "team": 2380,
+        "group": "Unresolved"
+      },
+      "51051": {
+        "name": "C. Talbot",
+        "role": "SUB",
+        "number": 2,
+        "team": 2380,
+        "group": "Unresolved"
+      },
+      "9520": {
+        "name": "S. Souprayen",
+        "role": "LCB",
+        "number": 26,
+        "team": 2380,
+        "group": "Centre-backs"
+      },
+      "771859": {
+        "name": "P. Beach",
+        "role": "GK",
+        "number": 33,
+        "team": 2380,
+        "group": "Goalkeepers"
+      },
+      "104563": {
+        "name": "N. Atkinson",
+        "role": "RB",
+        "number": 13,
+        "team": 2380,
+        "group": "Full-backs / Wing-backs"
+      },
+      "50992": {
+        "name": "K. Trewin",
+        "role": "LM",
+        "number": 27,
+        "team": 2380,
+        "group": "Midfielders"
+      },
+      "114464": {
+        "name": "G. Ferreyra",
+        "role": "RCB",
+        "number": 22,
+        "team": 2380,
+        "group": "Centre-backs"
+      },
+      "11891": {
+        "name": "A. Behich",
+        "role": "LB",
+        "number": 16,
+        "team": 2380,
+        "group": "Full-backs / Wing-backs"
+      },
+      "7252": {
+        "name": "M. Leckie",
+        "role": "RM",
+        "number": 7,
+        "team": 2380,
+        "group": "Midfielders"
+      },
+      "159941": {
+        "name": "M. Tilio",
+        "role": "RW",
+        "number": 23,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "26095": {
+        "name": "A. Kuen",
+        "role": "CF",
+        "number": 30,
+        "team": 2380,
+        "group": "Forwards"
+      },
+      "963054": {
+        "name": "K. Rahmani",
+        "role": "LW",
+        "number": 47,
+        "team": 2380,
+        "group": "Forwards"
+      }
+    },
+    "ids": [
+      "104563",
+      "114464",
+      "11891",
+      "11895",
+      "12120",
+      "159941",
+      "159945",
+      "179963",
+      "22937",
+      "26095",
+      "3443",
+      "50980",
+      "50992",
+      "51006",
+      "51014",
+      "51044",
+      "51648",
+      "51655",
+      "51681",
+      "5805",
+      "6871",
+      "7252",
+      "771857",
+      "771859",
+      "795516",
+      "808580",
+      "9520",
+      "963054",
+      "966117",
+      "966118",
+      "972648",
+      "973077"
+    ],
+    "teams": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "length": 105,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 28480,
+        "duration_frames": 28470,
+        "duration_minutes": 47.45
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 28490,
+        "end_frame": 59270,
+        "duration_frames": 30780,
+        "duration_minutes": 51.3
+      }
+    ],
+    "tracking": "2006229_tracking.bin.gz",
+    "sha256": "a0eb3e8d736981b28cb0ea8c52ebe034ac803f5e58a61b08444ac1f888287061",
+    "frames": 59251,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "2006229_actions.json.gz",
+      "sha256": "2db3b0328c1050bc97d1ec163c1bc3a89949d1220278a619a5da7e98ce90891b"
+    },
+    "outcomes": {
+      "file": "2006229_outcomes.json.gz",
+      "sha256": "51db775545c8c3d108e61f6726bf2953b4360ec824865dfb45ca9916f9bce58b"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "2006363": {
+    "home": "Melbourne Victory Football Club",
+    "away": "Central Coast Mariners Football Club",
+    "home_id": 868,
+    "away_id": 870,
+    "players": {
+      "923863": {
+        "name": "S. Kuzevski",
+        "role": "RB",
+        "number": 27,
+        "team": 870,
+        "group": "Full-backs / Wing-backs"
+      },
+      "797424": {
+        "name": "N. Duarte",
+        "role": "CF",
+        "number": 29,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "330380": {
+        "name": "D. Herrington",
+        "role": "RCB",
+        "number": 24,
+        "team": 870,
+        "group": "Centre-backs"
+      },
+      "795509": {
+        "name": "C. Theoharous",
+        "role": "LW",
+        "number": 7,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "966114": {
+        "name": "A. Faisal",
+        "role": "RW",
+        "number": 21,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "795511": {
+        "name": "N. Paull",
+        "role": "LB",
+        "number": 33,
+        "team": 870,
+        "group": "Full-backs / Wing-backs"
+      },
+      "34423": {
+        "name": "Mikael Doka",
+        "role": "CF",
+        "number": 10,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "795508": {
+        "name": "H. Steele",
+        "role": "LM",
+        "number": 16,
+        "team": 870,
+        "group": "Midfielders"
+      },
+      "923864": {
+        "name": "H. Eames",
+        "role": "RM",
+        "number": 36,
+        "team": 870,
+        "group": "Midfielders"
+      },
+      "795510": {
+        "name": "B. Kaltak",
+        "role": "LCB",
+        "number": 3,
+        "team": 870,
+        "group": "Centre-backs"
+      },
+      "10549": {
+        "name": "T. Sainsbury",
+        "role": "RCB",
+        "number": 4,
+        "team": 870,
+        "group": "Centre-backs"
+      },
+      "51683": {
+        "name": "L. Mauragis",
+        "role": "LW",
+        "number": 12,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "170488": {
+        "name": "Vitor Feij\u00e3o",
+        "role": "CF",
+        "number": 11,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "23930": {
+        "name": "S. Roux",
+        "role": "RB",
+        "number": 15,
+        "team": 870,
+        "group": "Full-backs / Wing-backs"
+      },
+      "795514": {
+        "name": "M. Di Pizio",
+        "role": "RW",
+        "number": 23,
+        "team": 870,
+        "group": "Forwards"
+      },
+      "11117": {
+        "name": "Z. Machach",
+        "role": "AM",
+        "number": 8,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "29075": {
+        "name": "N. Vergos",
+        "role": "CF",
+        "number": 9,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "51685": {
+        "name": "L. Jackson",
+        "role": "LCB",
+        "number": 4,
+        "team": 868,
+        "group": "Centre-backs"
+      },
+      "745320": {
+        "name": "Clarismario Rodrigues",
+        "role": "RW",
+        "number": 11,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "795521": {
+        "name": "A. Badolato",
+        "role": "RW",
+        "number": 23,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "157294": {
+        "name": "R. Teague",
+        "role": "RDM",
+        "number": 6,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "811820": {
+        "name": "K. Bos",
+        "role": "LB",
+        "number": 28,
+        "team": 868,
+        "group": "Full-backs / Wing-backs"
+      },
+      "159688": {
+        "name": "J. Valadon",
+        "role": "LDM",
+        "number": 14,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "50977": {
+        "name": "J. Rawlins",
+        "role": "RB",
+        "number": 22,
+        "team": 868,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51013": {
+        "name": "B. Hamill",
+        "role": "RCB",
+        "number": 5,
+        "team": 868,
+        "group": "Centre-backs"
+      },
+      "50979": {
+        "name": "B. Fornaroli",
+        "role": "CF",
+        "number": 10,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "51714": {
+        "name": "R. Piscopo",
+        "role": "AM",
+        "number": 27,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "50955": {
+        "name": "N. Velupillay",
+        "role": "LW",
+        "number": 17,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "9175": {
+        "name": "Roderick Miranda",
+        "role": "LCB",
+        "number": 21,
+        "team": 868,
+        "group": "Centre-backs"
+      },
+      "11885": {
+        "name": "D. Arzani",
+        "role": "RW",
+        "number": 7,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "967295": {
+        "name": "L. Scicluna",
+        "role": "SUB",
+        "number": 44,
+        "team": 870,
+        "group": "Unresolved"
+      },
+      "795512": {
+        "name": "J. Warshawsky",
+        "role": "SUB",
+        "number": 30,
+        "team": 870,
+        "group": "Unresolved"
+      },
+      "923862": {
+        "name": "D. Peraic-Cullen",
+        "role": "GK",
+        "number": 40,
+        "team": 870,
+        "group": "Goalkeepers"
+      },
+      "471017": {
+        "name": "J. Reec",
+        "role": "SUB",
+        "number": 19,
+        "team": 868,
+        "group": "Unresolved"
+      },
+      "956499": {
+        "name": "D. Graskoski",
+        "role": "SUB",
+        "number": 30,
+        "team": 868,
+        "group": "Unresolved"
+      },
+      "7698": {
+        "name": "M. Langerak",
+        "role": "GK",
+        "number": 1,
+        "team": 868,
+        "group": "Goalkeepers"
+      }
+    },
+    "ids": [
+      "10549",
+      "11117",
+      "11885",
+      "157294",
+      "159688",
+      "170488",
+      "23930",
+      "29075",
+      "330380",
+      "34423",
+      "50955",
+      "50977",
+      "50979",
+      "51013",
+      "51683",
+      "51685",
+      "51714",
+      "745320",
+      "7698",
+      "795508",
+      "795509",
+      "795510",
+      "795511",
+      "795514",
+      "795521",
+      "797424",
+      "811820",
+      "9175",
+      "923862",
+      "923863",
+      "923864",
+      "966114"
+    ],
+    "teams": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "length": 106,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 28950,
+        "duration_frames": 28940,
+        "duration_minutes": 48.23
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 28960,
+        "end_frame": 59090,
+        "duration_frames": 30130,
+        "duration_minutes": 50.22
+      }
+    ],
+    "tracking": "2006363_tracking.bin.gz",
+    "sha256": "1b928dff42701389e5c4c34e4222e17154ae1c0dd93024bb21f54d25674614e6",
+    "frames": 59072,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "2006363_actions.json.gz",
+      "sha256": "0c985ee3be2b570d72ca147deb5a197caadef09b9e67433f8cf5e738deb8ccc7"
+    },
+    "outcomes": {
+      "file": "2006363_outcomes.json.gz",
+      "sha256": "ae42ff0d977436f1339369fea28c02fab0734a722fd22b9e38d6ee37da31acd5"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "2007448": {
+    "home": "Perth Glory Football Club",
+    "away": "Brisbane Roar FC",
+    "home_id": 871,
+    "away_id": 1802,
+    "players": {
+      "287934": {
+        "name": "Walid Shour",
+        "role": "RM",
+        "number": 8,
+        "team": 1802,
+        "group": "Midfielders"
+      },
+      "800913": {
+        "name": "N. Amanatidis",
+        "role": "CF",
+        "number": 17,
+        "team": 1802,
+        "group": "Forwards"
+      },
+      "560882": {
+        "name": "F. B\u00e9renguer",
+        "role": "CF",
+        "number": 10,
+        "team": 1802,
+        "group": "Forwards"
+      },
+      "560983": {
+        "name": "A. Burke-Gilroy",
+        "role": "RB",
+        "number": 21,
+        "team": 1802,
+        "group": "Full-backs / Wing-backs"
+      },
+      "965695": {
+        "name": "S. Klein",
+        "role": "RM",
+        "number": 24,
+        "team": 1802,
+        "group": "Midfielders"
+      },
+      "560898": {
+        "name": "L. Zabala",
+        "role": "LB",
+        "number": 35,
+        "team": 1802,
+        "group": "Full-backs / Wing-backs"
+      },
+      "965697": {
+        "name": "L. Herrington",
+        "role": "RCB",
+        "number": 12,
+        "team": 1802,
+        "group": "Centre-backs"
+      },
+      "560986": {
+        "name": "K. Jelacic",
+        "role": "CF",
+        "number": 23,
+        "team": 1802,
+        "group": "Forwards"
+      },
+      "51002": {
+        "name": "J. O'Shea",
+        "role": "LM",
+        "number": 26,
+        "team": 1802,
+        "group": "Midfielders"
+      },
+      "69111": {
+        "name": "H. Bility",
+        "role": "LCB",
+        "number": 15,
+        "team": 1802,
+        "group": "Centre-backs"
+      },
+      "50966": {
+        "name": "B. Halloran",
+        "role": "RW",
+        "number": 27,
+        "team": 1802,
+        "group": "Forwards"
+      },
+      "560901": {
+        "name": "H. Hore",
+        "role": "LW",
+        "number": 13,
+        "team": 1802,
+        "group": "Forwards"
+      },
+      "37087": {
+        "name": "Asumah Abubakar",
+        "role": "CF",
+        "number": 11,
+        "team": 1802,
+        "group": "Forwards"
+      },
+      "51722": {
+        "name": "J. Hingert",
+        "role": "RB",
+        "number": 19,
+        "team": 1802,
+        "group": "Full-backs / Wing-backs"
+      },
+      "560987": {
+        "name": "T. Ostler",
+        "role": "RW",
+        "number": 20,
+        "team": 871,
+        "group": "Forwards"
+      },
+      "51053": {
+        "name": "P. Wood",
+        "role": "CF",
+        "number": 23,
+        "team": 871,
+        "group": "Forwards"
+      },
+      "809869": {
+        "name": "J. Anasmo",
+        "role": "RW",
+        "number": 31,
+        "team": 871,
+        "group": "Forwards"
+      },
+      "26920": {
+        "name": "Y. Misao",
+        "role": "LB",
+        "number": 17,
+        "team": 871,
+        "group": "Full-backs / Wing-backs"
+      },
+      "560989": {
+        "name": "T. Mr\u010dela",
+        "role": "RCB",
+        "number": 29,
+        "team": 871,
+        "group": "Centre-backs"
+      },
+      "458606": {
+        "name": "T. Mourdoukoutas",
+        "role": "LCB",
+        "number": 4,
+        "team": 871,
+        "group": "Centre-backs"
+      },
+      "795530": {
+        "name": "N. Pennington",
+        "role": "RM",
+        "number": 7,
+        "team": 871,
+        "group": "Midfielders"
+      },
+      "51007": {
+        "name": "L. Wales",
+        "role": "LW",
+        "number": 18,
+        "team": 871,
+        "group": "Forwards"
+      },
+      "966111": {
+        "name": "J. Pearman",
+        "role": "CF",
+        "number": 25,
+        "team": 871,
+        "group": "Forwards"
+      },
+      "211": {
+        "name": "A. Taggart",
+        "role": "CF",
+        "number": 22,
+        "team": 871,
+        "group": "Forwards"
+      },
+      "26981": {
+        "name": "T. Okamoto",
+        "role": "RB",
+        "number": 36,
+        "team": 871,
+        "group": "Full-backs / Wing-backs"
+      },
+      "12185": {
+        "name": "L. Amos",
+        "role": "LM",
+        "number": 21,
+        "team": 871,
+        "group": "Midfielders"
+      },
+      "23926": {
+        "name": "N. Mileusni\u0107",
+        "role": "RW",
+        "number": 10,
+        "team": 871,
+        "group": "Forwards"
+      },
+      "155687": {
+        "name": "Rafael Struick",
+        "role": "SUB",
+        "number": 7,
+        "team": 1802,
+        "group": "Unresolved"
+      },
+      "50999": {
+        "name": "M. Freke",
+        "role": "SUB",
+        "number": 1,
+        "team": 1802,
+        "group": "Unresolved"
+      },
+      "965698": {
+        "name": "J. Brazete",
+        "role": "SUB",
+        "number": 18,
+        "team": 1802,
+        "group": "Unresolved"
+      },
+      "50950": {
+        "name": "M. Acton",
+        "role": "GK",
+        "number": 29,
+        "team": 1802,
+        "group": "Goalkeepers"
+      },
+      "809345": {
+        "name": "Z. Lisolajski",
+        "role": "SUB",
+        "number": 15,
+        "team": 871,
+        "group": "Unresolved"
+      },
+      "51694": {
+        "name": "T. Gomulka",
+        "role": "SUB",
+        "number": 12,
+        "team": 871,
+        "group": "Unresolved"
+      },
+      "560988": {
+        "name": "N. Blair",
+        "role": "SUB",
+        "number": 14,
+        "team": 871,
+        "group": "Unresolved"
+      },
+      "560985": {
+        "name": "C. Cook",
+        "role": "SUB",
+        "number": 13,
+        "team": 871,
+        "group": "Unresolved"
+      },
+      "51021": {
+        "name": "O. Sail",
+        "role": "GK",
+        "number": 1,
+        "team": 871,
+        "group": "Goalkeepers"
+      }
+    },
+    "ids": [
+      "12185",
+      "211",
+      "23926",
+      "26920",
+      "26981",
+      "287934",
+      "37087",
+      "458606",
+      "50950",
+      "50966",
+      "51002",
+      "51007",
+      "51021",
+      "51053",
+      "51722",
+      "560882",
+      "560898",
+      "560901",
+      "560983",
+      "560986",
+      "560987",
+      "560989",
+      "69111",
+      "795530",
+      "800913",
+      "809869",
+      "965695",
+      "965697",
+      "966111"
+    ],
+    "teams": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "length": 105,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 28530,
+        "duration_frames": 28520,
+        "duration_minutes": 47.53
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 28540,
+        "end_frame": 58080,
+        "duration_frames": 29540,
+        "duration_minutes": 49.23
+      }
+    ],
+    "tracking": "2007448_tracking.bin.gz",
+    "sha256": "4e5fd81cd3525a56a9ee81b5137efbd4eab589615d18c7a6fda460e82ceea907",
+    "frames": 58062,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "2007448_actions.json.gz",
+      "sha256": "b9116144736968c637a66b772e3be5a857a9744e38e1d0d5a633dc75521ec918"
+    },
+    "outcomes": {
+      "file": "2007448_outcomes.json.gz",
+      "sha256": "2c9c8d4a39a8b8e16b540d79d9a2a019c92bb17cd81877a84e6f71c155214146"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "2011166": {
+    "home": "Wellington Phoenix FC",
+    "away": "Melbourne Victory Football Club",
+    "home_id": 867,
+    "away_id": 868,
+    "players": {
+      "50979": {
+        "name": "B. Fornaroli",
+        "role": "CF",
+        "number": 10,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "799092": {
+        "name": "M. Sheridan",
+        "role": "LM",
+        "number": 27,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "799453": {
+        "name": "N. Walker",
+        "role": "AM",
+        "number": 41,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "795521": {
+        "name": "A. Badolato",
+        "role": "RW",
+        "number": 23,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "11117": {
+        "name": "Z. Machach",
+        "role": "AM",
+        "number": 8,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "957734": {
+        "name": "C. Piper",
+        "role": "RM",
+        "number": 3,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "51015": {
+        "name": "A. Rufer",
+        "role": "DM",
+        "number": 14,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "29075": {
+        "name": "N. Vergos",
+        "role": "CF",
+        "number": 9,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "50955": {
+        "name": "N. Velupillay",
+        "role": "LW",
+        "number": 17,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "51714": {
+        "name": "R. Piscopo",
+        "role": "AM",
+        "number": 27,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "698137": {
+        "name": "I. Hughes",
+        "role": "RCB",
+        "number": 15,
+        "team": 867,
+        "group": "Centre-backs"
+      },
+      "698142": {
+        "name": "F. Conchie",
+        "role": "LM",
+        "number": 5,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "9175": {
+        "name": "Roderick Miranda",
+        "role": "RCB",
+        "number": 21,
+        "team": 868,
+        "group": "Centre-backs"
+      },
+      "23909": {
+        "name": "K. Barbarouses",
+        "role": "CF",
+        "number": 7,
+        "team": 867,
+        "group": "Forwards"
+      },
+      "51013": {
+        "name": "B. Hamill",
+        "role": "RCB",
+        "number": 5,
+        "team": 868,
+        "group": "Centre-backs"
+      },
+      "51685": {
+        "name": "L. Jackson",
+        "role": "LCB",
+        "number": 4,
+        "team": 868,
+        "group": "Centre-backs"
+      },
+      "51017": {
+        "name": "T. Payne",
+        "role": "RB",
+        "number": 6,
+        "team": 867,
+        "group": "Full-backs / Wing-backs"
+      },
+      "796012": {
+        "name": "F. Monge",
+        "role": "RDM",
+        "number": 18,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "51046": {
+        "name": "P. Retre",
+        "role": "AM",
+        "number": 8,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "157294": {
+        "name": "R. Teague",
+        "role": "RDM",
+        "number": 6,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "159688": {
+        "name": "J. Valadon",
+        "role": "LDM",
+        "number": 14,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "11885": {
+        "name": "D. Arzani",
+        "role": "RW",
+        "number": 7,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "50977": {
+        "name": "J. Rawlins",
+        "role": "RB",
+        "number": 22,
+        "team": 868,
+        "group": "Full-backs / Wing-backs"
+      },
+      "698141": {
+        "name": "L. Kelly-Heald",
+        "role": "LM",
+        "number": 18,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "27003": {
+        "name": "K. Nagasawa",
+        "role": "AM",
+        "number": 25,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "972687": {
+        "name": "L. Brooke-Smith",
+        "role": "AM",
+        "number": 29,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "26969": {
+        "name": "H. Ishige",
+        "role": "AM",
+        "number": 9,
+        "team": 867,
+        "group": "Midfielders"
+      },
+      "800322": {
+        "name": "J. Inserra",
+        "role": "SUB",
+        "number": 16,
+        "team": 868,
+        "group": "Unresolved"
+      },
+      "51678": {
+        "name": "J. Duncan",
+        "role": "SUB",
+        "number": 25,
+        "team": 868,
+        "group": "Unresolved"
+      },
+      "7698": {
+        "name": "M. Langerak",
+        "role": "GK",
+        "number": 1,
+        "team": 868,
+        "group": "Goalkeepers"
+      },
+      "811820": {
+        "name": "K. Bos",
+        "role": "LB",
+        "number": 28,
+        "team": 868,
+        "group": "Full-backs / Wing-backs"
+      },
+      "957736": {
+        "name": "J. Smith",
+        "role": "SUB",
+        "number": 39,
+        "team": 867,
+        "group": "Unresolved"
+      },
+      "801013": {
+        "name": "D. Boon",
+        "role": "SUB",
+        "number": 35,
+        "team": 867,
+        "group": "Unresolved"
+      },
+      "42510": {
+        "name": "S. Wootton",
+        "role": "LCB",
+        "number": 4,
+        "team": 867,
+        "group": "Centre-backs"
+      },
+      "51028": {
+        "name": "S. Sutton",
+        "role": "LB",
+        "number": 19,
+        "team": 867,
+        "group": "Full-backs / Wing-backs"
+      },
+      "34718": {
+        "name": "J. Oluwayemi",
+        "role": "GK",
+        "number": 1,
+        "team": 867,
+        "group": "Goalkeepers"
+      }
+    },
+    "ids": [
+      "11117",
+      "11885",
+      "157294",
+      "159688",
+      "23909",
+      "26969",
+      "27003",
+      "29075",
+      "34718",
+      "42510",
+      "50955",
+      "50977",
+      "50979",
+      "51013",
+      "51015",
+      "51017",
+      "51028",
+      "51046",
+      "51685",
+      "51714",
+      "698137",
+      "698141",
+      "698142",
+      "7698",
+      "795521",
+      "796012",
+      "799092",
+      "799453",
+      "811820",
+      "9175",
+      "957734",
+      "972687"
+    ],
+    "teams": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "length": 105,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 2300,
+        "end_frame": 31290,
+        "duration_frames": 28990,
+        "duration_minutes": 48.32
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 41090,
+        "end_frame": 71390,
+        "duration_frames": 30300,
+        "duration_minutes": 50.5
+      }
+    ],
+    "tracking": "2011166_tracking.bin.gz",
+    "sha256": "af50b85c7dfe9865f9cfdbc2c5a6b7f1ab5445432c65d99f82ec7386a8dc2b6e",
+    "frames": 59292,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "2011166_actions.json.gz",
+      "sha256": "c7fc284709d6b764507db85bff6f39438368b842d27c942092212334016b2af4"
+    },
+    "outcomes": {
+      "file": "2011166_outcomes.json.gz",
+      "sha256": "5b548f8fd554224147eaa5be046471d8be273437f008dd8c055b6ff40f58991a"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "2013725": {
+    "home": "Western United",
+    "away": "Sydney Football Club",
+    "home_id": 1803,
+    "away_id": 869,
+    "players": {
+      "813317": {
+        "name": "T. Quintal",
+        "role": "AM",
+        "number": 20,
+        "team": 869,
+        "group": "Midfielders"
+      },
+      "998256": {
+        "name": "K. Shaw",
+        "role": "LCB",
+        "number": 42,
+        "team": 869,
+        "group": "Centre-backs"
+      },
+      "25534": {
+        "name": "A. Ouahim",
+        "role": "LW",
+        "number": 8,
+        "team": 869,
+        "group": "Forwards"
+      },
+      "51690": {
+        "name": "R. Najjarine",
+        "role": "RW",
+        "number": 7,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "809670": {
+        "name": "J. Lauton",
+        "role": "RM",
+        "number": 44,
+        "team": 1803,
+        "group": "Midfielders"
+      },
+      "810406": {
+        "name": "C. Shamoon",
+        "role": "RB",
+        "number": 29,
+        "team": 1803,
+        "group": "Full-backs / Wing-backs"
+      },
+      "818554": {
+        "name": "A. Walatee",
+        "role": "LW",
+        "number": 20,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "818284": {
+        "name": "O. Lavale",
+        "role": "CF",
+        "number": 5,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "966307": {
+        "name": "W. Kennedy",
+        "role": "SUB",
+        "number": 37,
+        "team": 869,
+        "group": "Unresolved"
+      },
+      "1000644": {
+        "name": "M. Macallister",
+        "role": "SUB",
+        "number": 36,
+        "team": 869,
+        "group": "Unresolved"
+      },
+      "796478": {
+        "name": "J. Lacey",
+        "role": "SUB",
+        "number": 29,
+        "team": 869,
+        "group": "Unresolved"
+      },
+      "51047": {
+        "name": "A. Redmayne",
+        "role": "SUB",
+        "number": 1,
+        "team": 869,
+        "group": "Unresolved"
+      },
+      "795544": {
+        "name": "W. Kamijo",
+        "role": "RM",
+        "number": 24,
+        "team": 869,
+        "group": "Midfielders"
+      },
+      "51644": {
+        "name": "R. Grant",
+        "role": "RWB",
+        "number": 23,
+        "team": 869,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51000": {
+        "name": "J. Courtney-Perkins",
+        "role": "LCB",
+        "number": 4,
+        "team": 869,
+        "group": "Centre-backs"
+      },
+      "931987": {
+        "name": "H. Devenish-Meares",
+        "role": "GK",
+        "number": 12,
+        "team": 869,
+        "group": "Goalkeepers"
+      },
+      "2858": {
+        "name": "Douglas Costa",
+        "role": "CF",
+        "number": 11,
+        "team": 869,
+        "group": "Forwards"
+      },
+      "133854": {
+        "name": "A. Segecic",
+        "role": "LW",
+        "number": 7,
+        "team": 869,
+        "group": "Forwards"
+      },
+      "560894": {
+        "name": "A. Popovic",
+        "role": "RCB",
+        "number": 41,
+        "team": 869,
+        "group": "Centre-backs"
+      },
+      "51045": {
+        "name": "A. C\u00e1ceres",
+        "role": "LM",
+        "number": 17,
+        "team": 869,
+        "group": "Midfielders"
+      },
+      "51048": {
+        "name": "J. King",
+        "role": "CB",
+        "number": 16,
+        "team": 869,
+        "group": "Centre-backs"
+      },
+      "18573": {
+        "name": "J. Lolley",
+        "role": "LWB",
+        "number": 10,
+        "team": 869,
+        "group": "Full-backs / Wing-backs"
+      },
+      "133853": {
+        "name": "J. Kucharski",
+        "role": "RW",
+        "number": 25,
+        "team": 869,
+        "group": "Forwards"
+      },
+      "811891": {
+        "name": "M. Vonja",
+        "role": "SUB",
+        "number": 70,
+        "team": 1803,
+        "group": "Unresolved"
+      },
+      "811052": {
+        "name": "L. Vickery",
+        "role": "SUB",
+        "number": 37,
+        "team": 1803,
+        "group": "Unresolved"
+      },
+      "560916": {
+        "name": "N. Boti\u0107",
+        "role": "CF",
+        "number": 19,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "159946": {
+        "name": "M. Sutton",
+        "role": "GK",
+        "number": 33,
+        "team": 1803,
+        "group": "Goalkeepers"
+      },
+      "23883": {
+        "name": "J. Donachie",
+        "role": "RCB",
+        "number": 4,
+        "team": 1803,
+        "group": "Centre-backs"
+      },
+      "957737": {
+        "name": "D. Leonard",
+        "role": "LCB",
+        "number": 30,
+        "team": 1803,
+        "group": "Centre-backs"
+      },
+      "23922": {
+        "name": "B. Garuccio",
+        "role": "LB",
+        "number": 17,
+        "team": 1803,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51675": {
+        "name": "A. Thurgate",
+        "role": "LM",
+        "number": 32,
+        "team": 1803,
+        "group": "Midfielders"
+      },
+      "26844": {
+        "name": "R. Danzaki",
+        "role": "LW",
+        "number": 77,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "51008": {
+        "name": "T. Imai",
+        "role": "RB",
+        "number": 6,
+        "team": 1803,
+        "group": "Full-backs / Wing-backs"
+      },
+      "560917": {
+        "name": "R. Bozinovski",
+        "role": "RM",
+        "number": 23,
+        "team": 1803,
+        "group": "Midfielders"
+      },
+      "795527": {
+        "name": "M. Grimaldi",
+        "role": "RW",
+        "number": 10,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "795529": {
+        "name": "M. Ruhs",
+        "role": "CF",
+        "number": 24,
+        "team": 1803,
+        "group": "Forwards"
+      }
+    },
+    "ids": [
+      "133853",
+      "133854",
+      "159946",
+      "18573",
+      "23883",
+      "23922",
+      "25534",
+      "26844",
+      "2858",
+      "51000",
+      "51008",
+      "51045",
+      "51048",
+      "51644",
+      "51675",
+      "51690",
+      "560894",
+      "560916",
+      "560917",
+      "795527",
+      "795529",
+      "795544",
+      "809670",
+      "810406",
+      "813317",
+      "818284",
+      "818554",
+      "931987",
+      "957737",
+      "998256"
+    ],
+    "teams": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "length": 106,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 4040,
+        "end_frame": 31930,
+        "duration_frames": 27890,
+        "duration_minutes": 46.48
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 40960,
+        "end_frame": 69860,
+        "duration_frames": 28900,
+        "duration_minutes": 48.17
+      }
+    ],
+    "tracking": "2013725_tracking.bin.gz",
+    "sha256": "3c62a86b0fc538728fbbf368b691336121fde9f5163b62fc63e8520b07d35218",
+    "frames": 56792,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "2013725_actions.json.gz",
+      "sha256": "5fb227943d82ccdac9be07308e767286104b4e06cdd26afa31cdddfd107bf8bb"
+    },
+    "outcomes": {
+      "file": "2013725_outcomes.json.gz",
+      "sha256": "6d62c5d3fe01c12fe317629a6d79485203e970d07ea16862c4d0eda626845df6"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "2015213": {
+    "home": "Western United",
+    "away": "Auckland FC",
+    "home_id": 1803,
+    "away_id": 4177,
+    "players": {
+      "51713": {
+        "name": "C. Elliott",
+        "role": "RB",
+        "number": 17,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "38673": {
+        "name": "G. May",
+        "role": "CF",
+        "number": 10,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "795527": {
+        "name": "M. Grimaldi",
+        "role": "LW",
+        "number": 10,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "51008": {
+        "name": "T. Imai",
+        "role": "RB",
+        "number": 6,
+        "team": 1803,
+        "group": "Full-backs / Wing-backs"
+      },
+      "809670": {
+        "name": "J. Lauton",
+        "role": "RM",
+        "number": 44,
+        "team": 1803,
+        "group": "Midfielders"
+      },
+      "560917": {
+        "name": "R. Bozinovski",
+        "role": "RM",
+        "number": 23,
+        "team": 1803,
+        "group": "Midfielders"
+      },
+      "818284": {
+        "name": "O. Lavale",
+        "role": "CF",
+        "number": 5,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "795529": {
+        "name": "M. Ruhs",
+        "role": "CF",
+        "number": 24,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "31147": {
+        "name": "T. Smith",
+        "role": "LCB",
+        "number": 5,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "624628": {
+        "name": "J. Randall",
+        "role": "CF",
+        "number": 21,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "43829": {
+        "name": "N. Moreno",
+        "role": "LW",
+        "number": 25,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "50951": {
+        "name": "J. Brimmer",
+        "role": "LM",
+        "number": 22,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "51690": {
+        "name": "R. Najjarine",
+        "role": "RW",
+        "number": 7,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "810406": {
+        "name": "C. Shamoon",
+        "role": "RB",
+        "number": 29,
+        "team": 1803,
+        "group": "Full-backs / Wing-backs"
+      },
+      "818554": {
+        "name": "A. Walatee",
+        "role": "LW",
+        "number": 20,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "14355": {
+        "name": "M. Woud",
+        "role": "SUB",
+        "number": 1,
+        "team": 4177,
+        "group": "Unresolved"
+      },
+      "133495": {
+        "name": "C. Howieson",
+        "role": "SUB",
+        "number": 7,
+        "team": 4177,
+        "group": "Unresolved"
+      },
+      "14736": {
+        "name": "L. Verstraete",
+        "role": "RM",
+        "number": 6,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "133501": {
+        "name": "L. Rogerson",
+        "role": "RW",
+        "number": 27,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "4322": {
+        "name": "H. Sakai",
+        "role": "RB",
+        "number": 2,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51667": {
+        "name": "D. Hall",
+        "role": "RCB",
+        "number": 23,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "285188": {
+        "name": "A. Paulsen",
+        "role": "GK",
+        "number": 12,
+        "team": 4177,
+        "group": "Goalkeepers"
+      },
+      "33697": {
+        "name": "N. Pijnaker",
+        "role": "LCB",
+        "number": 4,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "163972": {
+        "name": "M. Mata",
+        "role": "CF",
+        "number": 9,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "582974": {
+        "name": "M. Francois",
+        "role": "LW",
+        "number": 11,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "23418": {
+        "name": "F. Gallegos",
+        "role": "LM",
+        "number": 28,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "133498": {
+        "name": "F. De Vries",
+        "role": "LB",
+        "number": 15,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "811891": {
+        "name": "M. Vonja",
+        "role": "SUB",
+        "number": 70,
+        "team": 1803,
+        "group": "Unresolved"
+      },
+      "811052": {
+        "name": "L. Vickery",
+        "role": "SUB",
+        "number": 37,
+        "team": 1803,
+        "group": "Unresolved"
+      },
+      "560916": {
+        "name": "N. Boti\u0107",
+        "role": "CF",
+        "number": 19,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "159946": {
+        "name": "M. Sutton",
+        "role": "GK",
+        "number": 33,
+        "team": 1803,
+        "group": "Goalkeepers"
+      },
+      "23883": {
+        "name": "J. Donachie",
+        "role": "RCB",
+        "number": 4,
+        "team": 1803,
+        "group": "Centre-backs"
+      },
+      "957737": {
+        "name": "D. Leonard",
+        "role": "LCB",
+        "number": 30,
+        "team": 1803,
+        "group": "Centre-backs"
+      },
+      "23922": {
+        "name": "B. Garuccio",
+        "role": "LB",
+        "number": 17,
+        "team": 1803,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51675": {
+        "name": "A. Thurgate",
+        "role": "LM",
+        "number": 32,
+        "team": 1803,
+        "group": "Midfielders"
+      },
+      "26844": {
+        "name": "R. Danzaki",
+        "role": "RW",
+        "number": 77,
+        "team": 1803,
+        "group": "Forwards"
+      }
+    },
+    "ids": [
+      "133498",
+      "133501",
+      "14736",
+      "159946",
+      "163972",
+      "23418",
+      "23883",
+      "23922",
+      "26844",
+      "285188",
+      "31147",
+      "33697",
+      "38673",
+      "4322",
+      "43829",
+      "50951",
+      "51008",
+      "51667",
+      "51675",
+      "51690",
+      "51713",
+      "560916",
+      "560917",
+      "582974",
+      "624628",
+      "795527",
+      "795529",
+      "809670",
+      "810406",
+      "818284",
+      "818554",
+      "957737"
+    ],
+    "teams": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "length": 106,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 2210,
+        "end_frame": 31040,
+        "duration_frames": 28830,
+        "duration_minutes": 48.05
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 40280,
+        "end_frame": 71350,
+        "duration_frames": 31070,
+        "duration_minutes": 51.78
+      }
+    ],
+    "tracking": "2015213_tracking.bin.gz",
+    "sha256": "333e505632084289176b789be8640168b844e665e0aeaf47c217ae7f8bcd2202",
+    "frames": 59902,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "2015213_actions.json.gz",
+      "sha256": "6aa4620d2e79b9e93dd89a964d63cf342b8ae26d41abdabf72ad204e94acf197"
+    },
+    "outcomes": {
+      "file": "2015213_outcomes.json.gz",
+      "sha256": "dc4e94a92bbf1f8021f059075364ac89029e58bc796b8285749f79dac8d33fcc"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "2016236": {
+    "home": "Western United",
+    "away": "Adelaide United Football Club",
+    "home_id": 1803,
+    "away_id": 866,
+    "players": {
+      "50971": {
+        "name": "Y. Dukuly",
+        "role": "LW",
+        "number": 19,
+        "team": 866,
+        "group": "Forwards"
+      },
+      "51646": {
+        "name": "J. Yull",
+        "role": "LDM",
+        "number": 12,
+        "team": 866,
+        "group": "Midfielders"
+      },
+      "50963": {
+        "name": "J. Elsey",
+        "role": "CF",
+        "number": 4,
+        "team": 866,
+        "group": "Forwards"
+      },
+      "50949": {
+        "name": "J. Barnett",
+        "role": "RDM",
+        "number": 14,
+        "team": 866,
+        "group": "Midfielders"
+      },
+      "1002177": {
+        "name": "H. Crawford",
+        "role": "RW",
+        "number": 58,
+        "team": 866,
+        "group": "Forwards"
+      },
+      "50959": {
+        "name": "S. Mauk",
+        "role": "AM",
+        "number": 6,
+        "team": 866,
+        "group": "Midfielders"
+      },
+      "23925": {
+        "name": "R. Kitto",
+        "role": "LW",
+        "number": 7,
+        "team": 866,
+        "group": "Forwards"
+      },
+      "809759": {
+        "name": "P. Kikianis",
+        "role": "LCB",
+        "number": 51,
+        "team": 866,
+        "group": "Centre-backs"
+      },
+      "560895": {
+        "name": "Isaias",
+        "role": "RDM",
+        "number": 8,
+        "team": 866,
+        "group": "Midfielders"
+      },
+      "51005": {
+        "name": "D. Pierias",
+        "role": "RB",
+        "number": 20,
+        "team": 866,
+        "group": "Full-backs / Wing-backs"
+      },
+      "797295": {
+        "name": "L. Jovanovic",
+        "role": "CF",
+        "number": 9,
+        "team": 866,
+        "group": "Forwards"
+      },
+      "42513": {
+        "name": "Z. Clough",
+        "role": "RW",
+        "number": 10,
+        "team": 866,
+        "group": "Forwards"
+      },
+      "560893": {
+        "name": "E. Alagich",
+        "role": "LDM",
+        "number": 55,
+        "team": 866,
+        "group": "Midfielders"
+      },
+      "4792": {
+        "name": "Javi L\u00f3pez",
+        "role": "LB",
+        "number": 21,
+        "team": 866,
+        "group": "Full-backs / Wing-backs"
+      },
+      "26766": {
+        "name": "B. Vriends",
+        "role": "RCB",
+        "number": 3,
+        "team": 866,
+        "group": "Centre-backs"
+      },
+      "795520": {
+        "name": "T. Russell",
+        "role": "RB",
+        "number": 13,
+        "team": 1803,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51690": {
+        "name": "R. Najjarine",
+        "role": "RW",
+        "number": 7,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "818284": {
+        "name": "O. Lavale",
+        "role": "CF",
+        "number": 5,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "26994": {
+        "name": "H. Ibusuki",
+        "role": "CF",
+        "number": 9,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "818554": {
+        "name": "A. Walatee",
+        "role": "LW",
+        "number": 20,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "51008": {
+        "name": "T. Imai",
+        "role": "RB",
+        "number": 6,
+        "team": 1803,
+        "group": "Full-backs / Wing-backs"
+      },
+      "560917": {
+        "name": "R. Bozinovski",
+        "role": "RM",
+        "number": 23,
+        "team": 1803,
+        "group": "Midfielders"
+      },
+      "957737": {
+        "name": "D. Leonard",
+        "role": "LCB",
+        "number": 30,
+        "team": 1803,
+        "group": "Centre-backs"
+      },
+      "23922": {
+        "name": "B. Garuccio",
+        "role": "LB",
+        "number": 17,
+        "team": 1803,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51675": {
+        "name": "A. Thurgate",
+        "role": "LM",
+        "number": 32,
+        "team": 1803,
+        "group": "Midfielders"
+      },
+      "26844": {
+        "name": "R. Danzaki",
+        "role": "LW",
+        "number": 77,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "560916": {
+        "name": "N. Boti\u0107",
+        "role": "CF",
+        "number": 19,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "795529": {
+        "name": "M. Ruhs",
+        "role": "CF",
+        "number": 24,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "795527": {
+        "name": "M. Grimaldi",
+        "role": "RW",
+        "number": 10,
+        "team": 1803,
+        "group": "Forwards"
+      },
+      "23883": {
+        "name": "J. Donachie",
+        "role": "RCB",
+        "number": 4,
+        "team": 1803,
+        "group": "Centre-backs"
+      },
+      "50968": {
+        "name": "J. Delianov",
+        "role": "SUB",
+        "number": 1,
+        "team": 866,
+        "group": "Unresolved"
+      },
+      "18811": {
+        "name": "B. Folami",
+        "role": "SUB",
+        "number": 17,
+        "team": 866,
+        "group": "Unresolved"
+      },
+      "969677": {
+        "name": "M. Vartuli",
+        "role": "GK",
+        "number": 13,
+        "team": 866,
+        "group": "Goalkeepers"
+      },
+      "811891": {
+        "name": "M. Vonja",
+        "role": "SUB",
+        "number": 70,
+        "team": 1803,
+        "group": "Unresolved"
+      },
+      "809670": {
+        "name": "J. Lauton",
+        "role": "SUB",
+        "number": 44,
+        "team": 1803,
+        "group": "Unresolved"
+      },
+      "159946": {
+        "name": "M. Sutton",
+        "role": "GK",
+        "number": 33,
+        "team": 1803,
+        "group": "Goalkeepers"
+      }
+    },
+    "ids": [
+      "1002177",
+      "159946",
+      "23883",
+      "23922",
+      "23925",
+      "26766",
+      "26844",
+      "26994",
+      "42513",
+      "4792",
+      "50949",
+      "50959",
+      "50963",
+      "50971",
+      "51005",
+      "51008",
+      "51646",
+      "51675",
+      "51690",
+      "560893",
+      "560895",
+      "560916",
+      "560917",
+      "795520",
+      "795527",
+      "795529",
+      "797295",
+      "809759",
+      "818284",
+      "818554",
+      "957737",
+      "969677"
+    ],
+    "teams": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "length": 106,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 1170,
+        "end_frame": 31720,
+        "duration_frames": 30550,
+        "duration_minutes": 50.92
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 41060,
+        "end_frame": 70550,
+        "duration_frames": 29490,
+        "duration_minutes": 49.15
+      }
+    ],
+    "tracking": "2016236_tracking.bin.gz",
+    "sha256": "e78655afb12a285a031173768683f8db95fa41b185efe121be3dcf85004044e4",
+    "frames": 60042,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "2016236_actions.json.gz",
+      "sha256": "0a222cd76b8f9015ed973ff801f38f0efcdbedad3b22e648117c7a8441d2cf01"
+    },
+    "outcomes": {
+      "file": "2016236_outcomes.json.gz",
+      "sha256": "af54d66d381d262ebc25c9c0cf351e6692f5c4f80f6671753273cece0f2a86f3"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "2017461": {
+    "home": "Melbourne Victory Football Club",
+    "away": "Auckland FC",
+    "home_id": 868,
+    "away_id": 4177,
+    "players": {
+      "795521": {
+        "name": "A. Badolato",
+        "role": "RW",
+        "number": 23,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "965685": {
+        "name": "L. Gillion",
+        "role": "LW",
+        "number": 14,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "31147": {
+        "name": "T. Smith",
+        "role": "CB",
+        "number": 5,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "50955": {
+        "name": "N. Velupillay",
+        "role": "LW",
+        "number": 17,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "23418": {
+        "name": "F. Gallegos",
+        "role": "LM",
+        "number": 28,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "50951": {
+        "name": "J. Brimmer",
+        "role": "LM",
+        "number": 22,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "133498": {
+        "name": "F. De Vries",
+        "role": "LB",
+        "number": 15,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51713": {
+        "name": "C. Elliott",
+        "role": "LWB",
+        "number": 17,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "133501": {
+        "name": "L. Rogerson",
+        "role": "RW",
+        "number": 27,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "582974": {
+        "name": "M. Francois",
+        "role": "LW",
+        "number": 11,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "43829": {
+        "name": "N. Moreno",
+        "role": "CF",
+        "number": 25,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "624628": {
+        "name": "J. Randall",
+        "role": "CF",
+        "number": 21,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "11117": {
+        "name": "Z. Machach",
+        "role": "AM",
+        "number": 8,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "51714": {
+        "name": "R. Piscopo",
+        "role": "AM",
+        "number": 27,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "745320": {
+        "name": "Clarismario Rodrigues",
+        "role": "LW",
+        "number": 11,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "50979": {
+        "name": "B. Fornaroli",
+        "role": "CF",
+        "number": 10,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "50977": {
+        "name": "J. Rawlins",
+        "role": "RCB",
+        "number": 22,
+        "team": 868,
+        "group": "Centre-backs"
+      },
+      "14355": {
+        "name": "M. Woud",
+        "role": "SUB",
+        "number": 1,
+        "team": 4177,
+        "group": "Unresolved"
+      },
+      "133495": {
+        "name": "C. Howieson",
+        "role": "SUB",
+        "number": 7,
+        "team": 4177,
+        "group": "Unresolved"
+      },
+      "33697": {
+        "name": "N. Pijnaker",
+        "role": "LCB",
+        "number": 4,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "14736": {
+        "name": "L. Verstraete",
+        "role": "RM",
+        "number": 6,
+        "team": 4177,
+        "group": "Midfielders"
+      },
+      "4322": {
+        "name": "H. Sakai",
+        "role": "RB",
+        "number": 2,
+        "team": 4177,
+        "group": "Full-backs / Wing-backs"
+      },
+      "38673": {
+        "name": "G. May",
+        "role": "CF",
+        "number": 10,
+        "team": 4177,
+        "group": "Forwards"
+      },
+      "51667": {
+        "name": "D. Hall",
+        "role": "RCB",
+        "number": 23,
+        "team": 4177,
+        "group": "Centre-backs"
+      },
+      "285188": {
+        "name": "A. Paulsen",
+        "role": "GK",
+        "number": 12,
+        "team": 4177,
+        "group": "Goalkeepers"
+      },
+      "1008911": {
+        "name": "L. Didulica",
+        "role": "SUB",
+        "number": 38,
+        "team": 868,
+        "group": "Unresolved"
+      },
+      "795504": {
+        "name": "C. Siciliano",
+        "role": "SUB",
+        "number": 40,
+        "team": 868,
+        "group": "Unresolved"
+      },
+      "157294": {
+        "name": "R. Teague",
+        "role": "RDM",
+        "number": 6,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "51685": {
+        "name": "L. Jackson",
+        "role": "LCB",
+        "number": 4,
+        "team": 868,
+        "group": "Centre-backs"
+      },
+      "811820": {
+        "name": "K. Bos",
+        "role": "LB",
+        "number": 28,
+        "team": 868,
+        "group": "Full-backs / Wing-backs"
+      },
+      "159688": {
+        "name": "J. Valadon",
+        "role": "LDM",
+        "number": 14,
+        "team": 868,
+        "group": "Midfielders"
+      },
+      "800322": {
+        "name": "J. Inserra",
+        "role": "RB",
+        "number": 16,
+        "team": 868,
+        "group": "Full-backs / Wing-backs"
+      },
+      "51678": {
+        "name": "J. Duncan",
+        "role": "GK",
+        "number": 25,
+        "team": 868,
+        "group": "Goalkeepers"
+      },
+      "29075": {
+        "name": "N. Vergos",
+        "role": "CF",
+        "number": 9,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "11885": {
+        "name": "D. Arzani",
+        "role": "RW",
+        "number": 7,
+        "team": 868,
+        "group": "Forwards"
+      },
+      "51013": {
+        "name": "B. Hamill",
+        "role": "RCB",
+        "number": 5,
+        "team": 868,
+        "group": "Centre-backs"
+      }
+    },
+    "ids": [
+      "11117",
+      "11885",
+      "133498",
+      "133501",
+      "14736",
+      "157294",
+      "159688",
+      "23418",
+      "285188",
+      "29075",
+      "31147",
+      "33697",
+      "38673",
+      "4322",
+      "43829",
+      "50951",
+      "50955",
+      "50977",
+      "50979",
+      "51013",
+      "51667",
+      "51678",
+      "51685",
+      "51713",
+      "51714",
+      "582974",
+      "624628",
+      "745320",
+      "795521",
+      "800322",
+      "811820",
+      "965685"
+    ],
+    "teams": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "length": 105,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 2510,
+        "end_frame": 30210,
+        "duration_frames": 27700,
+        "duration_minutes": 46.17
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 39670,
+        "end_frame": 70420,
+        "duration_frames": 30750,
+        "duration_minutes": 51.25
+      }
+    ],
+    "tracking": "2017461_tracking.bin.gz",
+    "sha256": "70565329ee11a9aab1038c7176715fdcae591fad18e326ca297ad093ff99e685",
+    "frames": 58452,
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "2017461_actions.json.gz",
+      "sha256": "f161b51896f954d3f3831c70e712168ff588619773e9775d9b0ff08277db952f"
+    },
+    "outcomes": {
+      "file": "2017461_outcomes.json.gz",
+      "sha256": "ab6b6eb1b66873ffac69c11374fd5d28c3e79d1462b9d6eece7eb5753d2bd142"
+    },
+    "population": "all",
+    "measurements": "qualified",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "spatial": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    }
+  },
+  "1874553": {
+    "home": "Brisbane Roar FC",
+    "away": "Adelaide United Football Club",
+    "home_id": 1802,
+    "away_id": 866,
+    "length": 105,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 28990,
+        "duration_frames": 28980,
+        "duration_minutes": 48.3
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 29000,
+        "end_frame": 60300,
+        "duration_frames": 31300,
+        "duration_minutes": 52.17
+      }
+    ],
+    "frames": 60282,
+    "ids": [
+      "155687",
+      "18811",
+      "23925",
+      "26766",
+      "287934",
+      "42513",
+      "50949",
+      "50950",
+      "50959",
+      "50962",
+      "50966",
+      "50968",
+      "50973",
+      "50994",
+      "50999",
+      "51002",
+      "51005",
+      "51043",
+      "51050",
+      "51646",
+      "51686",
+      "560882",
+      "560893",
+      "560895",
+      "560898",
+      "560983",
+      "560986",
+      "69111",
+      "795500",
+      "795537",
+      "797295",
+      "808608",
+      "809759",
+      "965695",
+      "965698",
+      "969677"
+    ],
+    "teams": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "players": {
+      "795500": {
+        "team": 866,
+        "role": "RW",
+        "name": "P. Madanha",
+        "group": "Forwards"
+      },
+      "51646": {
+        "team": 866,
+        "role": "AM",
+        "name": "J. Yull",
+        "group": "Midfielders"
+      },
+      "560895": {
+        "team": 866,
+        "role": "AM",
+        "name": "Isaias",
+        "group": "Midfielders"
+      },
+      "18811": {
+        "team": 866,
+        "role": "LW",
+        "name": "B. Folami",
+        "group": "Forwards"
+      },
+      "51686": {
+        "team": 866,
+        "role": "CF",
+        "name": "A. Goodwin",
+        "group": "Forwards"
+      },
+      "23925": {
+        "team": 866,
+        "role": "LB",
+        "name": "R. Kitto",
+        "group": "Full-backs / Wing-backs"
+      },
+      "809759": {
+        "team": 866,
+        "role": "LCB",
+        "name": "P. Kikianis",
+        "group": "Centre-backs"
+      },
+      "560893": {
+        "team": 866,
+        "role": "LDM",
+        "name": "E. Alagich",
+        "group": "Midfielders"
+      },
+      "51005": {
+        "team": 866,
+        "role": "RB",
+        "name": "D. Pierias",
+        "group": "Full-backs / Wing-backs"
+      },
+      "26766": {
+        "team": 866,
+        "role": "RCB",
+        "name": "B. Vriends",
+        "group": "Centre-backs"
+      },
+      "50949": {
+        "team": 866,
+        "role": "RDM",
+        "name": "J. Barnett",
+        "group": "Midfielders"
+      },
+      "42513": {
+        "team": 866,
+        "role": "RW",
+        "name": "Z. Clough",
+        "group": "Forwards"
+      },
+      "50959": {
+        "team": 866,
+        "role": "AM",
+        "name": "S. Mauk",
+        "group": "Midfielders"
+      },
+      "797295": {
+        "team": 866,
+        "role": "CF",
+        "name": "L. Jovanovic",
+        "group": "Forwards"
+      },
+      "808608": {
+        "team": 866,
+        "role": "LW",
+        "name": "A. Ayoubi",
+        "group": "Forwards"
+      },
+      "965695": {
+        "team": 1802,
+        "role": "RDM",
+        "name": "S. Klein",
+        "group": "Midfielders"
+      },
+      "155687": {
+        "team": 1802,
+        "role": "CF",
+        "name": "Rafael Struick",
+        "group": "Forwards"
+      },
+      "965698": {
+        "team": 1802,
+        "role": "LDM",
+        "name": "J. Brazete",
+        "group": "Midfielders"
+      },
+      "51043": {
+        "team": 1802,
+        "role": "RDM",
+        "name": "H. Van Der Saag",
+        "group": "Midfielders"
+      },
+      "560882": {
+        "team": 1802,
+        "role": "LW",
+        "name": "F. B\u00e9renguer",
+        "group": "Forwards"
+      },
+      "560986": {
+        "team": 1802,
+        "role": "RW",
+        "name": "K. Jelacic",
+        "group": "Forwards"
+      },
+      "51002": {
+        "team": 1802,
+        "role": "AM",
+        "name": "J. O'Shea",
+        "group": "Midfielders"
+      },
+      "69111": {
+        "team": 1802,
+        "role": "RCB",
+        "name": "H. Bility",
+        "group": "Centre-backs"
+      },
+      "51050": {
+        "team": 1802,
+        "role": "LCB",
+        "name": "B. Warland",
+        "group": "Centre-backs"
+      },
+      "560983": {
+        "team": 1802,
+        "role": "RB",
+        "name": "A. Burke-Gilroy",
+        "group": "Full-backs / Wing-backs"
+      },
+      "287934": {
+        "team": 1802,
+        "role": "LDM",
+        "name": "Walid Shour",
+        "group": "Midfielders"
+      },
+      "50994": {
+        "team": 1802,
+        "role": "LB",
+        "name": "C. Brown",
+        "group": "Full-backs / Wing-backs"
+      },
+      "795537": {
+        "team": 1802,
+        "role": "CF",
+        "name": "T. Waddingham",
+        "group": "Forwards"
+      },
+      "50966": {
+        "team": 1802,
+        "role": "LW",
+        "name": "B. Halloran",
+        "group": "Forwards"
+      },
+      "50973": {
+        "team": 1802,
+        "role": "RDM",
+        "name": "J. Caletti",
+        "group": "Midfielders"
+      },
+      "969677": {
+        "team": 866,
+        "role": "SUB",
+        "name": "M. Vartuli",
+        "group": "Unresolved"
+      },
+      "50962": {
+        "team": 866,
+        "role": "SUB",
+        "name": "J. Cavallo",
+        "group": "Unresolved"
+      },
+      "50968": {
+        "team": 866,
+        "role": "GK",
+        "name": "J. Delianov",
+        "group": "Goalkeepers"
+      },
+      "50950": {
+        "team": 1802,
+        "role": "SUB",
+        "name": "M. Acton",
+        "group": "Unresolved"
+      },
+      "560898": {
+        "team": 1802,
+        "role": "SUB",
+        "name": "L. Zabala",
+        "group": "Unresolved"
+      },
+      "50999": {
+        "team": 1802,
+        "role": "GK",
+        "name": "M. Freke",
+        "group": "Goalkeepers"
+      }
+    },
+    "tracking": "1874553_tracking.bin.gz",
+    "sha256": "e4bc23670476d7a5581625623eaba62c138f1ca19ab77b768c29e1098ad0ccdd",
+    "max_rounding_m": 0.05000000000000426,
+    "qualification": "Historical only",
+    "actions": {
+      "file": "1874553_actions.json.gz",
+      "sha256": "6396d3883e0c347353d94b21d17508cde70009540236ee07370ee87a34a1c69a"
+    },
+    "outcomes": {
+      "file": "1874553_outcomes.json.gz",
+      "sha256": "df49378b145598f3ea9f40e4d83e4254b605855194cb2cd40a373f5c16e0b700"
+    },
+    "population": "evaluation",
+    "measurements": "partial",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "spatial": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    },
+    "measurementScope": "historical support",
+    "provenance": "Frozen-model evaluation \u00b7 historical suppression only. Anticipatory, spatial and moving-ball measurements are unavailable. Prior P1\u2013P3 research exposure."
+  },
+  "1886347": {
+    "home": "Auckland FC",
+    "away": "Newcastle United Jets FC",
+    "home_id": 4177,
+    "away_id": 1805,
+    "length": 104,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 27790,
+        "duration_frames": 27780,
+        "duration_minutes": 46.3
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 27800,
+        "end_frame": 59060,
+        "duration_frames": 31260,
+        "duration_minutes": 52.1
+      }
+    ],
+    "frames": 59042,
+    "ids": [
+      "133495",
+      "133498",
+      "133501",
+      "14355",
+      "14736",
+      "163972",
+      "176224",
+      "23418",
+      "23928",
+      "285188",
+      "31147",
+      "33697",
+      "38673",
+      "43829",
+      "50951",
+      "50978",
+      "50983",
+      "51009",
+      "51649",
+      "51667",
+      "51713",
+      "560992",
+      "735573",
+      "735574",
+      "735578",
+      "795505",
+      "795506",
+      "795507",
+      "797297",
+      "800320",
+      "808965",
+      "965684",
+      "965685",
+      "966120",
+      "966124",
+      "966125"
+    ],
+    "teams": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "players": {
+      "38673": {
+        "team": 4177,
+        "role": "CF",
+        "name": "G. May",
+        "group": "Forwards"
+      },
+      "51713": {
+        "team": 4177,
+        "role": "RB",
+        "name": "C. Elliott",
+        "group": "Full-backs / Wing-backs"
+      },
+      "50951": {
+        "team": 4177,
+        "role": "CF",
+        "name": "J. Brimmer",
+        "group": "Forwards"
+      },
+      "50978": {
+        "team": 1805,
+        "role": "LDM",
+        "name": "C. Timmins",
+        "group": "Midfielders"
+      },
+      "133498": {
+        "team": 4177,
+        "role": "LB",
+        "name": "F. De Vries",
+        "group": "Full-backs / Wing-backs"
+      },
+      "33697": {
+        "team": 4177,
+        "role": "LCB",
+        "name": "N. Pijnaker",
+        "group": "Centre-backs"
+      },
+      "51667": {
+        "team": 4177,
+        "role": "RCB",
+        "name": "D. Hall",
+        "group": "Centre-backs"
+      },
+      "14736": {
+        "team": 4177,
+        "role": "DM",
+        "name": "L. Verstraete",
+        "group": "Midfielders"
+      },
+      "966125": {
+        "team": 1805,
+        "role": "SUB",
+        "name": "W. Will Dobson",
+        "group": "Unresolved"
+      },
+      "966124": {
+        "team": 1805,
+        "role": "SUB",
+        "name": "N. James",
+        "group": "Unresolved"
+      },
+      "808965": {
+        "team": 1805,
+        "role": "SUB",
+        "name": "N. Grimaldi",
+        "group": "Unresolved"
+      },
+      "735573": {
+        "team": 1805,
+        "role": "LW",
+        "name": "T. Aquilina",
+        "group": "Forwards"
+      },
+      "51009": {
+        "team": 1805,
+        "role": "GK",
+        "name": "R. Scott",
+        "group": "Goalkeepers"
+      },
+      "176224": {
+        "team": 1805,
+        "role": "RCB",
+        "name": "P. Cancar",
+        "group": "Centre-backs"
+      },
+      "735578": {
+        "team": 1805,
+        "role": "LB",
+        "name": "M. Natta",
+        "group": "Full-backs / Wing-backs"
+      },
+      "735574": {
+        "team": 1805,
+        "role": "RDM",
+        "name": "K. Grozos",
+        "group": "Midfielders"
+      },
+      "50983": {
+        "team": 1805,
+        "role": "RB",
+        "name": "D. Ingham",
+        "group": "Full-backs / Wing-backs"
+      },
+      "51649": {
+        "team": 1805,
+        "role": "LCB",
+        "name": "A. \u0160u\u0161njar",
+        "group": "Centre-backs"
+      },
+      "965685": {
+        "team": 4177,
+        "role": "LW",
+        "name": "L. Gillion",
+        "group": "Forwards"
+      },
+      "795506": {
+        "team": 1805,
+        "role": "CF",
+        "name": "C. Taylor",
+        "group": "Forwards"
+      },
+      "797297": {
+        "team": 1805,
+        "role": "AM",
+        "name": "M. Scarcella",
+        "group": "Midfielders"
+      },
+      "560992": {
+        "team": 1805,
+        "role": "AM",
+        "name": "D. Wilmering",
+        "group": "Midfielders"
+      },
+      "800320": {
+        "team": 1805,
+        "role": "LDM",
+        "name": "J. Vidic",
+        "group": "Midfielders"
+      },
+      "43829": {
+        "team": 4177,
+        "role": "RW",
+        "name": "N. Moreno",
+        "group": "Forwards"
+      },
+      "31147": {
+        "team": 4177,
+        "role": "CB",
+        "name": "T. Smith",
+        "group": "Centre-backs"
+      },
+      "163972": {
+        "team": 4177,
+        "role": "CF",
+        "name": "M. Mata",
+        "group": "Forwards"
+      },
+      "133501": {
+        "team": 4177,
+        "role": "RW",
+        "name": "L. Rogerson",
+        "group": "Forwards"
+      },
+      "23418": {
+        "team": 4177,
+        "role": "AM",
+        "name": "F. Gallegos",
+        "group": "Midfielders"
+      },
+      "795507": {
+        "team": 1805,
+        "role": "AM",
+        "name": "L. Bayliss",
+        "group": "Midfielders"
+      },
+      "795505": {
+        "team": 1805,
+        "role": "RW",
+        "name": "E. Adams",
+        "group": "Forwards"
+      },
+      "966120": {
+        "team": 1805,
+        "role": "CF",
+        "name": "B. Gibson",
+        "group": "Forwards"
+      },
+      "23928": {
+        "team": 4177,
+        "role": "SUB",
+        "name": "S. Galloway",
+        "group": "Unresolved"
+      },
+      "14355": {
+        "team": 4177,
+        "role": "SUB",
+        "name": "M. Woud",
+        "group": "Unresolved"
+      },
+      "965684": {
+        "team": 4177,
+        "role": "SUB",
+        "name": "L. Toomey",
+        "group": "Unresolved"
+      },
+      "133495": {
+        "team": 4177,
+        "role": "SUB",
+        "name": "C. Howieson",
+        "group": "Unresolved"
+      },
+      "285188": {
+        "team": 4177,
+        "role": "GK",
+        "name": "A. Paulsen",
+        "group": "Goalkeepers"
+      }
+    },
+    "tracking": "1886347_tracking.bin.gz",
+    "sha256": "4eaa4325f5783947f8ca8d5c28d98c06420fa6cb445ad64088b026e435ef37b6",
+    "max_rounding_m": 0.05000000000000426,
+    "qualification": "Historical only",
+    "actions": {
+      "file": "1886347_actions.json.gz",
+      "sha256": "7c7fa7747a0283d01789318bfae7e14d72551f0cf3b14910925ea339d0e1c193"
+    },
+    "outcomes": {
+      "file": "1886347_outcomes.json.gz",
+      "sha256": "285a4bf5ace77a4eca9da861f6df79a2c037862e5036a41c6c01b0a15b6c0936"
+    },
+    "population": "evaluation",
+    "measurements": "partial",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "spatial": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    },
+    "measurementScope": "historical support",
+    "provenance": "Frozen-model evaluation \u00b7 historical suppression only. Anticipatory, spatial and moving-ball measurements are unavailable. Prior P1\u2013P3 research exposure."
+  },
+  "1996435": {
+    "home": "Sydney Football Club",
+    "away": "Adelaide United Football Club",
+    "home_id": 869,
+    "away_id": 866,
+    "length": 105,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 28020,
+        "duration_frames": 28010,
+        "duration_minutes": 46.68
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 28030,
+        "end_frame": 57620,
+        "duration_frames": 29590,
+        "duration_minutes": 49.32
+      }
+    ],
+    "frames": 57602,
+    "ids": [
+      "133852",
+      "133853",
+      "133854",
+      "17231",
+      "18573",
+      "25534",
+      "26766",
+      "28293",
+      "2858",
+      "42513",
+      "50949",
+      "50959",
+      "50962",
+      "50971",
+      "51000",
+      "51005",
+      "51045",
+      "51047",
+      "51644",
+      "51646",
+      "51686",
+      "560893",
+      "560895",
+      "795544",
+      "795547",
+      "797295",
+      "808608",
+      "809070",
+      "809759",
+      "813317",
+      "931987",
+      "962802",
+      "966307",
+      "973078",
+      "998256",
+      "998257"
+    ],
+    "teams": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "players": {
+      "962802": {
+        "team": 866,
+        "role": "AM",
+        "name": "R. White",
+        "group": "Midfielders"
+      },
+      "133854": {
+        "team": 869,
+        "role": "RDM",
+        "name": "A. Segecic",
+        "group": "Midfielders"
+      },
+      "25534": {
+        "team": 869,
+        "role": "LW",
+        "name": "A. Ouahim",
+        "group": "Forwards"
+      },
+      "560895": {
+        "team": 866,
+        "role": "RDM",
+        "name": "Isaias",
+        "group": "Midfielders"
+      },
+      "973078": {
+        "team": 866,
+        "role": "LB",
+        "name": "F. Talladira",
+        "group": "Full-backs / Wing-backs"
+      },
+      "133852": {
+        "team": 869,
+        "role": "RDM",
+        "name": "C. Hollman",
+        "group": "Midfielders"
+      },
+      "2858": {
+        "team": 869,
+        "role": "CF",
+        "name": "Douglas Costa",
+        "group": "Forwards"
+      },
+      "809759": {
+        "team": 866,
+        "role": "LCB",
+        "name": "P. Kikianis",
+        "group": "Centre-backs"
+      },
+      "17231": {
+        "team": 869,
+        "role": "CF",
+        "name": "P. Klimala",
+        "group": "Forwards"
+      },
+      "42513": {
+        "team": 866,
+        "role": "RW",
+        "name": "Z. Clough",
+        "group": "Forwards"
+      },
+      "560893": {
+        "team": 866,
+        "role": "LDM",
+        "name": "E. Alagich",
+        "group": "Midfielders"
+      },
+      "808608": {
+        "team": 866,
+        "role": "RW",
+        "name": "A. Ayoubi",
+        "group": "Forwards"
+      },
+      "50971": {
+        "team": 866,
+        "role": "LW",
+        "name": "Y. Dukuly",
+        "group": "Forwards"
+      },
+      "133853": {
+        "team": 869,
+        "role": "LW",
+        "name": "J. Kucharski",
+        "group": "Forwards"
+      },
+      "51000": {
+        "team": 869,
+        "role": "LB",
+        "name": "J. Courtney-Perkins",
+        "group": "Full-backs / Wing-backs"
+      },
+      "50959": {
+        "team": 866,
+        "role": "AM",
+        "name": "S. Mauk",
+        "group": "Midfielders"
+      },
+      "18573": {
+        "team": 869,
+        "role": "RW",
+        "name": "J. Lolley",
+        "group": "Forwards"
+      },
+      "795547": {
+        "team": 869,
+        "role": "RB",
+        "name": "Z. de Jesus",
+        "group": "Full-backs / Wing-backs"
+      },
+      "26766": {
+        "team": 866,
+        "role": "RCB",
+        "name": "B. Vriends",
+        "group": "Centre-backs"
+      },
+      "51646": {
+        "team": 866,
+        "role": "LW",
+        "name": "J. Yull",
+        "group": "Forwards"
+      },
+      "51005": {
+        "team": 866,
+        "role": "RB",
+        "name": "D. Pierias",
+        "group": "Full-backs / Wing-backs"
+      },
+      "50949": {
+        "team": 866,
+        "role": "RDM",
+        "name": "J. Barnett",
+        "group": "Midfielders"
+      },
+      "797295": {
+        "team": 866,
+        "role": "CF",
+        "name": "L. Jovanovic",
+        "group": "Forwards"
+      },
+      "51686": {
+        "team": 866,
+        "role": "CF",
+        "name": "A. Goodwin",
+        "group": "Forwards"
+      },
+      "998257": {
+        "team": 866,
+        "role": "SUB",
+        "name": "O. Page",
+        "group": "Unresolved"
+      },
+      "50962": {
+        "team": 866,
+        "role": "SUB",
+        "name": "J. Cavallo",
+        "group": "Unresolved"
+      },
+      "809070": {
+        "team": 866,
+        "role": "GK",
+        "name": "E. Cox",
+        "group": "Goalkeepers"
+      },
+      "966307": {
+        "team": 869,
+        "role": "SUB",
+        "name": "W. Kennedy",
+        "group": "Unresolved"
+      },
+      "795544": {
+        "team": 869,
+        "role": "SUB",
+        "name": "W. Kamijo",
+        "group": "Unresolved"
+      },
+      "813317": {
+        "team": 869,
+        "role": "SUB",
+        "name": "T. Quintal",
+        "group": "Unresolved"
+      },
+      "51047": {
+        "team": 869,
+        "role": "SUB",
+        "name": "A. Redmayne",
+        "group": "Unresolved"
+      },
+      "51644": {
+        "team": 869,
+        "role": "RCB",
+        "name": "R. Grant",
+        "group": "Centre-backs"
+      },
+      "28293": {
+        "team": 869,
+        "role": "LDM",
+        "name": "L\u00e9o Sena",
+        "group": "Midfielders"
+      },
+      "998256": {
+        "team": 869,
+        "role": "LCB",
+        "name": "K. Shaw",
+        "group": "Centre-backs"
+      },
+      "931987": {
+        "team": 869,
+        "role": "GK",
+        "name": "H. Devenish-Meares",
+        "group": "Goalkeepers"
+      },
+      "51045": {
+        "team": 869,
+        "role": "AM",
+        "name": "A. C\u00e1ceres",
+        "group": "Midfielders"
+      }
+    },
+    "tracking": "1996435_tracking.bin.gz",
+    "sha256": "b7327ce617bd06b1ab087ee36813e664e8a83423cb556681b937c95016d36755",
+    "max_rounding_m": 0.05000000000000426,
+    "qualification": "Historical only",
+    "actions": {
+      "file": "1996435_actions.json.gz",
+      "sha256": "12c9a03036278fc70c15938c1f2494a4deaf97c5928c2591a8d8c0127f4c6e6e"
+    },
+    "outcomes": {
+      "file": "1996435_outcomes.json.gz",
+      "sha256": "c96a51c58a351facce04722d76b8f5e6151434146d0106f1b9489d26c9993ec2"
+    },
+    "population": "repeat",
+    "measurements": "partial",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "spatial": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    },
+    "measurementScope": "historical support",
+    "provenance": "Repeat holdout \u00b7 historical suppression only. Anticipatory, spatial and moving-ball measurements are unavailable. Previously inspected match."
+  },
+  "2007721": {
+    "home": "Auckland FC",
+    "away": "Central Coast Mariners Football Club",
+    "home_id": 4177,
+    "away_id": 870,
+    "length": 104,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 27710,
+        "duration_frames": 27700,
+        "duration_minutes": 46.17
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 27720,
+        "end_frame": 57560,
+        "duration_frames": 29840,
+        "duration_minutes": 49.73
+      }
+    ],
+    "frames": 57542,
+    "ids": [
+      "10549",
+      "133495",
+      "133498",
+      "133501",
+      "14355",
+      "170488",
+      "23418",
+      "23930",
+      "285188",
+      "29856",
+      "31147",
+      "330380",
+      "34423",
+      "38673",
+      "4322",
+      "43829",
+      "50951",
+      "51667",
+      "51668",
+      "51683",
+      "51713",
+      "582974",
+      "624628",
+      "795508",
+      "795509",
+      "795510",
+      "795511",
+      "795512",
+      "795514",
+      "797424",
+      "923862",
+      "923864",
+      "965684",
+      "965691",
+      "965692",
+      "966114"
+    ],
+    "teams": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "players": {
+      "23930": {
+        "team": 870,
+        "role": "RWB",
+        "name": "S. Roux",
+        "group": "Full-backs / Wing-backs"
+      },
+      "797424": {
+        "team": 870,
+        "role": "CF",
+        "name": "N. Duarte",
+        "group": "Forwards"
+      },
+      "795514": {
+        "team": 870,
+        "role": "LW",
+        "name": "M. Di Pizio",
+        "group": "Forwards"
+      },
+      "795508": {
+        "team": 870,
+        "role": "RM",
+        "name": "H. Steele",
+        "group": "Midfielders"
+      },
+      "966114": {
+        "team": 870,
+        "role": "RW",
+        "name": "A. Faisal",
+        "group": "Forwards"
+      },
+      "10549": {
+        "team": 870,
+        "role": "CB",
+        "name": "T. Sainsbury",
+        "group": "Centre-backs"
+      },
+      "795511": {
+        "team": 870,
+        "role": "LCB",
+        "name": "N. Paull",
+        "group": "Centre-backs"
+      },
+      "51683": {
+        "team": 870,
+        "role": "LWB",
+        "name": "L. Mauragis",
+        "group": "Full-backs / Wing-backs"
+      },
+      "795510": {
+        "team": 870,
+        "role": "RCB",
+        "name": "B. Kaltak",
+        "group": "Centre-backs"
+      },
+      "29856": {
+        "team": 870,
+        "role": "LM",
+        "name": "A. McCalmont",
+        "group": "Midfielders"
+      },
+      "170488": {
+        "team": 870,
+        "role": "RW",
+        "name": "Vitor Feij\u00e3o",
+        "group": "Forwards"
+      },
+      "34423": {
+        "team": 870,
+        "role": "RWB",
+        "name": "Mikael Doka",
+        "group": "Full-backs / Wing-backs"
+      },
+      "923864": {
+        "team": 870,
+        "role": "RM",
+        "name": "H. Eames",
+        "group": "Midfielders"
+      },
+      "51668": {
+        "team": 870,
+        "role": "CF",
+        "name": "A. Kuol",
+        "group": "Forwards"
+      },
+      "795509": {
+        "team": 870,
+        "role": "LW",
+        "name": "C. Theoharous",
+        "group": "Forwards"
+      },
+      "582974": {
+        "team": 4177,
+        "role": "LW",
+        "name": "M. Francois",
+        "group": "Forwards"
+      },
+      "965684": {
+        "team": 4177,
+        "role": "RF",
+        "name": "L. Toomey",
+        "group": "Forwards"
+      },
+      "965691": {
+        "team": 4177,
+        "role": "CF",
+        "name": "J. Bidois",
+        "group": "Forwards"
+      },
+      "133495": {
+        "team": 4177,
+        "role": "CF",
+        "name": "C. Howieson",
+        "group": "Forwards"
+      },
+      "51713": {
+        "team": 4177,
+        "role": "RWB",
+        "name": "C. Elliott",
+        "group": "Full-backs / Wing-backs"
+      },
+      "133501": {
+        "team": 4177,
+        "role": "RW",
+        "name": "L. Rogerson",
+        "group": "Forwards"
+      },
+      "38673": {
+        "team": 4177,
+        "role": "CF",
+        "name": "G. May",
+        "group": "Forwards"
+      },
+      "31147": {
+        "team": 4177,
+        "role": "LCB",
+        "name": "T. Smith",
+        "group": "Centre-backs"
+      },
+      "4322": {
+        "team": 4177,
+        "role": "RB",
+        "name": "H. Sakai",
+        "group": "Full-backs / Wing-backs"
+      },
+      "23418": {
+        "team": 4177,
+        "role": "LM",
+        "name": "F. Gallegos",
+        "group": "Midfielders"
+      },
+      "133498": {
+        "team": 4177,
+        "role": "LB",
+        "name": "F. De Vries",
+        "group": "Full-backs / Wing-backs"
+      },
+      "51667": {
+        "team": 4177,
+        "role": "RCB",
+        "name": "D. Hall",
+        "group": "Centre-backs"
+      },
+      "50951": {
+        "team": 4177,
+        "role": "RM",
+        "name": "J. Brimmer",
+        "group": "Midfielders"
+      },
+      "43829": {
+        "team": 4177,
+        "role": "LW",
+        "name": "N. Moreno",
+        "group": "Forwards"
+      },
+      "624628": {
+        "team": 4177,
+        "role": "CF",
+        "name": "J. Randall",
+        "group": "Forwards"
+      },
+      "795512": {
+        "team": 870,
+        "role": "SUB",
+        "name": "J. Warshawsky",
+        "group": "Unresolved"
+      },
+      "330380": {
+        "team": 870,
+        "role": "SUB",
+        "name": "D. Herrington",
+        "group": "Unresolved"
+      },
+      "923862": {
+        "team": 870,
+        "role": "GK",
+        "name": "D. Peraic-Cullen",
+        "group": "Goalkeepers"
+      },
+      "14355": {
+        "team": 4177,
+        "role": "SUB",
+        "name": "M. Woud",
+        "group": "Unresolved"
+      },
+      "965692": {
+        "team": 4177,
+        "role": "SUB",
+        "name": "Adama Coulibaly",
+        "group": "Unresolved"
+      },
+      "285188": {
+        "team": 4177,
+        "role": "GK",
+        "name": "A. Paulsen",
+        "group": "Goalkeepers"
+      }
+    },
+    "tracking": "2007721_tracking.bin.gz",
+    "sha256": "a40de7b67087a4ee69c821fa4c1af207cd2e696e0ccc48c7e61ddcf0b944a533",
+    "max_rounding_m": 0.05000000000000426,
+    "qualification": "Historical only",
+    "actions": {
+      "file": "2007721_actions.json.gz",
+      "sha256": "a610195b7028691c9e73601ce64b376202fe84a511ad90e0af1b04b5bb83c114"
+    },
+    "outcomes": {
+      "file": "2007721_outcomes.json.gz",
+      "sha256": "d1dfb19a2c69da593ff8d9e80bf6de41dc945d075462f9eaf954daba75a6a684"
+    },
+    "population": "evaluation",
+    "measurements": "partial",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "spatial": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    },
+    "measurementScope": "historical support",
+    "provenance": "Frozen-model evaluation \u00b7 historical suppression only. Anticipatory, spatial and moving-ball measurements are unavailable. Prior P1\u2013P3 research exposure."
+  },
+  "2010085": {
+    "home": "Melbourne City FC",
+    "away": "Central Coast Mariners Football Club",
+    "home_id": 2380,
+    "away_id": 870,
+    "length": 106,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 29440,
+        "duration_frames": 29430,
+        "duration_minutes": 49.05
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 29450,
+        "end_frame": 58990,
+        "duration_frames": 29540,
+        "duration_minutes": 49.23
+      }
+    ],
+    "frames": 58972,
+    "ids": [
+      "1003833",
+      "104563",
+      "10549",
+      "114464",
+      "11891",
+      "159941",
+      "159945",
+      "170488",
+      "22937",
+      "23930",
+      "26095",
+      "29856",
+      "330380",
+      "34423",
+      "50992",
+      "51051",
+      "51668",
+      "51681",
+      "51683",
+      "771855",
+      "771857",
+      "771859",
+      "795151",
+      "795508",
+      "795509",
+      "795510",
+      "795511",
+      "795512",
+      "795514",
+      "797424",
+      "923862",
+      "9520",
+      "963054",
+      "966114",
+      "967295",
+      "972648"
+    ],
+    "teams": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "players": {
+      "23930": {
+        "team": 870,
+        "role": "RWB",
+        "name": "S. Roux",
+        "group": "Full-backs / Wing-backs"
+      },
+      "797424": {
+        "team": 870,
+        "role": "CF",
+        "name": "N. Duarte",
+        "group": "Forwards"
+      },
+      "795514": {
+        "team": 870,
+        "role": "RW",
+        "name": "M. Di Pizio",
+        "group": "Forwards"
+      },
+      "967295": {
+        "team": 870,
+        "role": "RDM",
+        "name": "L. Scicluna",
+        "group": "Midfielders"
+      },
+      "966114": {
+        "team": 870,
+        "role": "LW",
+        "name": "A. Faisal",
+        "group": "Forwards"
+      },
+      "795511": {
+        "team": 870,
+        "role": "LCB",
+        "name": "N. Paull",
+        "group": "Centre-backs"
+      },
+      "34423": {
+        "team": 870,
+        "role": "RWB",
+        "name": "Mikael Doka",
+        "group": "Full-backs / Wing-backs"
+      },
+      "51683": {
+        "team": 870,
+        "role": "LWB",
+        "name": "L. Mauragis",
+        "group": "Full-backs / Wing-backs"
+      },
+      "795510": {
+        "team": 870,
+        "role": "RCB",
+        "name": "B. Kaltak",
+        "group": "Centre-backs"
+      },
+      "29856": {
+        "team": 870,
+        "role": "LM",
+        "name": "A. McCalmont",
+        "group": "Midfielders"
+      },
+      "10549": {
+        "team": 870,
+        "role": "CB",
+        "name": "T. Sainsbury",
+        "group": "Centre-backs"
+      },
+      "795508": {
+        "team": 870,
+        "role": "RM",
+        "name": "H. Steele",
+        "group": "Midfielders"
+      },
+      "795509": {
+        "team": 870,
+        "role": "LW",
+        "name": "C. Theoharous",
+        "group": "Forwards"
+      },
+      "51668": {
+        "team": 870,
+        "role": "CF",
+        "name": "A. Kuol",
+        "group": "Forwards"
+      },
+      "170488": {
+        "team": 870,
+        "role": "RW",
+        "name": "Vitor Feij\u00e3o",
+        "group": "Forwards"
+      },
+      "22937": {
+        "team": 2380,
+        "role": "RW",
+        "name": "Y. Cohen",
+        "group": "Forwards"
+      },
+      "51681": {
+        "team": 2380,
+        "role": "LM",
+        "name": "S. Ugarkovi\u0107",
+        "group": "Midfielders"
+      },
+      "972648": {
+        "team": 2380,
+        "role": "CF",
+        "name": "L. Wong",
+        "group": "Forwards"
+      },
+      "963054": {
+        "team": 2380,
+        "role": "LW",
+        "name": "K. Rahmani",
+        "group": "Forwards"
+      },
+      "51051": {
+        "team": 2380,
+        "role": "RB",
+        "name": "C. Talbot",
+        "group": "Full-backs / Wing-backs"
+      },
+      "104563": {
+        "team": 2380,
+        "role": "RB",
+        "name": "N. Atkinson",
+        "group": "Full-backs / Wing-backs"
+      },
+      "159945": {
+        "team": 2380,
+        "role": "RF",
+        "name": "M. Caputo",
+        "group": "Forwards"
+      },
+      "50992": {
+        "team": 2380,
+        "role": "DM",
+        "name": "K. Trewin",
+        "group": "Midfielders"
+      },
+      "114464": {
+        "team": 2380,
+        "role": "RCB",
+        "name": "G. Ferreyra",
+        "group": "Centre-backs"
+      },
+      "11891": {
+        "team": 2380,
+        "role": "LB",
+        "name": "A. Behich",
+        "group": "Full-backs / Wing-backs"
+      },
+      "159941": {
+        "team": 2380,
+        "role": "RM",
+        "name": "M. Tilio",
+        "group": "Midfielders"
+      },
+      "9520": {
+        "team": 2380,
+        "role": "LCB",
+        "name": "S. Souprayen",
+        "group": "Centre-backs"
+      },
+      "795151": {
+        "team": 2380,
+        "role": "LF",
+        "name": "M. Memeti",
+        "group": "Forwards"
+      },
+      "771855": {
+        "team": 2380,
+        "role": "LM",
+        "name": "A. Lopane",
+        "group": "Midfielders"
+      },
+      "26095": {
+        "team": 2380,
+        "role": "CF",
+        "name": "A. Kuen",
+        "group": "Forwards"
+      },
+      "795512": {
+        "team": 870,
+        "role": "SUB",
+        "name": "J. Warshawsky",
+        "group": "Unresolved"
+      },
+      "330380": {
+        "team": 870,
+        "role": "SUB",
+        "name": "D. Herrington",
+        "group": "Unresolved"
+      },
+      "923862": {
+        "team": 870,
+        "role": "GK",
+        "name": "D. Peraic-Cullen",
+        "group": "Goalkeepers"
+      },
+      "1003833": {
+        "team": 2380,
+        "role": "SUB",
+        "name": "L. Charles",
+        "group": "Unresolved"
+      },
+      "771857": {
+        "team": 2380,
+        "role": "SUB",
+        "name": "H. Politidis",
+        "group": "Unresolved"
+      },
+      "771859": {
+        "team": 2380,
+        "role": "GK",
+        "name": "P. Beach",
+        "group": "Goalkeepers"
+      }
+    },
+    "tracking": "2010085_tracking.bin.gz",
+    "sha256": "638ebca3da2a63a09e91befd32bd9a335f20dc0f4fb8ee58a150eeec08d7d5c6",
+    "max_rounding_m": 0.05000000000000426,
+    "qualification": "Historical only",
+    "actions": {
+      "file": "2010085_actions.json.gz",
+      "sha256": "60b002d1960362a0e2c5dc38cc4feb2785013dc79772098828e0fd1cfcb3115c"
+    },
+    "outcomes": {
+      "file": "2010085_outcomes.json.gz",
+      "sha256": "d1f8ac30dd667d19da03bb7d2d658b1dcc1a621a3a9db80bae0c526104e47706"
+    },
+    "population": "evaluation",
+    "measurements": "partial",
+    "coverage": {
+      "historical": {
+        "mechanical": "available",
+        "danger": "available"
+      },
+      "anticipatory": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "spatial": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    },
+    "measurementScope": "historical support",
+    "provenance": "Frozen-model evaluation \u00b7 historical suppression only. Anticipatory, spatial and moving-ball measurements are unavailable. Prior P1\u2013P3 research exposure."
+  },
+  "1925299": {
+    "home": "Brisbane Roar FC",
+    "away": "Perth Glory Football Club",
+    "home_id": 1802,
+    "away_id": 871,
+    "length": 105,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 30240,
+        "duration_frames": 30230,
+        "duration_minutes": 50.38
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 30250,
+        "end_frame": 61300,
+        "duration_frames": 31050,
+        "duration_minutes": 51.75
+      }
+    ],
+    "frames": 61282,
+    "ids": [
+      "11897",
+      "287934",
+      "333110",
+      "50950",
+      "50982",
+      "50999",
+      "51002",
+      "51021",
+      "51043",
+      "51050",
+      "51694",
+      "51722",
+      "560882",
+      "560898",
+      "560983",
+      "560984",
+      "560985",
+      "560986",
+      "560987",
+      "560988",
+      "560989",
+      "69111",
+      "795530",
+      "795533",
+      "795537",
+      "795541",
+      "796014",
+      "797298",
+      "809166",
+      "809869",
+      "965697",
+      "965698",
+      "966112",
+      "966113",
+      "966114",
+      "966115"
+    ],
+    "teams": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "players": {
+      "51050": {
+        "team": 1802,
+        "role": "LCB",
+        "name": "B. Warland",
+        "group": "Centre-backs"
+      },
+      "333110": {
+        "team": 1802,
+        "role": "RW",
+        "name": "N. Acosta",
+        "group": "Forwards"
+      },
+      "966112": {
+        "team": 871,
+        "role": "CF",
+        "name": "A. Bugarija",
+        "group": "Forwards"
+      },
+      "797298": {
+        "team": 1802,
+        "role": "RW",
+        "name": "A. Zimarino",
+        "group": "Forwards"
+      },
+      "560987": {
+        "team": 871,
+        "role": "RW",
+        "name": "T. Ostler",
+        "group": "Forwards"
+      },
+      "795530": {
+        "team": 871,
+        "role": "LM",
+        "name": "N. Pennington",
+        "group": "Midfielders"
+      },
+      "560986": {
+        "team": 1802,
+        "role": "LW",
+        "name": "K. Jelacic",
+        "group": "Forwards"
+      },
+      "51722": {
+        "team": 1802,
+        "role": "RB",
+        "name": "J. Hingert",
+        "group": "Full-backs / Wing-backs"
+      },
+      "809869": {
+        "team": 871,
+        "role": "LW",
+        "name": "J. Anasmo",
+        "group": "Forwards"
+      },
+      "51002": {
+        "team": 1802,
+        "role": "LDM",
+        "name": "J. O'Shea",
+        "group": "Midfielders"
+      },
+      "560988": {
+        "team": 871,
+        "role": "CF",
+        "name": "N. Blair",
+        "group": "Forwards"
+      },
+      "966113": {
+        "team": 871,
+        "role": "CF",
+        "name": "W. Freney",
+        "group": "Forwards"
+      },
+      "560882": {
+        "team": 1802,
+        "role": "AM",
+        "name": "F. B\u00e9renguer",
+        "group": "Midfielders"
+      },
+      "795533": {
+        "team": 871,
+        "role": "RW",
+        "name": "J. Carluccio",
+        "group": "Forwards"
+      },
+      "560989": {
+        "team": 871,
+        "role": "LCB",
+        "name": "T. Mr\u010dela",
+        "group": "Centre-backs"
+      },
+      "966115": {
+        "team": 871,
+        "role": "LW",
+        "name": "K. Ngo",
+        "group": "Forwards"
+      },
+      "795541": {
+        "team": 1802,
+        "role": "AM",
+        "name": "Q. MacNicol",
+        "group": "Midfielders"
+      },
+      "965698": {
+        "team": 1802,
+        "role": "RW",
+        "name": "J. Brazete",
+        "group": "Forwards"
+      },
+      "69111": {
+        "team": 1802,
+        "role": "LCB",
+        "name": "H. Bility",
+        "group": "Centre-backs"
+      },
+      "51021": {
+        "team": 871,
+        "role": "SUB",
+        "name": "O. Sail",
+        "group": "Unresolved"
+      },
+      "796014": {
+        "team": 871,
+        "role": "SUB",
+        "name": "L. Barr",
+        "group": "Unresolved"
+      },
+      "560984": {
+        "team": 871,
+        "role": "CF",
+        "name": "D. Williams",
+        "group": "Forwards"
+      },
+      "51694": {
+        "team": 871,
+        "role": "RM",
+        "name": "T. Gomulka",
+        "group": "Midfielders"
+      },
+      "11897": {
+        "team": 871,
+        "role": "RB",
+        "name": "J. Risdon",
+        "group": "Full-backs / Wing-backs"
+      },
+      "560985": {
+        "team": 871,
+        "role": "GK",
+        "name": "C. Cook",
+        "group": "Goalkeepers"
+      },
+      "809166": {
+        "team": 871,
+        "role": "RCB",
+        "name": "A. Lebib",
+        "group": "Centre-backs"
+      },
+      "50982": {
+        "team": 871,
+        "role": "LB",
+        "name": "R. Warland",
+        "group": "Full-backs / Wing-backs"
+      },
+      "966114": {
+        "team": 871,
+        "role": "LW",
+        "name": "A. Faisal",
+        "group": "Forwards"
+      },
+      "50950": {
+        "team": 1802,
+        "role": "SUB",
+        "name": "M. Acton",
+        "group": "Unresolved"
+      },
+      "560898": {
+        "team": 1802,
+        "role": "SUB",
+        "name": "L. Zabala",
+        "group": "Unresolved"
+      },
+      "287934": {
+        "team": 1802,
+        "role": "RDM",
+        "name": "Walid Shour",
+        "group": "Midfielders"
+      },
+      "795537": {
+        "team": 1802,
+        "role": "CF",
+        "name": "T. Waddingham",
+        "group": "Forwards"
+      },
+      "50999": {
+        "team": 1802,
+        "role": "GK",
+        "name": "M. Freke",
+        "group": "Goalkeepers"
+      },
+      "965697": {
+        "team": 1802,
+        "role": "RCB",
+        "name": "L. Herrington",
+        "group": "Centre-backs"
+      },
+      "560983": {
+        "team": 1802,
+        "role": "LB",
+        "name": "A. Burke-Gilroy",
+        "group": "Full-backs / Wing-backs"
+      },
+      "51043": {
+        "team": 1802,
+        "role": "RB",
+        "name": "H. Van Der Saag",
+        "group": "Full-backs / Wing-backs"
+      }
+    },
+    "tracking": "1925299_tracking.bin.gz",
+    "sha256": "7d68793901fde7c446904dea102501f806f822317e27377d04e9598c9b3ceca3",
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "1925299_actions.json.gz",
+      "sha256": "8cf2dceb538d5fb3ff0ada32a78b146683373b0cc804406cfb3c71ba6cb8f431"
+    },
+    "outcomes": {
+      "file": "1925299_outcomes.json.gz",
+      "sha256": "9c086616f9292cbcaaeff06e0128f65434166c3934b0f0d317e105ded733fea3"
+    },
+    "population": "other",
+    "measurements": "unavailable",
+    "coverage": {
+      "historical": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "anticipatory": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "spatial": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    },
+    "measurementScope": "qualified suppression unavailable",
+    "provenance": "Additional match \u00b7 source playback and actions verified. Qualified suppression measurements are unavailable. Prior scoped pose research."
+  },
+  "1927964": {
+    "home": "Western Sydney Wanderers FC",
+    "away": "Wellington Phoenix FC",
+    "home_id": 2902,
+    "away_id": 867,
+    "length": 105,
+    "width": 68,
+    "periods": [
+      {
+        "period": 1,
+        "name": "period_1",
+        "start_frame": 10,
+        "end_frame": 28380,
+        "duration_frames": 28370,
+        "duration_minutes": 47.28
+      },
+      {
+        "period": 2,
+        "name": "period_2",
+        "start_frame": 28390,
+        "end_frame": 59070,
+        "duration_frames": 30680,
+        "duration_minutes": 51.13
+      }
+    ],
+    "frames": 59051,
+    "ids": [
+      "13542",
+      "13567",
+      "14043",
+      "19052",
+      "23885",
+      "23909",
+      "26969",
+      "27003",
+      "33430",
+      "34718",
+      "42510",
+      "51015",
+      "51017",
+      "51028",
+      "51036",
+      "51046",
+      "51664",
+      "5468",
+      "5521",
+      "560990",
+      "698134",
+      "698137",
+      "698141",
+      "735576",
+      "795524",
+      "795525",
+      "795526",
+      "799092",
+      "799442",
+      "799453",
+      "809826",
+      "957034",
+      "957734",
+      "969676",
+      "972686",
+      "972687"
+    ],
+    "teams": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "players": {
+      "5468": {
+        "team": 2902,
+        "role": "RM",
+        "name": "J. Brillante",
+        "group": "Midfielders"
+      },
+      "809826": {
+        "team": 2902,
+        "role": "RW",
+        "name": "A. Hammond",
+        "group": "Forwards"
+      },
+      "969676": {
+        "team": 2902,
+        "role": "CF",
+        "name": "J. Temelkovski",
+        "group": "Forwards"
+      },
+      "27003": {
+        "team": 867,
+        "role": "RM",
+        "name": "K. Nagasawa",
+        "group": "Midfielders"
+      },
+      "51664": {
+        "team": 2902,
+        "role": "LB",
+        "name": "J. Clisby",
+        "group": "Full-backs / Wing-backs"
+      },
+      "51015": {
+        "team": 867,
+        "role": "DM",
+        "name": "A. Rufer",
+        "group": "Midfielders"
+      },
+      "13567": {
+        "team": 2902,
+        "role": "CF",
+        "name": "M. Antonsson",
+        "group": "Forwards"
+      },
+      "795525": {
+        "team": 2902,
+        "role": "LM",
+        "name": "O. Priestman",
+        "group": "Midfielders"
+      },
+      "795524": {
+        "team": 2902,
+        "role": "LM",
+        "name": "D. Scicluna",
+        "group": "Midfielders"
+      },
+      "972687": {
+        "team": 867,
+        "role": "CF",
+        "name": "L. Brooke-Smith",
+        "group": "Forwards"
+      },
+      "51036": {
+        "team": 2902,
+        "role": "LW",
+        "name": "Nicolas Milanovic",
+        "group": "Forwards"
+      },
+      "51046": {
+        "team": 867,
+        "role": "LM",
+        "name": "P. Retre",
+        "group": "Midfielders"
+      },
+      "26969": {
+        "team": 867,
+        "role": "CF",
+        "name": "H. Ishige",
+        "group": "Forwards"
+      },
+      "799453": {
+        "team": 867,
+        "role": "LW",
+        "name": "N. Walker",
+        "group": "Forwards"
+      },
+      "19052": {
+        "team": 2902,
+        "role": "CF",
+        "name": "B. Borrello",
+        "group": "Forwards"
+      },
+      "698141": {
+        "team": 867,
+        "role": "LB",
+        "name": "L. Kelly-Heald",
+        "group": "Full-backs / Wing-backs"
+      },
+      "698137": {
+        "team": 867,
+        "role": "LCB",
+        "name": "I. Hughes",
+        "group": "Centre-backs"
+      },
+      "799092": {
+        "team": 867,
+        "role": "RW",
+        "name": "M. Sheridan",
+        "group": "Forwards"
+      },
+      "957034": {
+        "team": 2902,
+        "role": "RCB",
+        "name": "D. Pelekanos",
+        "group": "Centre-backs"
+      },
+      "795526": {
+        "team": 2902,
+        "role": "CF",
+        "name": "Z. Sapsford",
+        "group": "Forwards"
+      },
+      "51017": {
+        "team": 867,
+        "role": "RWB",
+        "name": "T. Payne",
+        "group": "Full-backs / Wing-backs"
+      },
+      "33430": {
+        "team": 2902,
+        "role": "RB",
+        "name": "G. Cl\u00e9\u00f9r",
+        "group": "Full-backs / Wing-backs"
+      },
+      "42510": {
+        "team": 867,
+        "role": "CB",
+        "name": "S. Wootton",
+        "group": "Centre-backs"
+      },
+      "735576": {
+        "team": 867,
+        "role": "LM",
+        "name": "M. Al-Taay",
+        "group": "Midfielders"
+      },
+      "560990": {
+        "team": 2902,
+        "role": "LCB",
+        "name": "A. Bonetig",
+        "group": "Centre-backs"
+      },
+      "13542": {
+        "team": 2902,
+        "role": "RW",
+        "name": "B. Kraev",
+        "group": "Forwards"
+      },
+      "957734": {
+        "team": 867,
+        "role": "RCB",
+        "name": "C. Piper",
+        "group": "Centre-backs"
+      },
+      "5521": {
+        "team": 2902,
+        "role": "RM",
+        "name": "Juan Mata",
+        "group": "Midfielders"
+      },
+      "51028": {
+        "team": 867,
+        "role": "LWB",
+        "name": "S. Sutton",
+        "group": "Full-backs / Wing-backs"
+      },
+      "23909": {
+        "team": 867,
+        "role": "CF",
+        "name": "K. Barbarouses",
+        "group": "Forwards"
+      },
+      "799442": {
+        "team": 867,
+        "role": "SUB",
+        "name": "L. Supyk",
+        "group": "Unresolved"
+      },
+      "698134": {
+        "team": 867,
+        "role": "SUB",
+        "name": "A. Kelly-Heald",
+        "group": "Unresolved"
+      },
+      "34718": {
+        "team": 867,
+        "role": "GK",
+        "name": "J. Oluwayemi",
+        "group": "Goalkeepers"
+      },
+      "14043": {
+        "team": 2902,
+        "role": "SUB",
+        "name": "J. Holmes",
+        "group": "Unresolved"
+      },
+      "972686": {
+        "team": 2902,
+        "role": "SUB",
+        "name": "J. Cameron",
+        "group": "Unresolved"
+      },
+      "23885": {
+        "team": 2902,
+        "role": "GK",
+        "name": "L. Thomas",
+        "group": "Goalkeepers"
+      }
+    },
+    "tracking": "1927964_tracking.bin.gz",
+    "sha256": "ac3d847af869754f1325252689f1741d4584f2c1c79763347c90b7e7970e22ef",
+    "max_rounding_m": 0.05000000000000426,
+    "actions": {
+      "file": "1927964_actions.json.gz",
+      "sha256": "5a32f00cce8b991f3f770785fc350b50d51c0f9de895c0ca9b2cf28daf782a79"
+    },
+    "outcomes": {
+      "file": "1927964_outcomes.json.gz",
+      "sha256": "94f86eb29cee198b98f747086f00696e257201497662cbf6bedef3291feacd22"
+    },
+    "population": "other",
+    "measurements": "unavailable",
+    "coverage": {
+      "historical": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "anticipatory": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "spatial": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      },
+      "moving_ball": {
+        "mechanical": "unavailable",
+        "danger": "unavailable"
+      }
+    },
+    "measurementScope": "qualified suppression unavailable",
+    "provenance": "Additional match \u00b7 source playback and actions verified. Qualified suppression measurements are unavailable. Prior prototype and transfer research."
+  }
+}

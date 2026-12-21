@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>PressLens</title>
+<script>
+const q=new URLSearchParams(location.search);q.delete('match');
+const p=new URLSearchParams([['match','1899585'],...q]);
+location.replace('match.html?'+p.toString()+location.hash);
+</script>

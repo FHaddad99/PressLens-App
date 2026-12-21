@@ -1,0 +1,1743 @@
+{
+  "schema": "presslens.primary.v1",
+  "scope": "Private retrospective archived eligible population; ten spatial cohorts tolerance-qualified, not historical byte-identical. No fresh full-match APP or eligibility.",
+  "matches": {
+    "1899585": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "1899585_canonical_historical_mechanical.json.gz",
+            "sha256": "0b379e6a623bcb94366749415c5ed9488bc0ab0b99abfaccc872626534e47e39",
+            "status": "available",
+            "frames": 5534,
+            "edges": 5072,
+            "provenance": "Canonical R21B archive"
+          },
+          "danger": {
+            "file": "1899585_canonical_historical_danger.json.gz",
+            "sha256": "6291bf41ca856bcb96d50934f6336a1b4668068686bee5f61f28ecfe197464b8",
+            "status": "available",
+            "frames": 2596,
+            "edges": 2337,
+            "provenance": "Canonical R21B archive"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "1899585_canonical_anticipatory_mechanical.json.gz",
+            "sha256": "648e12b50345e92813093eaa1d69a3ccc09b874918fe12092a9f6b461f9b8abd",
+            "status": "available",
+            "frames": 8333,
+            "edges": 7620,
+            "provenance": "Canonical R21B archive"
+          },
+          "danger": {
+            "file": "1899585_canonical_anticipatory_danger.json.gz",
+            "sha256": "a23318750e1135c4b67d42c8cb64e1e68c46910d1f7a15743b6b204e3c2ac3fe",
+            "status": "available",
+            "frames": 8333,
+            "edges": 7620,
+            "provenance": "Canonical R21B archive"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "1899585_canonical_spatial_mechanical.json.gz",
+            "sha256": "eb525a40a9f443a9ba868e56b7ac5fb3389f28d5f16d75250cd485ff79e068d0",
+            "status": "available",
+            "frames": 14469,
+            "edges": 13620,
+            "provenance": "Canonical R21B archive"
+          },
+          "danger": {
+            "file": "1899585_canonical_spatial_danger.json.gz",
+            "sha256": "c5a779c6e1d9cc0a0eaea035554cf164268daccc3ad32f8749315e40c586f579",
+            "status": "available",
+            "frames": 14469,
+            "edges": 13620,
+            "provenance": "Canonical R21B archive"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "file": "1899585_canonical_moving_ball_mechanical.json.gz",
+            "sha256": "ceb4b0fbffbf26e85b4bd968c50c004d6b43fd8f1fa50f4345e14e3b70040b72",
+            "status": "available",
+            "frames": 14107,
+            "edges": 0,
+            "provenance": "Canonical R21B archive",
+            "role": "comparator"
+          },
+          "danger": {
+            "file": "1899585_canonical_moving_ball_danger.json.gz",
+            "sha256": "52f1a6537402e7ac5a6b6268caecfca9c2f94aefca61229af995228f1409dd09",
+            "status": "available",
+            "frames": 14107,
+            "edges": 0,
+            "provenance": "Canonical R21B archive",
+            "role": "comparator"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "1953632": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "1953632_historical_mechanical.json.gz",
+            "sha256": "fb7077e0e5fe2570dd0fc7483119cca1b720d98426cc5b4147b475d107e10375",
+            "frames": 8390,
+            "edges": 7672,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1953632_historical_danger.json.gz",
+            "sha256": "3680196934054ee4a8f3a04627d0e32521319cbf2162f94bfb511a02132c81da",
+            "frames": 4251,
+            "edges": 3838,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "1953632_anticipatory_mechanical.json.gz",
+            "sha256": "58ab371bea201bd4401442c374e0ba1d3f758b3f2229ab31b6b28ce2c4e7c827",
+            "frames": 9395,
+            "edges": 8578,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1953632_anticipatory_danger.json.gz",
+            "sha256": "6bcd057e3432025d5458c6952b7535b8cb442f058a73274c3a5e4028410b45fa",
+            "frames": 9395,
+            "edges": 8578,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "1953632_spatial_mechanical.json.gz",
+            "sha256": "882440b77067f537815652f1c28a97e22844d56874eee1c1793991f88d4f550f",
+            "frames": 14085,
+            "edges": 13231,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1953632_spatial_danger.json.gz",
+            "sha256": "bd937d2c55ac4dae5c097d6cfcf629e6b1043dfc5fbf5e676c8f28d228a34aa4",
+            "frames": 14085,
+            "edges": 13231,
+            "status": "available",
+            "provenance": "R18G tolerance-qualified reconstruction; historical prediction hash mismatch retained",
+            "historical_hash_match": false,
+            "qualification": "owner_approved_retrospective_numerical_equivalence",
+            "candidate_sha256": "6420e26cbd150391a4abdbfce955153c824ae473860de7aa1a87a495fd5063e5"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "1959846": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "1959846_historical_mechanical.json.gz",
+            "sha256": "05766aa99a555c527598191df270eb3ecc83f1c44fca87b982195bd07df59fa9",
+            "frames": 6215,
+            "edges": 5650,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1959846_historical_danger.json.gz",
+            "sha256": "c04943b9109ad1fbaff4c3539fbfe878d2989796a521c4c4a76726eb33499107",
+            "frames": 3257,
+            "edges": 2937,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "1959846_anticipatory_mechanical.json.gz",
+            "sha256": "3f8d0ac490bde9ec3de399a46b04230432f67b77fa981ec0d41d75ceb401453c",
+            "frames": 8102,
+            "edges": 7377,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1959846_anticipatory_danger.json.gz",
+            "sha256": "d0ad503046634857df46263a187e70ddb2710a5f077b5cefd6c9fcdef0070918",
+            "frames": 8102,
+            "edges": 7377,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "1959846_spatial_mechanical.json.gz",
+            "sha256": "8b8a715701d2c9852250f71f16f024f4fcfa82241cb7e4d16128d068c6fed5bd",
+            "frames": 15036,
+            "edges": 14201,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1959846_spatial_danger.json.gz",
+            "sha256": "0533b77f8f47c3959159257f6670ef2bf18bdcfeacf2ee0690412265a3b0e9a2",
+            "frames": 15036,
+            "edges": 14201,
+            "status": "available",
+            "provenance": "R18G tolerance-qualified reconstruction; historical prediction hash mismatch retained",
+            "historical_hash_match": false,
+            "qualification": "owner_approved_retrospective_numerical_equivalence",
+            "candidate_sha256": "fa608326a0108480c000e00906b80d474ce2742fa6b79ab5cafc3685091f0583"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "1986691": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "1986691_historical_mechanical.json.gz",
+            "sha256": "61f83516863ec0edd90ec3fee4c884c86290d06577fd4e0383901c4aebcc80e4",
+            "frames": 5430,
+            "edges": 4941,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1986691_historical_danger.json.gz",
+            "sha256": "35842bb1bf2a6fdfb1b638112c93aa4c36418189615943c93d01f885c9d8a278",
+            "frames": 2705,
+            "edges": 2410,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "1986691_anticipatory_mechanical.json.gz",
+            "sha256": "cfc49eb94e1fef33c8f0de0e9e6d22f3e3d03b7a3d4f0587d17f9e764a441d74",
+            "frames": 8094,
+            "edges": 7401,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1986691_anticipatory_danger.json.gz",
+            "sha256": "85dc1e0508cbd7416ee8b2f19e2cb4e795eb21d50ea2d903c21181baea3b44e9",
+            "frames": 8094,
+            "edges": 7401,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "1986691_spatial_mechanical.json.gz",
+            "sha256": "a005fa11dde84351b37d8d22a495c983a1cf11b44bb550d7d52185485b1e5270",
+            "frames": 16410,
+            "edges": 15617,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1986691_spatial_danger.json.gz",
+            "sha256": "3c6938740a674a325c8af8fc25da390a9fa3ea25951ae3f7803c24df27dd26d7",
+            "frames": 16410,
+            "edges": 15617,
+            "status": "available",
+            "provenance": "R18G tolerance-qualified reconstruction; historical prediction hash mismatch retained",
+            "historical_hash_match": false,
+            "qualification": "owner_approved_retrospective_numerical_equivalence",
+            "candidate_sha256": "bae7083ee1286020ee5b98f3176c71aa73fc6491f674dea218da6f47e974e0cf"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "1996436": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "1996436_historical_mechanical.json.gz",
+            "sha256": "000ff7f5aa4d604de484971d69224dd3dd4e3332261d18944e5210c74bf01941",
+            "frames": 4641,
+            "edges": 4208,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1996436_historical_danger.json.gz",
+            "sha256": "9bd81e942e698457ed9b400875da9d6d2cb0fe1630460aba89ae6a4168eab176",
+            "frames": 2090,
+            "edges": 1892,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "1996436_anticipatory_mechanical.json.gz",
+            "sha256": "0eeaf0b6993930471d6ed20b10aed57190f6bc38c7d80abb2e6ea078a193ef09",
+            "frames": 6622,
+            "edges": 6059,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1996436_anticipatory_danger.json.gz",
+            "sha256": "219fd294e68899246a9c576ee13a7ec6ab1dbae69cd611d568082211ce37ee25",
+            "frames": 6622,
+            "edges": 6059,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "1996436_spatial_mechanical.json.gz",
+            "sha256": "a7de6387498439a03e98f89268c42b9b1abca812d9cd66f6f4fef764fd0ca166",
+            "frames": 15539,
+            "edges": 14831,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "1996436_spatial_danger.json.gz",
+            "sha256": "048a3c11cb28e898714a390dd31aaa559de60d4548c1895aa042bf808748f526",
+            "frames": 15539,
+            "edges": 14831,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "2006229": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "2006229_historical_mechanical.json.gz",
+            "sha256": "f1626995beaf9aad65326eee0b8da195d8232a09e759bc73a42a53832eb981d8",
+            "frames": 8762,
+            "edges": 8045,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2006229_historical_danger.json.gz",
+            "sha256": "515da5f17c88083bec58fd869d673e2145812156dd646caa3ce96a8c0ba3823e",
+            "frames": 4249,
+            "edges": 3817,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "2006229_anticipatory_mechanical.json.gz",
+            "sha256": "f1017e17c12cb9b81e426c5a883829d667515952bff3c3f87a00329d3f98da30",
+            "frames": 9169,
+            "edges": 8371,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2006229_anticipatory_danger.json.gz",
+            "sha256": "a053aa034646fe4c9253148c44c4ad0269216d14908ab694b45886f1f4ae78d3",
+            "frames": 9169,
+            "edges": 8371,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "2006229_spatial_mechanical.json.gz",
+            "sha256": "562a8ae7b5e68141e99f42acad76992fa2b348b89e542efcf3944a76e8efa459",
+            "frames": 13983,
+            "edges": 13159,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2006229_spatial_danger.json.gz",
+            "sha256": "ea723ea53e42375dd9a8f8c1a26d5ede19cf09cbe6c17eb7c921cdd12660d050",
+            "frames": 13983,
+            "edges": 13159,
+            "status": "available",
+            "provenance": "R18G tolerance-qualified reconstruction; historical prediction hash mismatch retained",
+            "historical_hash_match": false,
+            "qualification": "owner_approved_retrospective_numerical_equivalence",
+            "candidate_sha256": "85602a9c97c6cc65dedd52bf597159bb4c771e08169b4cc68409d28e12ec2797"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "2006363": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "2006363_historical_mechanical.json.gz",
+            "sha256": "405da4455e93d0735e1bf838401aba33d1e180b42795d0e10c716b4c6a43ef29",
+            "frames": 7292,
+            "edges": 6622,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2006363_historical_danger.json.gz",
+            "sha256": "af2dcb4efbcd129738d3e992d20dda18e926ff5a24efb0b2e0f3a7fcf9daa0a7",
+            "frames": 3445,
+            "edges": 3096,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "2006363_anticipatory_mechanical.json.gz",
+            "sha256": "dbe205080fd09bea40a42f3dfe1a527fd9722becbbaec7bac46c7da237e592cc",
+            "frames": 8564,
+            "edges": 7790,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2006363_anticipatory_danger.json.gz",
+            "sha256": "90559ecba4d99e8b57847201797bb4ca273016ce33a640a1a0e5506c7b72d49f",
+            "frames": 8564,
+            "edges": 7790,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "2006363_spatial_mechanical.json.gz",
+            "sha256": "843ad0f44c358759287e2d01b1adc3bafc4102a1e0adf56dd68b81a8051fe675",
+            "frames": 16002,
+            "edges": 15154,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2006363_spatial_danger.json.gz",
+            "sha256": "65947c04b052f2fbf3320fc18054c380b73ed61b08b259b90821a4d6952c5694",
+            "frames": 16002,
+            "edges": 15154,
+            "status": "available",
+            "provenance": "R18G tolerance-qualified reconstruction; historical prediction hash mismatch retained",
+            "historical_hash_match": false,
+            "qualification": "owner_approved_retrospective_numerical_equivalence",
+            "candidate_sha256": "07f85ef0faeff65330c8e1bdd942181fc310964502fe324e57673d74f2abcd28"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "2007448": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "2007448_historical_mechanical.json.gz",
+            "sha256": "854a0fa1e79677aa4d186957333fde1f3576feaed4647aa4811a19e39ed6fe52",
+            "frames": 6123,
+            "edges": 5637,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2007448_historical_danger.json.gz",
+            "sha256": "aedc986b0f3fff0826d55698962378237a242a22ed29e9181d51a28c04db9abb",
+            "frames": 2980,
+            "edges": 2686,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "2007448_anticipatory_mechanical.json.gz",
+            "sha256": "5bb998fec369dfddd4e74efb31939a5b2e92ee439894361581697c038c793274",
+            "frames": 8349,
+            "edges": 7646,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2007448_anticipatory_danger.json.gz",
+            "sha256": "ea597fbd8026cd034fc5f07e885d3546845e1f3d6a003b67f207fce76e9d7b78",
+            "frames": 8349,
+            "edges": 7646,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "2007448_spatial_mechanical.json.gz",
+            "sha256": "0884118e461de6cb937e1744d1a1dd54ad519f29fa6dc7f495925d5279533bee",
+            "frames": 14129,
+            "edges": 13397,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2007448_spatial_danger.json.gz",
+            "sha256": "a6f31d9c784b22da6b6d62e4ca4470ec4516df509d54b971aedfaf2c78aa21d3",
+            "frames": 14129,
+            "edges": 13397,
+            "status": "available",
+            "provenance": "R18G tolerance-qualified reconstruction; historical prediction hash mismatch retained",
+            "historical_hash_match": false,
+            "qualification": "owner_approved_retrospective_numerical_equivalence",
+            "candidate_sha256": "ac96eeb5d76d4b983bd9a502675908c439cd603a68866a11357e52a04486980d"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "2011166": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "2011166_historical_mechanical.json.gz",
+            "sha256": "c46efc4205076bfa968e8579516ab0938611d33c2602fc7d228a343e330ffa18",
+            "frames": 5050,
+            "edges": 4593,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2011166_historical_danger.json.gz",
+            "sha256": "27b928f3a1872daa17a0d61e8090e8f092216b45cde606c1bcda17e17537bb35",
+            "frames": 2185,
+            "edges": 1981,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "2011166_anticipatory_mechanical.json.gz",
+            "sha256": "fe0406e74f173f16cedfd9612461ed6734bc32278e9aa6f3d898cab398813e9b",
+            "frames": 6301,
+            "edges": 5773,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2011166_anticipatory_danger.json.gz",
+            "sha256": "8e3e35f0c579d9d12b1bfa11e09a9bdc3a5b16d45086fbf4df1e93f4e572163c",
+            "frames": 6301,
+            "edges": 5773,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "2011166_spatial_mechanical.json.gz",
+            "sha256": "dc738bf3d7e53b6cf9d6e9b0f404c555ba76ea45c9aa541665d682ab165adab1",
+            "frames": 15137,
+            "edges": 14422,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2011166_spatial_danger.json.gz",
+            "sha256": "01dac7daed855c2e0ffd6610f849cb5192a5bcb5e075c9c10c8e0292f18dfc98",
+            "frames": 15137,
+            "edges": 14422,
+            "status": "available",
+            "provenance": "R18G tolerance-qualified reconstruction; historical prediction hash mismatch retained",
+            "historical_hash_match": false,
+            "qualification": "owner_approved_retrospective_numerical_equivalence",
+            "candidate_sha256": "1f40690634a816db9c907cc1401e3a047faf2189bff068dfa2d0aadb218d4065"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "2013725": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "2013725_historical_mechanical.json.gz",
+            "sha256": "5227a23b3acafef80f7a1f696e45e3a751976ef2da78b93f644187f397e15121",
+            "frames": 6316,
+            "edges": 5698,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2013725_historical_danger.json.gz",
+            "sha256": "5cc0e4e967c4daf1296a95374a28ed6fdf88e494344351aa3021ecb53679e47f",
+            "frames": 2825,
+            "edges": 2470,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "2013725_anticipatory_mechanical.json.gz",
+            "sha256": "cd47e25a1b9f7dc7663ac9d964da4dba3fb61d2bc6807f97f0642a3afbd6e28f",
+            "frames": 7996,
+            "edges": 7332,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2013725_anticipatory_danger.json.gz",
+            "sha256": "2513f2875da05d486a84df2a1612302931da4ae940c2747b570c1773c07e9d0e",
+            "frames": 7996,
+            "edges": 7332,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "2013725_spatial_mechanical.json.gz",
+            "sha256": "3591191495ae7301036676e5a86a603450d8a1302ae68a09040e662a757a1e7d",
+            "frames": 15724,
+            "edges": 14912,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2013725_spatial_danger.json.gz",
+            "sha256": "93f627cbdc5e451fffb8139c3e6f62f023b54bf57804c129cddfa9b1f10e896b",
+            "frames": 15724,
+            "edges": 14912,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "2015213": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "2015213_historical_mechanical.json.gz",
+            "sha256": "a0a2309b3716881a4625d043510d968b5c8b263aba4f3efae52da82ebb3223f4",
+            "frames": 7296,
+            "edges": 6665,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2015213_historical_danger.json.gz",
+            "sha256": "90b7b2eb852d08c14a878bb13e175fdae2cba10f84577945179198d2edcd1418",
+            "frames": 3637,
+            "edges": 3252,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "2015213_anticipatory_mechanical.json.gz",
+            "sha256": "e514324024568c98c9abe0578910a0fd2f8ed21993668e679a28a413d0483b0a",
+            "frames": 7242,
+            "edges": 6607,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2015213_anticipatory_danger.json.gz",
+            "sha256": "be3a806cd080205db9d12d22b17e449140f4834cc963c43021c91188b5610aab",
+            "frames": 7242,
+            "edges": 6607,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "2015213_spatial_mechanical.json.gz",
+            "sha256": "b2c03b22dc8d804da97665c6b3926b73010d69b9ed3668993c4c5ba4c0692e10",
+            "frames": 15383,
+            "edges": 14601,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2015213_spatial_danger.json.gz",
+            "sha256": "d44c22220ca9e31cc14a736cc1cc8ae050a5413e894eeb9d2d55360d43e0b938",
+            "frames": 15383,
+            "edges": 14601,
+            "status": "available",
+            "provenance": "R18G tolerance-qualified reconstruction; historical prediction hash mismatch retained",
+            "historical_hash_match": false,
+            "qualification": "owner_approved_retrospective_numerical_equivalence",
+            "candidate_sha256": "17e988200489c8a4666f5af29c6b4686b27d06c4cefb7622c55704da9beef5e6"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "2016236": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "2016236_historical_mechanical.json.gz",
+            "sha256": "764844173ef7f308953eccbf66406a4a5358a1825346851a23da9a87aa9454b5",
+            "frames": 6149,
+            "edges": 5606,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2016236_historical_danger.json.gz",
+            "sha256": "b8caaa2d9189036dc7334f238ddc025a6e4179806d6f9e6ad1d68141161d1452",
+            "frames": 2908,
+            "edges": 2606,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "2016236_anticipatory_mechanical.json.gz",
+            "sha256": "2b5ce3d954e4eaebb622694814e36930f704c57b7224c21a5519538381edb225",
+            "frames": 8487,
+            "edges": 7780,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2016236_anticipatory_danger.json.gz",
+            "sha256": "c68d028cee0b66a21fef3c92493ac1fdfdac8dee3e0339c7249ca04f6bfa3a78",
+            "frames": 8487,
+            "edges": 7780,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "2016236_spatial_mechanical.json.gz",
+            "sha256": "460a770b5230327cccf732cbc3aafeaa10fce7aab070e5d5027ce1eda3fea12c",
+            "frames": 17208,
+            "edges": 16347,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2016236_spatial_danger.json.gz",
+            "sha256": "a20fa96f77373006718a1c33b5c73e2f7bebcacc106e5f085db5fa0196fe4864",
+            "frames": 17208,
+            "edges": 16347,
+            "status": "available",
+            "provenance": "R18G tolerance-qualified reconstruction; historical prediction hash mismatch retained",
+            "historical_hash_match": false,
+            "qualification": "owner_approved_retrospective_numerical_equivalence",
+            "candidate_sha256": "b1e56d8836dffc8b1d8e0c509e6cb69a5e0c15c3a3d93e813d0f0074847e4113"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "2017461": {
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "2017461_historical_mechanical.json.gz",
+            "sha256": "75340332de26148173b91910e48e61e423b89aa0f068ede274edbc8acc7a2698",
+            "frames": 4150,
+            "edges": 3773,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2017461_historical_danger.json.gz",
+            "sha256": "e458d09f25049d6e29584a6e879e6710a1ea79528c431a1eb41ff223d10cfe08",
+            "frames": 2033,
+            "edges": 1842,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "file": "2017461_anticipatory_mechanical.json.gz",
+            "sha256": "1eef4761cbdd2a87a21a9c2bc18cdb522a8f64f22879608bf6193ba1cd43c640",
+            "frames": 7935,
+            "edges": 7326,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2017461_anticipatory_danger.json.gz",
+            "sha256": "68fe180b2171cfe945a02d0e4f4f97601e8eaa7eff25d3fefbe9a3fb922886d2",
+            "frames": 7935,
+            "edges": 7326,
+            "status": "available",
+            "provenance": "R18G cohort hash verified"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "file": "2017461_spatial_mechanical.json.gz",
+            "sha256": "86b113da1fa01de7bd5def82497d6d317d88f0f2c37204ade524e2e90edd7176",
+            "frames": 15050,
+            "edges": 14252,
+            "status": "available",
+            "provenance": "R17E archived checkpoint"
+          },
+          "danger": {
+            "file": "2017461_spatial_danger.json.gz",
+            "sha256": "506c89028af8dc397e0f4eec707c17ae11077b8d27190f01565584c395587693",
+            "frames": 15050,
+            "edges": 14252,
+            "status": "available",
+            "provenance": "R18G tolerance-qualified reconstruction; historical prediction hash mismatch retained",
+            "historical_hash_match": false,
+            "qualification": "owner_approved_retrospective_numerical_equivalence",
+            "candidate_sha256": "25ae56e26bd7b5aac9c97fe625dfed3e073a0ca31909df0ff2b4e8ed49116388"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      },
+      "complete": {
+        "mechanical": true,
+        "danger": true
+      }
+    },
+    "1874553": {
+      "complete": {
+        "mechanical": false,
+        "danger": false
+      },
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "1874553_historical_mechanical.json.gz",
+            "sha256": "b25da8b7eed31c75d1e6ae0cc7b3e5079e89491f8001c833b10b490d4d461b8f",
+            "status": "available",
+            "frames": 7277,
+            "edges": 6866,
+            "provenance": "Frozen historical inference"
+          },
+          "danger": {
+            "file": "1874553_historical_danger.json.gz",
+            "sha256": "5934ed050984a6e2b651f8d9fc3a86c2888197a0fd03c4a37534276abdc8edd5",
+            "status": "available",
+            "frames": 3779,
+            "edges": 3467,
+            "provenance": "Frozen historical inference"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      }
+    },
+    "1886347": {
+      "complete": {
+        "mechanical": false,
+        "danger": false
+      },
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "1886347_historical_mechanical.json.gz",
+            "sha256": "13ae6e0c039767bdc20ae9bcdc01769f6295fb6660b792001878c07d0926413d",
+            "status": "available",
+            "frames": 7713,
+            "edges": 7234,
+            "provenance": "Frozen historical inference"
+          },
+          "danger": {
+            "file": "1886347_historical_danger.json.gz",
+            "sha256": "696fdecef437e045cb58d28777a9c7e6277ba68929739e5d1b257f0b965627ad",
+            "status": "available",
+            "frames": 3515,
+            "edges": 3161,
+            "provenance": "Frozen historical inference"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      }
+    },
+    "1996435": {
+      "complete": {
+        "mechanical": false,
+        "danger": false
+      },
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "1996435_historical_mechanical.json.gz",
+            "sha256": "cb6129147f650a1fa8e9e86989aea9699b9ff7b9610abcc38ccdd9ac9eb63929",
+            "status": "available",
+            "frames": 8394,
+            "edges": 7876,
+            "provenance": "Frozen historical inference"
+          },
+          "danger": {
+            "file": "1996435_historical_danger.json.gz",
+            "sha256": "e7b71fcb11a981c26805735191d878d42be7937af9176d60ed561eb81313bd15",
+            "status": "available",
+            "frames": 3797,
+            "edges": 3435,
+            "provenance": "Frozen historical inference"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      }
+    },
+    "2007721": {
+      "complete": {
+        "mechanical": false,
+        "danger": false
+      },
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "2007721_historical_mechanical.json.gz",
+            "sha256": "de54a7b4410639b7bfc5bbb6aeb5eb52c54284a1c7d23e0ee7c95186909ecc3d",
+            "status": "available",
+            "frames": 6117,
+            "edges": 5758,
+            "provenance": "Frozen historical inference"
+          },
+          "danger": {
+            "file": "2007721_historical_danger.json.gz",
+            "sha256": "c0150d3ffd783efd38487520fe7dc353a45f5000d76389879832c51e296168c1",
+            "status": "available",
+            "frames": 3205,
+            "edges": 2920,
+            "provenance": "Frozen historical inference"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      }
+    },
+    "2010085": {
+      "complete": {
+        "mechanical": false,
+        "danger": false
+      },
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "file": "2010085_historical_mechanical.json.gz",
+            "sha256": "5c49a2d152e0ce9907c9c957c70a365073d80cc862ece35b0cffb478266a6d23",
+            "status": "available",
+            "frames": 6464,
+            "edges": 6107,
+            "provenance": "Frozen historical inference"
+          },
+          "danger": {
+            "file": "2010085_historical_danger.json.gz",
+            "sha256": "3c1dd01e7a32973d1041f141467484d0d3d7d1c342db727036bae7d5d07696fc",
+            "status": "available",
+            "frames": 3647,
+            "edges": 3373,
+            "provenance": "Frozen historical inference"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      }
+    },
+    "1925299": {
+      "complete": {
+        "mechanical": false,
+        "danger": false
+      },
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      }
+    },
+    "1927964": {
+      "complete": {
+        "mechanical": false,
+        "danger": false
+      },
+      "channels": {
+        "historical": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "anticipatory": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "spatial": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        },
+        "moving_ball": {
+          "mechanical": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          },
+          "danger": {
+            "status": "unavailable",
+            "frames": 0,
+            "edges": 0,
+            "provenance": "Qualified channel measurements unavailable"
+          }
+        }
+      }
+    }
+  },
+  "totals": {
+    "mechanical": {
+      "frames": 384092,
+      "edges": 357586
+    },
+    "danger": {
+      "frames": 341905,
+      "edges": 318568
+    }
+  },
+  "hash_counts": {
+    "anticipatory_True": 12,
+    "spatial_False": 10,
+    "spatial_True": 2
+  },
+  "player_records": 804,
+  "qualification": {
+    "date": "2026-12-15",
+    "owner_approved": true,
+    "frame_tolerance_pp": 1e-10,
+    "aggregate_tolerance_pp_seconds": 1e-08,
+    "historical_hash_gate": "separate; 0/10",
+    "cohorts": [
+      {
+        "match": "1953632",
+        "frames": 14085,
+        "edges": 13231,
+        "historical_hash_match": false,
+        "candidate_sha256": "6420e26cbd150391a4abdbfce955153c824ae473860de7aa1a87a495fd5063e5",
+        "max_epp_error": 7.993605777301127e-15,
+        "historical_aggregate_errors": {
+          "original": {
+            "app": 4.547473508864641e-13,
+            "epp": 9.094947017729282e-13,
+            "sae": 7.389644451905042e-13,
+            "exposure": 5.684341886080802e-14
+          },
+          "independent": {
+            "app": 4.547473508864641e-13,
+            "epp": 9.094947017729282e-13,
+            "sae": 4.831690603168681e-13,
+            "exposure": 5.684341886080802e-14
+          }
+        }
+      },
+      {
+        "match": "1959846",
+        "frames": 15036,
+        "edges": 14201,
+        "historical_hash_match": false,
+        "candidate_sha256": "fa608326a0108480c000e00906b80d474ce2742fa6b79ab5cafc3685091f0583",
+        "max_epp_error": 6.217248937900877e-15,
+        "historical_aggregate_errors": {
+          "original": {
+            "app": 4.547473508864641e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 4.831690603168681e-13,
+            "exposure": 1.1368683772161603e-13
+          },
+          "independent": {
+            "app": 4.547473508864641e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 5.684341886080801e-13,
+            "exposure": 1.1368683772161603e-13
+          }
+        }
+      },
+      {
+        "match": "1986691",
+        "frames": 16410,
+        "edges": 15617,
+        "historical_hash_match": false,
+        "candidate_sha256": "bae7083ee1286020ee5b98f3176c71aa73fc6491f674dea218da6f47e974e0cf",
+        "max_epp_error": 7.105427357601002e-15,
+        "historical_aggregate_errors": {
+          "original": {
+            "app": 4.547473508864641e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 5.684341886080801e-13,
+            "exposure": 1.1368683772161603e-13
+          },
+          "independent": {
+            "app": 4.547473508864641e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 5.684341886080801e-13,
+            "exposure": 1.1368683772161603e-13
+          }
+        }
+      },
+      {
+        "match": "2006229",
+        "frames": 13983,
+        "edges": 13159,
+        "historical_hash_match": false,
+        "candidate_sha256": "85602a9c97c6cc65dedd52bf597159bb4c771e08169b4cc68409d28e12ec2797",
+        "max_epp_error": 8.881784197001252e-15,
+        "historical_aggregate_errors": {
+          "original": {
+            "app": 9.094947017729282e-13,
+            "epp": 9.094947017729282e-13,
+            "sae": 1.1368683772161603e-12,
+            "exposure": 1.1368683772161603e-13
+          },
+          "independent": {
+            "app": 9.094947017729282e-13,
+            "epp": 9.094947017729282e-13,
+            "sae": 1.1368683772161603e-12,
+            "exposure": 1.1368683772161603e-13
+          }
+        }
+      },
+      {
+        "match": "2006363",
+        "frames": 16002,
+        "edges": 15154,
+        "historical_hash_match": false,
+        "candidate_sha256": "07f85ef0faeff65330c8e1bdd942181fc310964502fe324e57673d74f2abcd28",
+        "max_epp_error": 7.993605777301127e-15,
+        "historical_aggregate_errors": {
+          "original": {
+            "app": 9.094947017729282e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 7.389644451905042e-13,
+            "exposure": 1.1368683772161603e-13
+          },
+          "independent": {
+            "app": 9.094947017729282e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 6.963318810448982e-13,
+            "exposure": 1.1368683772161603e-13
+          }
+        }
+      },
+      {
+        "match": "2007448",
+        "frames": 14129,
+        "edges": 13397,
+        "historical_hash_match": false,
+        "candidate_sha256": "ac96eeb5d76d4b983bd9a502675908c439cd603a68866a11357e52a04486980d",
+        "max_epp_error": 6.217248937900877e-15,
+        "historical_aggregate_errors": {
+          "original": {
+            "app": 4.547473508864641e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 4.547473508864641e-13,
+            "exposure": 1.1368683772161603e-13
+          },
+          "independent": {
+            "app": 4.547473508864641e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 6.821210263296962e-13,
+            "exposure": 1.1368683772161603e-13
+          }
+        }
+      },
+      {
+        "match": "2011166",
+        "frames": 15137,
+        "edges": 14422,
+        "historical_hash_match": false,
+        "candidate_sha256": "1f40690634a816db9c907cc1401e3a047faf2189bff068dfa2d0aadb218d4065",
+        "max_epp_error": 7.105427357601002e-15,
+        "historical_aggregate_errors": {
+          "original": {
+            "app": 4.547473508864641e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 4.547473508864641e-13,
+            "exposure": 1.1368683772161603e-13
+          },
+          "independent": {
+            "app": 4.547473508864641e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 4.547473508864641e-13,
+            "exposure": 1.1368683772161603e-13
+          }
+        }
+      },
+      {
+        "match": "2015213",
+        "frames": 15383,
+        "edges": 14601,
+        "historical_hash_match": false,
+        "candidate_sha256": "17e988200489c8a4666f5af29c6b4686b27d06c4cefb7622c55704da9beef5e6",
+        "max_epp_error": 7.105427357601002e-15,
+        "historical_aggregate_errors": {
+          "original": {
+            "app": 4.547473508864641e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 6.252776074688882e-13,
+            "exposure": 1.1368683772161603e-13
+          },
+          "independent": {
+            "app": 4.547473508864641e-13,
+            "epp": 4.547473508864641e-13,
+            "sae": 6.536993168992922e-13,
+            "exposure": 1.1368683772161603e-13
+          }
+        }
+      },
+      {
+        "match": "2016236",
+        "frames": 17208,
+        "edges": 16347,
+        "historical_hash_match": false,
+        "candidate_sha256": "b1e56d8836dffc8b1d8e0c509e6cb69a5e0c15c3a3d93e813d0f0074847e4113",
+        "max_epp_error": 7.105427357601002e-15,
+        "historical_aggregate_errors": {
+          "original": {
+            "app": 4.547473508864641e-13,
+            "epp": 9.094947017729282e-13,
+            "sae": 8.242295734817162e-13,
+            "exposure": 1.1368683772161603e-13
+          },
+          "independent": {
+            "app": 4.547473508864641e-13,
+            "epp": 9.094947017729282e-13,
+            "sae": 8.242295734817162e-13,
+            "exposure": 1.1368683772161603e-13
+          }
+        }
+      },
+      {
+        "match": "2017461",
+        "frames": 15050,
+        "edges": 14252,
+        "historical_hash_match": false,
+        "candidate_sha256": "25ae56e26bd7b5aac9c97fe625dfed3e073a0ca31909df0ff2b4e8ed49116388",
+        "max_epp_error": 6.217248937900877e-15,
+        "historical_aggregate_errors": {
+          "original": {
+            "app": 4.547473508864641e-13,
+            "epp": 9.094947017729282e-13,
+            "sae": 1.1937117960769683e-12,
+            "exposure": 5.684341886080802e-14
+          },
+          "independent": {
+            "app": 4.547473508864641e-13,
+            "epp": 9.094947017729282e-13,
+            "sae": 9.094947017729282e-13,
+            "exposure": 5.684341886080802e-14
+          }
+        }
+      }
+    ]
+  }
+}

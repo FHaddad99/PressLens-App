@@ -1,0 +1,87 @@
+{
+  "1953632": {
+    "file": "explain_1953632.json",
+    "sha256": "4bc1dacef5069e06edda4de1d587f716836d6c32a45a041ef7d57b25061e7cc8",
+    "frames": 3
+  },
+  "1959846": {
+    "file": "explain_1959846.json",
+    "sha256": "70bf19980058ee85012ef1752bcb2f0b6a49ac601dc7d854e1b0f9c7d886f2b8",
+    "frames": 3
+  },
+  "1986691": {
+    "file": "explain_1986691.json",
+    "sha256": "b4f4fcef23848e7ecc4eb67cb6b776a0cf567e2ec7af5efbe5b6d08dccadce80",
+    "frames": 3
+  },
+  "1996436": {
+    "file": "explain_1996436.json",
+    "sha256": "f1b433725aeb353cccdc9f0ebbdee8fa8d6c75e9577415e81ea062076d7772c4",
+    "frames": 3
+  },
+  "2006229": {
+    "file": "explain_2006229.json",
+    "sha256": "a3582244dc08420f2c47537cd5341952f61f959caefeef56dd0d7e950731aaba",
+    "frames": 3
+  },
+  "2006363": {
+    "file": "explain_2006363.json",
+    "sha256": "e2d014052789986fadf9f18f686b2b9d76edcfb9c9e6f3aedfdf78f5ff13f5c8",
+    "frames": 3
+  },
+  "2007448": {
+    "file": "explain_2007448.json",
+    "sha256": "b0eee73e72e9f7a8267cc3a154b029f6e933e9b1822218f586ed8bc29005d98c",
+    "frames": 3
+  },
+  "2011166": {
+    "file": "explain_2011166.json",
+    "sha256": "22e661e39e562a4b7d824eb2bb43eb844b7839966afd6fe9b8a736c61379181e",
+    "frames": 3
+  },
+  "2013725": {
+    "file": "explain_2013725.json",
+    "sha256": "54ea31aac907f677db676326427ec772621278fd800046356a2c7483fd81df12",
+    "frames": 3
+  },
+  "2015213": {
+    "file": "explain_2015213.json",
+    "sha256": "fa055be2d4496af88ffe85efc8c7e5fc4e80537b004a96723d2fd0086042e6d2",
+    "frames": 3
+  },
+  "2016236": {
+    "file": "explain_2016236.json",
+    "sha256": "0ee2062795ad658df5c729f13fd6a1a93b28f6873bf0576d28bfdf92870068f8",
+    "frames": 3
+  },
+  "2017461": {
+    "file": "explain_2017461.json",
+    "sha256": "ebe016ec14422a5bb271f300cd33387547384180f4ba8e2c6ab4565963f73d0e",
+    "frames": 3
+  },
+  "1874553": {
+    "file": "explain_1874553.json",
+    "sha256": "53b19fb11505cc823210da6c67ca8c0e1770ccd8ec04e355d5e63101f4920fc9",
+    "frames": 12
+  },
+  "1886347": {
+    "file": "explain_1886347.json",
+    "sha256": "a58236c3d887a535ec61e9022ab358905e4a057267dc1ad9f72c886ee686eb5c",
+    "frames": 12
+  },
+  "1996435": {
+    "file": "explain_1996435.json",
+    "sha256": "46dabaed6ea8c0514bd804f44aa4f1f5ee1df48e7fc2745f30654f5053d06676",
+    "frames": 12
+  },
+  "2007721": {
+    "file": "explain_2007721.json",
+    "sha256": "3e8a1eea62f087bd682af628c6d8105696f16f8d5275f95c73922a96b828f33e",
+    "frames": 12
+  },
+  "2010085": {
+    "file": "explain_2010085.json",
+    "sha256": "3bb1442a64c5e1c68ca1851d84f65fa33f548b71c89dd664656b3f484c5473c5",
+    "frames": 12
+  }
+}

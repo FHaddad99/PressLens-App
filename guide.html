@@ -1,0 +1,162 @@
+<div class="pl-welcome">
+  <header class="pl-guide-header">
+    <p class="pl-guide-wordmark">PressLens</p>
+    <button type="button" data-guide-action="close" aria-label="Dismiss welcome" class="pl-guide-dismiss">×</button>
+  </header>
+  <div class="pl-welcome-content">
+    <h2 id="pl-welcome-title" tabindex="-1">See the opportunities defenders take away.</h2>
+    <p class="pl-guide-intro">PressLens reveals defensive contributions that traditional football statistics often miss. By analysing player positioning, movement and passing opportunities, it measures how defenders restrict an opponent’s options, both on and off the ball.</p>
+    <div class="pl-guide-grid pl-guide-three">
+      <article><strong>Actual suppression</strong><p>What a defender contributes.</p></article>
+      <article><strong>Expected suppression</strong><p>What the model expects given their context.</p></article>
+      <article><strong>Outperformance</strong><p>How much actual suppression exceeds or falls below expectation.</p></article>
+    </div>
+    <div class="pl-guide-grid pl-guide-two">
+      <article><strong>Match Viewer</strong><p>Explore defensive movements, passing options and individual contributions as tactical situations unfold.</p></article>
+      <article><strong>Player Analytics</strong><p>Evaluate players, compare defensive performance and investigate the tactical context behind their measurements.</p></article>
+    </div>
+  </div>
+  <footer class="pl-welcome-actions">
+    <button type="button" class="pl-primary" data-guide-action="close">Start Exploring</button>
+    <button type="button" data-guide-action="full">View Full Guide</button>
+    <button type="button" data-guide-action="close">Dismiss</button>
+  </footer>
+</div>
+
+<div class="pl-guide-full" hidden>
+  <header class="pl-guide-header">
+    <h2 id="pl-guide-title" tabindex="-1">PressLens Quick Start Guide</h2>
+    <button type="button" data-guide-action="close" aria-label="Close Quick Start Guide" class="pl-guide-dismiss">×</button>
+  </header>
+  <div class="pl-guide-layout">
+    <nav class="pl-guide-topics" aria-label="Guide topics">
+      <button type="button" data-guide-section="overview">Welcome to PressLens</button>
+      <button type="button" data-guide-section="metrics">Core metrics</button>
+      <button type="button" data-guide-section="frameworks">Two frameworks</button>
+      <button type="button" data-guide-section="time">Time and exposure</button>
+      <button type="button" data-guide-section="viewer">Match Viewer</button>
+      <button type="button" data-guide-section="analytics">Player Analytics</button>
+      <button type="button" data-guide-section="use-cases">Football use cases</button>
+      <button type="button" data-guide-section="interpretation">Scientific interpretation</button>
+    </nav>
+    <div class="pl-guide-reader" tabindex="0" aria-label="Guide content">
+      <section>
+        <h3 tabindex="-1" id="pl-guide-overview">What is PressLens?</h3>
+        <p>Traditional defensive statistics focus primarily on actions that happen, such as tackles, interceptions and recoveries. However, defenders can also create value by preventing attacking opportunities from developing in the first place.</p>
+        <p>PressLens measures this otherwise difficult-to-observe contribution by analysing how defensive positioning, movement and collective coverage restrict an opponent’s potential passing options.</p>
+        <p>PressLens applies a continuous, physics-derived and context-adjusted framework to tracking data. A defender can earn suppression credit without recording a tackle or interception.</p>
+        <div class="pl-guide-callout">
+          <strong>Try it in two minutes</strong>
+          <ol>
+            <li>From Home, open a match and play or scrub to a defensive action.</li>
+            <li>Pick a player in <strong>Defensive suppression</strong>. Look at Actual, Expected and SAE on both frameworks.</li>
+            <li>Choose <strong>Open Player Analytics</strong> from the player’s popover. Check their Average SAE and qualified exposure, then open a tactical example where available.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section>
+        <h3 tabindex="-1" id="pl-guide-metrics">Understand the core metrics</h3>
+        <div class="pl-guide-grid pl-guide-three">
+          <article><strong>Actual Pressing Points · APP</strong><p>How much passing-option suppression the framework attributes to a defender, including options they restrict away from the ball. Higher APP indicates more measured suppression on the relevant framework and observation.</p></article>
+          <article><strong>Expected Pressing Points · EPP</strong><p>How much suppression the frozen model predicts for the defender’s situation and opportunities. Expectations can differ between players in different situations.</p></article>
+          <article><strong>Suppression Above Expected · SAE</strong><p>How far the observed suppression sits above or below the model’s expectation.</p></article>
+        </div>
+        <p class="pl-guide-formula">SAE = APP − EPP</p>
+        <table><caption>Illustrative numbers in Pressing Points (PP)</caption>
+          <thead><tr><th scope="col">APP</th><th scope="col">EPP</th><th scope="col">SAE</th><th scope="col">Interpretation</th></tr></thead>
+          <tbody>
+            <tr><td>7</td><td>5</td><td class="pl-guide-green">+2</td><td>Two PP above the model’s expectation.</td></tr>
+            <tr><td>3</td><td>5</td><td class="pl-guide-rose">−2</td><td>Two PP below the model’s expectation.</td></tr>
+            <tr><td>5</td><td>5</td><td>0</td><td>Actual suppression matches the model’s expectation.</td></tr>
+          </tbody>
+        </table>
+        <p>Use match context and video to judge the decision. SAE describes performance relative to the model’s expectation in that situation.</p>
+      </section>
+
+      <section>
+        <h3 tabindex="-1" id="pl-guide-frameworks">Mechanical and danger-weighted suppression</h3>
+        <div class="pl-guide-grid pl-guide-two">
+          <article><strong>Mechanical</strong><p>Measures the physical restriction of potential passing options through positioning, movement and reachability.</p></article>
+          <article><strong>Danger-weighted</strong><p>Weights restricted passing options by estimated threat using the frozen route valuation framework.</p></article>
+        </div>
+        <p>Two defenders might restrict a similar share of passing options mechanically. The defender closing off more threatening routes may receive more danger-weighted suppression. Read each framework on its own scale.</p>
+        <details><summary>How passes enter the estimates</summary><p>The framework evaluates modelled routes and assigns restriction credit to eligible defenders. The mechanical calculation uses compatible scenarios. The danger-weighted calculation uses supported positive reception-value mass. A restricted option represents a modelled opportunity.</p></details>
+      </section>
+
+      <section>
+        <h3 tabindex="-1" id="pl-guide-time">Time and qualified exposure</h3>
+        <div class="pl-guide-grid pl-guide-two">
+          <article><strong>Instantaneous</strong><p>The measurement at the selected tracking observation.</p></article>
+          <article><strong>Rolling 2 seconds</strong><p>A recent average ending at the current frame. Choose it under <strong>Recent period</strong> in the viewer rankings. The window uses the match timeline and divides integrated PP by the qualifying exposure inside it.</p></article>
+          <article><strong>Cumulative or Aggregate</strong><p>The suppression accumulated across certified intervals, in PP-seconds (PP·s).</p></article>
+          <article><strong>Average</strong><p>Suppression intensity relative to qualified exposure, in PP. Average APP equals cumulative APP divided by qualified exposure in seconds for the same scope.</p></article>
+        </div>
+        <p><strong>Qualified exposure</strong> is the time the framework can support for that player, valuation and filter. It can be shorter than minutes played. A dash means unavailable. Review short exposures in context before drawing conclusions.</p>
+        <details><summary>How time windows handle gaps</summary><p>The viewer uses the first source observation at or after the start of the selected window and the current observation as its end. Its time averages divide differences in cumulative PP·s by differences in certified exposure. Unqualified intervals contribute no exposure. Windows with no qualified exposure display unavailable.</p><p>Average PP describes intensity. Cumulative PP describes volume. A minimum exposure filter is a way to choose the sample you want to inspect.</p></details>
+      </section>
+
+      <section>
+        <h3 tabindex="-1" id="pl-guide-viewer">How to use the Match Viewer</h3>
+        <ol>
+          <li><strong>Find the moment.</strong> Pick a match on Home. Use <strong>Play</strong> or <strong>Pause</strong> under the pitch. Space works when focus is outside typing fields and other interactive controls. Drag the scrubber or enter a <strong>Source frame</strong> and select <strong>Go</strong>.</li>
+          <li><strong>Open an action.</strong> Find it in <strong>Grouped match actions</strong>. <strong>Replay</strong> plays from the action, and <strong>Action only</strong> uses its bounded clip. Turn on <strong>Loop selected action</strong> on the card to repeat that clip.</li>
+          <li><strong>Check possession and phase.</strong> Blue marks the attacking side and orange the defending side when possession is known. The viewer uses team colours where possession is unknown. The defending team appears by the suppression displays and the provider phase appears on action cards where available.</li>
+          <li><strong>Inspect both measurements.</strong> The pitch legend explains the mechanical rings and danger-weighted gold diamonds when shown. Under <strong>Defensive suppression</strong>, choose <strong>Metric</strong>, <strong>Team</strong> and <strong>Recent period</strong>. The advanced tables show instantaneous and aggregate values, with mechanical above danger-weighted. Use <strong>Advanced average table</strong> for exposure-normalized values.</li>
+          <li><strong>Follow the match-time charts.</strong> <strong>Pressing Points over match time</strong> plots solid Actual and dashed Expected in separate framework charts. Change <strong>Chart view</strong> and <strong>Time zoom</strong> or click the timeline to seek.</li>
+          <li><strong>Investigate a player.</strong> Select a defender on the pitch or choose a player row. Use <strong>Comparative Defensive Profile</strong> to switch Expected and Actual views or inspect available calculation evidence. Where supported, opening <strong>Passing-lane proximity</strong> also displays verified lane geometry on the pitch.</li>
+          <li><strong>Move between pages.</strong> Choose <strong>Open Player Analytics</strong> in the row popover or use the selected-player button by the defending-team controls. Player Analytics can return to the originating match and frame. <strong>Home</strong> returns to the match selector.</li>
+        </ol>
+        <details><summary>Filter actions and compare defensive phases</summary><p>Open <strong>Filters, minute jump &amp; replay settings</strong> in the action timeline. Use Type, Subtype, Start type, End type, Action classification, Defending phase, or Event ID. You can limit the list to the selected period, jump to a match minute, and choose full action context or the annotated event only.</p><p>Use <strong>Defending phase</strong> inside the viewer’s <strong>Measurement details</strong> to scope qualified values. Select players and open <strong>Compare phases · selected players</strong> to inspect their averages across phases.</p></details>
+      </section>
+
+      <section>
+        <h3 tabindex="-1" id="pl-guide-analytics">How to use Player Analytics</h3>
+        <ol>
+          <li><strong>Set the scope.</strong> Use <strong>Match</strong> for a single appearance or a curated population. Choose <strong>Framework</strong>, <strong>Support</strong>, <strong>Defending phase</strong>, <strong>Team</strong>, <strong>Position group</strong>, <strong>Exact position</strong> and <strong>Minimum certified exposure (s)</strong> as needed.</li>
+          <li><strong>Find a player.</strong> Select a table row or a plotted point. Each match starts with <strong>Average SAE</strong> ranking. Choose a different ranking metric or click a sortable table heading. The summary cards report qualified players and the highest average and total SAE within the current scope.</li>
+          <li><strong>Read the profile.</strong> The player’s cards show average and total SAE by framework. <strong>Positional benchmarking</strong> compares average SAE in the selected role and broad position group. <strong>Performance across defensive phases</strong> shows phase-specific averages and exposure. Use the <strong>Comparative Defensive Profile</strong> for time-weighted diagnostics and its peer selector for per-metric percentiles.</li>
+          <li><strong>Check both frameworks.</strong> <strong>Mechanical vs danger-weighted SAE</strong> plots players with qualified exposure in both frameworks. The plotted bubble size reflects exposure. Compare the rankings on common support when suitable.</li>
+          <li><strong>Return to match context.</strong> Open <strong>Match appearances and tactical replays</strong> for supported appearances and replay windows. Computational explanations link to specific frames when evidence exists. Use <strong>Match Viewer</strong> for the originating context or <strong>View selected player in match</strong> for the current player selection.</li>
+        </ol>
+        <h4>Suppression Intensity vs. Outperformance</h4>
+        <p>The horizontal axis is <strong>Average APP</strong>, which shows actual suppression intensity across qualified exposure. The vertical axis is <strong>Average SAE</strong>, which shows how much suppression was above or below expectation. Compare horizontal positions within the current selection.</p>
+        <details><summary>Read the four patterns in the chart</summary>
+          <div class="pl-guide-grid pl-guide-two pl-quadrants">
+            <article><strong>Higher suppression · above expected</strong><p>Illustration: APP 9 and EPP 6, so SAE +3.</p></article>
+            <article><strong>Higher suppression · below expected</strong><p>Illustration: APP 9 and EPP 11, so SAE −2.</p></article>
+            <article><strong>Lower suppression · above expected</strong><p>Illustration: APP 3 and EPP 1, so SAE +2.</p></article>
+            <article><strong>Lower suppression · below expected</strong><p>Illustration: APP 3 and EPP 5, so SAE −2.</p></article>
+          </div>
+          <p>These values illustrate relative positions within one comparison. The chart uses the values and support of the selected population.</p>
+        </details>
+        <details><summary>Native support, matched support and populations</summary><h4 tabindex="-1" id="pl-guide-support">Compare like-for-like intervals</h4><p><strong>Native</strong> uses the intervals qualified for the selected framework. <strong>Matched</strong> aligns both frameworks on shared certified intervals, with consistent channel, defending team and roster. The pooled evaluation and repeat-holdout views require matched support. Development is the initial pooled view. Some additional matches offer historical measurements or playback only.</p></details>
+      </section>
+
+      <section>
+        <h3 tabindex="-1" id="pl-guide-use-cases">Football questions to explore</h3>
+        <details><summary>Tactical analysis</summary><p>How does a unit restrict passing options? Who contributes to a coordinated press or restricts options away from the ball? Replay a grouped pass, carry or turnover in the Match Viewer and watch the pitch indicators, ranking and match-time charts as the action develops.</p></details>
+        <details><summary>Player performance</summary><p>Who generates substantial suppression or exceeds expectation? Does a player’s contribution change by defensive phase or framework? Use the dashboard leaderboard, both scatterplots and the phase chart, then check each player’s exposure.</p></details>
+        <details><summary>Scouting and recruitment</summary><p>Which players restrict dangerous options given their opportunities? How do relevant positions or roles compare? Apply position and exposure filters, then inspect available match examples. Use the results alongside scouting reports and video.</p></details>
+        <details><summary>Coaching and player development</summary><p>Where does a player help cover a passing route? What could the unit discuss about coordinated positioning? Compare phases and review concrete match examples with the player. Coaching decisions still depend on team instructions and match context.</p></details>
+      </section>
+
+      <section>
+        <h3 tabindex="-1" id="pl-guide-interpretation">Explainability and responsible interpretation</h3>
+        <p>Where available, computational explanations detail how a model attributed a score. A proximity or movement diagnostic describes what was observed around the frame. A tactical interpretation is the analyst’s reading of that evidence in context.</p>
+        <details><summary>Robust Interception Reachability and collective coverage</summary>
+          <p>Robust Interception Reachability is the percentage of eligible constructed passing trajectories that the defender can individually reach under all four frozen physical assumptions. The Match Viewer shows the selected frame. Where the preceding two seconds contain certified edges for the current channel, the card also shows the average and qualified exposure. Player Analytics averages the selected player’s qualified defending intervals and lists channel exposure.</p>
+          <p>Historical routes start at the tracked ball during eligible carrier possession. Anticipatory routes use the archived probabilities of potential reception origins. Spatial routes use a weighted set of hypothetical attacking locations. The moving-ball comparator, where available, uses the tracked ball position with constructed delivery timing and appears separately on the frame card.</p>
+          <p>Defensive coverage describes a player’s involvement in routes the team robustly restricts. Different defenders can cover a route under different physical assumptions. A defender can therefore earn positive APP even when they never meet all four assumptions individually. Reachability describes constructed scenarios. Estimating real interception probabilities or causal effects requires separate evidence.</p>
+        </details>
+        <details><summary>What the evidence can support</summary><ul>
+          <li>Tracking availability and scientific eligibility determine which observations qualify. A dash indicates missing evidence. A numeric zero is a measured value.</li>
+          <li>Expected suppression is a model-based benchmark with imperfect calibration. Context affects both expectations and measurement coverage.</li>
+          <li>Native and matched support can lead to different comparisons. Small samples warrant caution.</li>
+          <li>Some observations lack complete computational explanations. Additional matches can have different levels of scientific qualification.</li>
+          <li>The framework estimates model-defined restriction. Causal impact and the real outcome of an unplayed pass require separate evidence.</li>
+        </ul></details>
+      </section>
+    </div>
+  </div>
+</div>

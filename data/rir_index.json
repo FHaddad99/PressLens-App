@@ -1,0 +1,535 @@
+{
+  "schema": "presslens.rir.v1",
+  "matches": {
+    "1899585": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 5534,
+          "qualified_frames": 5534,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 8333,
+          "qualified_frames": 8333,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 14469,
+          "qualified_frames": 14469,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "qualified",
+          "candidate_frames": 14107,
+          "qualified_frames": 14107,
+          "coverage": 1.0
+        }
+      },
+      "file": "1899585_rir.json.gz",
+      "sha256": "4c7bd0cf73d03c71c6a14f3c1b75dab8aa90874d300634f40526d033ea326196"
+    },
+    "1953632": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 8390,
+          "qualified_frames": 8390,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 9395,
+          "qualified_frames": 9395,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 14085,
+          "qualified_frames": 14085,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "1953632_rir.json.gz",
+      "sha256": "fa495546ffe6b0249070d21198a20c9135fc86a81c975b70bb1dfc568d07ea4a"
+    },
+    "1959846": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 6215,
+          "qualified_frames": 6215,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 8102,
+          "qualified_frames": 8102,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 15036,
+          "qualified_frames": 15036,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "1959846_rir.json.gz",
+      "sha256": "ea1bc49209c641beb3ebc2024fdd52d3e697a05663021157b68a64a85ddea728"
+    },
+    "1986691": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 5430,
+          "qualified_frames": 5430,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 8094,
+          "qualified_frames": 8094,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 16410,
+          "qualified_frames": 16410,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "1986691_rir.json.gz",
+      "sha256": "57a4652811a8deb10d380f139bd99154bb722abc9ce965b9309590258ff3e617"
+    },
+    "1996436": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 4641,
+          "qualified_frames": 4641,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 6622,
+          "qualified_frames": 6622,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 15539,
+          "qualified_frames": 15539,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "1996436_rir.json.gz",
+      "sha256": "66ed5f4c0ebc9bbd94087314c2485ed028d047518f0ecb5913413b8b4149b0b4"
+    },
+    "2006229": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 8762,
+          "qualified_frames": 8762,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 9169,
+          "qualified_frames": 9169,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 13983,
+          "qualified_frames": 13983,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "2006229_rir.json.gz",
+      "sha256": "ea7536cdef48ada82a727115af4f84eed919818d2e254b434e4ae4bae60f140f"
+    },
+    "2006363": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 7292,
+          "qualified_frames": 7292,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 8564,
+          "qualified_frames": 8564,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 16002,
+          "qualified_frames": 16002,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "2006363_rir.json.gz",
+      "sha256": "bba7485a9fad1e2f514bd5e42428f5a8a7db5851b0f3cd90b65b9888ef17551f"
+    },
+    "2007448": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 6123,
+          "qualified_frames": 6123,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 8349,
+          "qualified_frames": 8349,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 14129,
+          "qualified_frames": 14129,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "2007448_rir.json.gz",
+      "sha256": "51514fcdb0c168cd75258e7bf9fffca3290438ec8d6f88208122ad34afdd2988"
+    },
+    "2011166": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 5050,
+          "qualified_frames": 5050,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 6301,
+          "qualified_frames": 6301,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 15137,
+          "qualified_frames": 15137,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "2011166_rir.json.gz",
+      "sha256": "b45f4abcdfaf1802b16ebbc9323ea8233971fb7b1165048a0f4005fef52cf44c"
+    },
+    "2013725": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 6316,
+          "qualified_frames": 6316,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 7996,
+          "qualified_frames": 7996,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 15724,
+          "qualified_frames": 15724,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "2013725_rir.json.gz",
+      "sha256": "70b2904fa150525fd5fdb6c884a0c32e26c61341a76e669692b48513f2947d9a"
+    },
+    "2015213": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 7296,
+          "qualified_frames": 7296,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 7242,
+          "qualified_frames": 7242,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 15383,
+          "qualified_frames": 15383,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "2015213_rir.json.gz",
+      "sha256": "709570de75539c99887e16e89a1151eb19be06dfb9e6988633965f61330f26b9"
+    },
+    "2016236": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 6149,
+          "qualified_frames": 6149,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 8487,
+          "qualified_frames": 8487,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified_with_rejections",
+          "candidate_frames": 17208,
+          "qualified_frames": 17208,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "2016236_rir.json.gz",
+      "sha256": "6f234ca9a9567f01984c80330a662003a27feae35c6ab5cc8fcbc6e1d9b0be89"
+    },
+    "2017461": {
+      "channels": {
+        "historical": {
+          "status": "qualified",
+          "candidate_frames": 4150,
+          "qualified_frames": 4150,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "qualified",
+          "candidate_frames": 7935,
+          "qualified_frames": 7935,
+          "coverage": 1.0
+        },
+        "spatial": {
+          "status": "qualified",
+          "candidate_frames": 15050,
+          "qualified_frames": 15050,
+          "coverage": 1.0
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "2017461_rir.json.gz",
+      "sha256": "76ece5d5f1b39a1f470a13b0562190276426606e9d8e75f8281223ef081fecbf"
+    },
+    "1874553": {
+      "channels": {
+        "historical": {
+          "status": "reused",
+          "candidate_frames": 7277,
+          "qualified_frames": 7277,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        },
+        "spatial": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "1874553_rir.json.gz",
+      "sha256": "61b6e237c7b8c61f1755aaf5ffe1643a44948771a0014c987976e0e22f701717"
+    },
+    "1886347": {
+      "channels": {
+        "historical": {
+          "status": "reused",
+          "candidate_frames": 7713,
+          "qualified_frames": 7713,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        },
+        "spatial": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "1886347_rir.json.gz",
+      "sha256": "68890114e9e6f325a40e46743866bcf8fd0f453a92402f04621742e9a40d8d42"
+    },
+    "1996435": {
+      "channels": {
+        "historical": {
+          "status": "reused",
+          "candidate_frames": 8394,
+          "qualified_frames": 8394,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        },
+        "spatial": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "1996435_rir.json.gz",
+      "sha256": "e91c38d8cd6b503ac6d0d5bd100515c41b431eb5aa724e386d50c9d084a4cf5a"
+    },
+    "2007721": {
+      "channels": {
+        "historical": {
+          "status": "reused",
+          "candidate_frames": 6117,
+          "qualified_frames": 6117,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        },
+        "spatial": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "2007721_rir.json.gz",
+      "sha256": "883cd700ea911d9e98bbac9ddc27fba4d06dae973a8b308ba6f5c456e73584d0"
+    },
+    "2010085": {
+      "channels": {
+        "historical": {
+          "status": "reused",
+          "candidate_frames": 6464,
+          "qualified_frames": 6464,
+          "coverage": 1.0
+        },
+        "anticipatory": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        },
+        "spatial": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "No certified mechanical population for this channel."
+        }
+      },
+      "file": "2010085_rir.json.gz",
+      "sha256": "ff366d10590f6b8345acab949b6702b816e8b8bdc2db95b2f675fc83f41f0a78"
+    },
+    "1925299": {
+      "channels": {
+        "historical": {
+          "status": "unavailable",
+          "reason": "This match supports tracking playback. Scientific measurements are unavailable."
+        },
+        "anticipatory": {
+          "status": "unavailable",
+          "reason": "This match supports tracking playback. Scientific measurements are unavailable."
+        },
+        "spatial": {
+          "status": "unavailable",
+          "reason": "This match supports tracking playback. Scientific measurements are unavailable."
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "This match supports tracking playback. Scientific measurements are unavailable."
+        }
+      }
+    },
+    "1927964": {
+      "channels": {
+        "historical": {
+          "status": "unavailable",
+          "reason": "This match supports tracking playback. Scientific measurements are unavailable."
+        },
+        "anticipatory": {
+          "status": "unavailable",
+          "reason": "This match supports tracking playback. Scientific measurements are unavailable."
+        },
+        "spatial": {
+          "status": "unavailable",
+          "reason": "This match supports tracking playback. Scientific measurements are unavailable."
+        },
+        "moving_ball": {
+          "status": "unavailable",
+          "reason": "This match supports tracking playback. Scientific measurements are unavailable."
+        }
+      }
+    }
+  },
+  "player": {
+    "file": "rir_player.json.gz",
+    "sha256": "f713a426402b225198d841d74bad0d6ff03b4b751a294c49ec10eaec67d12add"
+  }
+}
