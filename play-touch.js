@@ -17,6 +17,6 @@
     if (!tracking) return;
     tracking = false;
     e.preventDefault();   // stops the browser's own (possibly lost or duplicate) click
-    window.__plTouch=(window.__plTouch||0)+1; btn.click();          // runs the viewer's normal play/pause handlers
+    btn.click();          // runs the viewer's normal play/pause handlers
   }, { passive: false });
 })();
