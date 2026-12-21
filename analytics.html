@@ -121,3 +121,5 @@ function render(){
 }
 $('group').addEventListener('change',()=>{dashboard.releaseIncoming();positionOptions();render()});for(let id of ['basis','phase','team','min','sort','position'])$(id).addEventListener('change',()=>{dashboard.releaseIncoming();render()});for(const id of ['dashboard-match','dashboard-support'])$(id).addEventListener('change',()=>{dashboard.changeScope();render()});document.querySelectorAll('th[data-sort]').forEach(h=>h.onclick=()=>{$('basis').value=h.dataset.framework;$('sort').value=h.dataset.sort;render()});$('reset').onclick=()=>{dashboard.releaseIncoming();$('basis').value='danger';$('phase').value='All phases';$('team').value='all';$('min').value=0;$('group').value='all';positionOptions();$('position').value='all';$('sort').value='avg_sae';render()};render();document.documentElement.dataset.analyticsReady='true';
 </script></body></html>
+
+<link rel="stylesheet" href="mobile.css">

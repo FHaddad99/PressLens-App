@@ -1,0 +1,21 @@
+/* Small-screen fixes for the hosted build */
+@media (max-width: 760px) {
+  html, body { overflow-x: hidden; }
+  img, canvas, video { max-width: 100%; }
+  canvas { height: auto; }
+  select, input, textarea { max-width: 100%; box-sizing: border-box; }
+  table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}
+
+@media (max-width: 1023px) {
+  /* Match Viewer: one column, pitch first */
+  .layout { display: flex !important; flex-direction: column; align-items: stretch !important; gap: 12px !important; }
+  .layout > * { width: auto !important; max-width: 100% !important; min-width: 0 !important; grid-column: auto !important; }
+  .layout > :has(canvas) { order: -1; }
+  .layout > .event-sidebar { order: 1; }
+  #eventlist { height: min(60vh, 520px) !important; }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .layout { grid-template-columns: minmax(220px, 18fr) minmax(0, 44fr) minmax(0, 38fr) !important; }
+}
