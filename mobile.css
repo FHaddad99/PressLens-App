@@ -19,3 +19,23 @@
 @media (min-width: 1024px) and (max-width: 1279px) {
   .layout { grid-template-columns: minmax(220px, 18fr) minmax(0, 44fr) minmax(0, 38fr) !important; }
 }
+
+/* Touch and iPhone fixes */
+button, select, input, a, label, summary { touch-action: manipulation; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@media (max-width: 760px) {
+  /* 16px stops iOS zooming the page when a field is tapped */
+  select, input:not([type=checkbox]):not([type=radio]):not([type=range]), textarea { font-size: 16px !important; }
+  select { width: 100%; min-width: 0 !important; }
+  label { min-width: 0 !important; }
+  .panel.controls { flex-wrap: wrap !important; }
+  .panel.controls > label { flex: 1 1 100% !important; grid-template-columns: minmax(0, 1fr) !important; }
+  /* Match Viewer playback row: wrap instead of scrolling off-screen */
+  #playback-toolbar { flex-wrap: wrap !important; overflow: visible !important; white-space: normal !important; row-gap: 8px; column-gap: 8px; align-items: center; }
+  #playback-toolbar > * { flex: 0 0 auto; }
+  #playback-toolbar #play { order: -1; min-width: 96px; min-height: 40px; font-size: 16px; }
+  #playback-toolbar #frame-jump { width: 96px !important; }
+  #playback-toolbar #frame-status { flex-basis: 100%; order: 10; }
+  #playback-toolbar select { width: auto; }
+  #playback-toolbar button { min-height: 36px; }
+}
